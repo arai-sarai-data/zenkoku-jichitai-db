@@ -34,14 +34,22 @@ def restore(ref):
             rd = csv.DictReader(f)
             fields = rd.fieldnames
             now = list(rd)
+        ok_old = {r["url"]: r for r in csv.DictReader(io.StringIO(old)) if r.get("sha256")}
         have = {r["url"] for r in now}
-        add = [r for r in csv.DictReader(io.StringIO(old)) if r.get("sha256") and r["url"] not in have]
-        if not add:
+        # 今は失敗になっているが、以前は取れていた行は以前の行に戻す(一時的な 403・504 等で上書きされた分)
+        fixed = 0
+        for i, r in enumerate(now):
+            if not r.get("sha256") and r["url"] in ok_old:
+                now[i] = ok_old[r["url"]]
+                fixed += 1
+        add = [r for u, r in ok_old.items() if u not in have]
+        if not add and not fixed:
             continue
         with open(path, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
             w.writeheader()
             w.writerows(now + add)
+        add = add + [None] * fixed
         total += len(add)
         print(f"{ref} {pref}: {len(add)} 件を戻した")
     return total
