@@ -70,6 +70,7 @@ jobs:
         env: { INCREMENTAL: "1" }
       - run: python crawler/ocr.py ${{ matrix.pref }}
         continue-on-error: true
+        timeout-minutes: 120   # ocr.py の持ち時間(90分)を大きな1ファイルで超えても、後の保存まで必ず進むように
       - name: 途中結果を再保存(原本の取得結果を含む)
         run: bash crawler/push_partial.sh ${{ matrix.pref }}
         continue-on-error: true
