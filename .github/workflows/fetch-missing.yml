@@ -60,6 +60,8 @@ jobs:
         run: |
           mkdir -p data/docs
           for d in dl/docs-gh-*; do cp -f $d/*.csv data/docs/ 2>/dev/null || true; done
+          # 丸ごと上書きすると、この取得の開始後に他の処理が足した取得済みの行が消えるので戻す
+          python3 crawler/restore_docs.py HEAD
           python3 crawler/docs_summary.py
       - name: コミット
         run: |
@@ -111,6 +113,8 @@ jobs:
         run: |
           mkdir -p data/docs
           for d in dl/docs-jp-*; do cp -f $d/*.csv data/docs/ 2>/dev/null || true; done
+          # 丸ごと上書きすると、この取得の開始後に他の処理が足した取得済みの行が消えるので戻す
+          python3 crawler/restore_docs.py HEAD
           python3 crawler/docs_summary.py
       - name: コミット
         run: |
