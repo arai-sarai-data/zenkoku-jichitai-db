@@ -6,13 +6,18 @@
 必要:   tesseract-ocr, tesseract-ocr-jpn, poppler-utils (pdftoppm)
 """
 import csv
+import os
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MAX_PAGES = 200
+# 1県あたりのOCRの持ち時間(分)。超えた分は needs_ocr=1 のまま残し、次回に回す
+# (埼玉県では3時間を超えて、ジョブの時間上限で後の保存が実行されなかった)
+BUDGET_MIN = float(os.environ.get("OCR_BUDGET_MIN", "90"))
 
 
 def ocr_pdf(path: Path) -> str:
@@ -33,10 +38,15 @@ def main():
     with open(path, encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
     done = {}
+    started = time.time()
+    left = 0
     for r in rows:
         if r["needs_ocr"] != "1" or not r["stored_as"]:
             continue
         src = ROOT / "work" / "originals" / r["stored_as"]
+        if r["sha256"] not in done and time.time() - started > BUDGET_MIN * 60:
+            left += 1
+            continue
         if r["sha256"] in done:
             r["text_chars"], r["needs_ocr"] = done[r["sha256"]], "ocr"
             continue
@@ -54,7 +64,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()) if rows else ["code"])
         w.writeheader()
         w.writerows(rows)
-    print(f"{pref}: OCR {len(done)} files")
+    print(f"{pref}: OCR {len(done)} files" + (f" (時間切れで {left} 件は次回)" if left else ""))
 
 
 if __name__ == "__main__":
