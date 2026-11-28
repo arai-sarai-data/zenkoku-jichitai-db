@@ -2,7 +2,7 @@ code,name,policy_url,reuse,link,evidence
 110001,埼玉県,https://www.pref.saitama.lg.jp/a0301/tyosaku-rinku.html,unknown,free,
 111007,さいたま市,https://www.city.saitama.lg.jp/006/014/007/p032557.html,consult,free,市WEBサイト 上の文書・画像等の無断使用・転載を禁止します。
 112011,川越市,https://www.city.kawagoe.saitama.jp/shisei/about/index.html,unknown,unknown,
-112020,熊谷市,https://www.city.kumagaya.lg.jp/aboutweb/policy.html,consult,free,なお、本市ホームページに掲載されている文書・画像等の無断使用・転載を禁止します。
+112020,熊谷市,https://www.city.kumagaya.lg.jp/about/1007037.html,consult,free,なお、本市ホームページに掲載されている文書・画像等の無断使用・転載を禁止します。
 112038,川口市,https://www.city.kawaguchi.lg.jp/homepage/index.html,unknown,unknown,
 112062,行田市,https://www.city.gyoda.lg.jp/gyosei_joho/koho/koho/homepage/homepage.html,consult,unknown,なお、本市ホームページに掲載されている文書・画像等の無断使用・転載を禁止します。
 112071,秩父市,https://www.city.chichibu.lg.jp/1247.html,consult,free,掲載記事、写真の無断転載を禁止します。
@@ -34,7 +34,7 @@ code,name,policy_url,reuse,link,evidence
 112372,三郷市,https://www.city.misato.lg.jp/shiseijoho/koho_kocho/homepage/6360.html,consult,free,本サイト内の記事・写真の無断転載を禁じます。
 112381,蓮田市,,unknown,unknown,error: ConnectionError
 112399,坂戸市,https://www.city.sakado.lg.jp/site/userguide/4791.html,consult,free,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、坂戸市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
-112402,幸手市,https://www.city.satte.lg.jp/important/15957.html,unknown,unknown,
+112402,幸手市,https://www.city.satte.lg.jp/important/15958.html,unknown,unknown,
 112411,鶴ケ島市,,unknown,unknown,
 112429,日高市,https://www.city.hidaka.lg.jp/soshiki/sogoseisaku/seisakuhisho/shiseijoho/saitojoho/727.html,unknown,free,
 112437,吉川市,,unknown,unknown,
@@ -52,9 +52,9 @@ code,name,policy_url,reuse,link,evidence
 113484,鳩山町,https://www.town.hatoyama.saitama.jp/hp_guide/,unknown,unknown,
 113492,ときがわ町,https://www.town.tokigawa.lg.jp/link/itemlist/1,unknown,unknown,
 113611,横瀬町,,unknown,unknown,
-113620,皆野町,https://www.town.minano.saitama.jp/about/,consult,unknown,また、そのすべてについて、「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、皆野町の許可・承諾を得ないまま、無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
+113620,皆野町,,unknown,unknown,
 113638,長瀞町,https://www.town.nagatoro.saitama.jp/link_about/,unknown,free,
-113654,小鹿野町,,unknown,unknown,
+113654,小鹿野町,https://www.town.ogano.lg.jp/rinku/,unknown,free,
 113697,東秩父村,https://www.vill.higashichichibu.saitama.jp/site/userguide/exclusion.html,consult,free,本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。
 113816,美里町,https://www.town.saitama-misato.lg.jp/0000000906.html,unknown,free,
 113832,神川町,https://www.town.kamikawa.saitama.jp/abot/index.html,unknown,unknown,
