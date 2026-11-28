@@ -44,6 +44,8 @@ def main():
         if r["needs_ocr"] != "1" or not r["stored_as"]:
             continue
         src = ROOT / "work" / "originals" / r["stored_as"]
+        if not src.exists():   # 以前の実行で取った原本(この実行環境には無い)は触らない
+            continue
         if r["sha256"] not in done and time.time() - started > BUDGET_MIN * 60:
             left += 1
             continue
