@@ -1189,7 +1189,7 @@ code,pref,name,kind,official_url,url_check
 104248,群馬県,長野原町,町村,https://www.town.naganohara.gunma.jp/,ok
 104256,群馬県,嬬恋村,町村,https://www.vill.tsumagoi.gunma.jp/,ok
 104264,群馬県,草津町,町村,https://www.town.kusatsu.gunma.jp/,ok
-104281,群馬県,高山村,町村,https://vill.takayama.gunma.jp/,unreachable
+104281,群馬県,高山村,町村,https://vill.takayama.gunma.jp/,ok
 104299,群馬県,東吾妻町,町村,https://www.town.higashiagatsuma.gunma.jp/,ok
 104434,群馬県,片品村,町村,https://www.vill.katashina.gunma.jp/,ok
 104442,群馬県,川場村,町村,https://www.vill.kawaba.gunma.jp/,ok
@@ -1213,7 +1213,7 @@ code,pref,name,kind,official_url,url_check
 113484,埼玉県,鳩山町,町村,https://www.town.hatoyama.saitama.jp/,ok
 113492,埼玉県,ときがわ町,町村,https://www.town.tokigawa.lg.jp/,ok
 113611,埼玉県,横瀬町,町村,https://www.town.yokoze.saitama.jp/,unreachable
-113620,埼玉県,皆野町,町村,https://www.town.minano.saitama.jp/,ok
+113620,埼玉県,皆野町,町村,https://www.town.minano.saitama.jp/,ng
 113638,埼玉県,長瀞町,町村,https://www.town.nagatoro.saitama.jp/,ok
 113654,埼玉県,小鹿野町,町村,https://www.town.ogano.lg.jp/,ok
 113697,埼玉県,東秩父村,町村,https://www.vill.higashichichibu.saitama.jp/,ok
@@ -1248,7 +1248,7 @@ code,pref,name,kind,official_url,url_check
 133612,東京都,大島町,町村,https://www.town.oshima.tokyo.jp/,ok
 133621,東京都,利島村,町村,https://www.toshimamura.org/,ok
 133639,東京都,新島村,町村,https://www.niijima.com/,ok
-133647,東京都,神津島村,町村,https://vill.kouzushima.tokyo.jp/,unreachable
+133647,東京都,神津島村,町村,https://vill.kouzushima.tokyo.jp/,ok
 133817,東京都,三宅村,町村,https://www.vill.miyake.tokyo.jp/,ok
 133825,東京都,御蔵島村,町村,https://www.vill.mikurasima.tokyo.jp/,ok
 134015,東京都,八丈町,町村,https://www.town.hachijo.tokyo.jp/,ok
@@ -1604,7 +1604,7 @@ code,pref,name,kind,official_url,url_check
 383864,愛媛県,久万高原町,町村,https://www.kumakogen.jp/,ok
 384011,愛媛県,松前町,町村,https://www.town.masaki.ehime.jp/,ok
 384020,愛媛県,砥部町,町村,https://www.town.tobe.ehime.jp/,ok
-384224,愛媛県,内子町,町村,https://www.town.uchiko.ehime.jp/,ok
+384224,愛媛県,内子町,町村,https://www.town.uchiko.ehime.jp/,unreachable
 384429,愛媛県,伊方町,町村,https://www.town.ikata.ehime.jp/,ok
 384844,愛媛県,松野町,町村,https://www.town.matsuno.ehime.jp/,ok
 384887,愛媛県,鬼北町,町村,https://www.town.kihoku.ehime.jp/,ok
