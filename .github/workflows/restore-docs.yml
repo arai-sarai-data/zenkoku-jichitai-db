@@ -1,0 +1,38 @@
+name: restore-docs
+
+# 消えた取得済み原本の行を、指定した時点の data/docs から戻す(1回限りの復旧用)
+on:
+  workflow_dispatch:
+    inputs:
+      refs:
+        description: "戻す元のコミット(空白区切り、古い順でなく優先順)"
+        default: "cf533a6 f41be20"
+
+permissions:
+  contents: write
+
+concurrency: { group: write-docs, cancel-in-progress: false }
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: 戻す
+        run: |
+          python3 crawler/restore_docs.py ${{ inputs.refs }}
+          python3 crawler/docs_summary.py
+      - name: 保存(衝突したら最新の main に対してやり直す)
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            git add data/docs
+            git commit -q -m "docs: 消えた取得済み原本を戻す [skip ci]" || exit 0
+            git push && exit 0
+            sleep $((i * 10))
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 crawler/restore_docs.py ${{ inputs.refs }}
+          done
+          exit 1
