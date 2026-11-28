@@ -38,7 +38,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 203840,長野県,飯島町,https://www.town.iijima.lg.jp/,300,,452,159,0,321,https://www.town.iijima.lg.jp,200:298 404:2 ConnectTimeout:1 ConnectionError:1
 203858,長野県,南箕輪村,https://www.vill.minamiminowa.lg.jp/,300,,81,1336,0,208,https://www.vill.minamiminowa.lg.jp,200:286 404:14 ConnectionError:1
 203866,長野県,中川村,https://www.vill.nakagawa.nagano.jp/,300,,144,24,0,254,https://www.vill.nakagawa.nagano.jp,200:299 404:1 ConnectionError:2
-203882,長野県,宮田村,https://www.vill.miyada.nagano.jp/,247,描画で再読,13,30,0,46,https://www.vill.miyada.nagano.jp,200:247 403:1 Error:2
+203882,長野県,宮田村,https://www.vill.miyada.nagano.jp/,248,描画で再読,13,30,0,46,https://www.vill.miyada.nagano.jp,200:248 403:1 Error:2
 204021,長野県,松川町,https://www.town.matsukawa.lg.jp/,300,,311,1344,0,82,https://www.town.matsukawa.lg.jp,200:305 ConnectionError:1
 204030,長野県,高森町,https://www.town.nagano-takamori.lg.jp/,295,,89,249,0,139,https://www.town.nagano-takamori.lg.jp,200:302 ConnectionError:1
 204048,長野県,阿南町,http://www.town.anan.nagano.jp/,146,,3,9,0,90,http://www.town.anan.nagano.jp,200:156 500:1 ConnectionError:1 SSLError:1
