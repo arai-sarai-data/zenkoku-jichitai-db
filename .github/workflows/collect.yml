@@ -113,6 +113,8 @@ jobs:
             cp -f $d/data/policy/*.csv data/policy/ 2>/dev/null || true
             cp -f $d/bundle/*.zip bundle/ 2>/dev/null || true
           done
+          # 丸ごと上書きで、この収集の開始後に他の処理が足した取得済みの原本の行が消えないように戻す
+          python3 crawler/restore_docs.py HEAD
           ls data/status | wc -l
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
