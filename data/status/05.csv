@@ -21,7 +21,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 053619,秋田県,五城目町,https://www.town.gojome.akita.jp/,300,,56,74,0,44,https://www.town.gojome.akita.jp,200:295 404:6 ConnectionError:2,
 053635,秋田県,八郎潟町,https://www.town.hachirogata.akita.jp/,300,,10,198,0,54,https://www.town.hachirogata.akita.jp,200:300 ConnectionError:2,
 053660,秋田県,井川町,http://www.town.ikawa.akita.jp/,285,,3,4,0,93,http://www.town.ikawa.akita.jp,200:286 403:1 404:2 ConnectionError:2,
-053686,秋田県,大潟村,https://www.vill.ogata.akita.jp/,161,描画で再読,7,21,5,55,https://www.vill.ogata.akita.jp,200:161 404:1 Error:3,
+053686,秋田県,大潟村,https://www.vill.ogata.akita.jp/,163,描画で再読,7,21,5,55,https://www.vill.ogata.akita.jp,200:163 404:1 Error:3,
 054348,秋田県,美郷町,https://www.town.misato.akita.jp/,300,,3,1161,5,210,https://www.town.misato.akita.jp,200:298 404:2 ConnectionError:2,
 054631,秋田県,羽後町,https://www.town.ugo.lg.jp/,300,,104,382,6,428,https://www.town.ugo.lg.jp,200:302 ConnectionError:1,
 054640,秋田県,東成瀬村,https://www.higashinaruse.com/,166,,2,406,0,35,https://vill.higashinaruse.lg.jp,200:171 404:2 503:2 ConnectionError:1 robots:1,

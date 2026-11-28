@@ -3,7 +3,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 172014,石川県,金沢市,https://www4.city.kanazawa.lg.jp/,300,,105,104,0,255,https://www4.city.kanazawa.lg.jp,200:297 404:3 ConnectionError:1
 172022,石川県,七尾市,https://www.city.nanao.lg.jp/,300,,183,858,0,451,https://www.city.nanao.lg.jp,200:299 404:3 ConnectionError:1
 172031,石川県,小松市,https://www.city.komatsu.lg.jp/,300,,376,985,0,176,https://www.city.komatsu.lg.jp,200:300 ConnectTimeout:1
-172049,石川県,輪島市,https://www.city.wajima.ishikawa.jp/,167,時間上限,141,632,0,318,https://www.city.wajima.ishikawa.jp,200:184 404:2 ConnectTimeout:8 ConnectionError:2
+172049,石川県,輪島市,https://www.city.wajima.ishikawa.jp/,300,,141,637,0,381,https://www.city.wajima.ishikawa.jp,200:321 404:3 ConnectionError:2
 172057,石川県,珠洲市,https://www.city.suzu.lg.jp/,285,,158,316,0,128,https://www.city.suzu.lg.jp,200:289 404:3 ConnectionError:1
 172065,石川県,加賀市,https://www.city.kaga.ishikawa.jp/,300,,651,2,8,44,https://www.city.kaga.ishikawa.jp,200:300 ConnectionError:2
 172073,石川県,羽咋市,https://www.city.hakui.lg.jp/,282,,6,42,0,188,https://www.city.hakui.lg.jp,200:286 ConnectionError:1

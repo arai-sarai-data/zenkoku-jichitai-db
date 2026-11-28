@@ -30,7 +30,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 282286,兵庫県,加東市,https://www.city.kato.lg.jp/,300,,127,44,0,27,https://www.city.kato.lg.jp,200:300 ConnectTimeout:1,
 282294,兵庫県,たつの市,https://www.city.tatsuno.lg.jp/,300,,70,72,0,23,https://www.city.tatsuno.lg.jp,200:300 ConnectTimeout:1,
 283011,兵庫県,猪名川町,https://www.town.inagawa.lg.jp/,300,,163,86,0,126,https://www.town.inagawa.lg.jp,200:300 404:1 ConnectionError:1,
-283657,兵庫県,多可町,https://www.town.taka.lg.jp/,278,時間上限 描画で再読,10,238,0,101,https://www.town.taka.lg.jp,200:278 Error:206,
+283657,兵庫県,多可町,https://www.town.taka.lg.jp/,299,時間上限 描画で再読,10,238,0,108,https://www.town.taka.lg.jp,200:299 Error:206,
 283819,兵庫県,稲美町,https://www.town.hyogo-inami.lg.jp/,300,,22,44,0,169,https://www.town.hyogo-inami.lg.jp,200:307 ConnectionError:1,
 283827,兵庫県,播磨町,https://www.town.harima.lg.jp/,300,,132,423,0,378,https://www.town.harima.lg.jp,200:314 404:4 ConnectionError:1,
 284424,兵庫県,市川町,https://www.town.ichikawa.lg.jp/,274,,49,99,0,113,https://www.town.ichikawa.lg.jp,200:283 ConnectionError:1 robots:1,
