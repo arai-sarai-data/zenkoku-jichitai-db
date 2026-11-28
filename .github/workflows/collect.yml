@@ -64,7 +64,10 @@ jobs:
       - name: 利用ルールの判定(原本コピーを公開してよいか)
         run: python crawler/policy.py ${{ matrix.pref }}
         continue-on-error: true
+      # 取得済みの原本は残し、未取得・失敗分だけを上乗せで取りに行く
+      # (作り直すと1団体40件の上限で以前の取得分が落ちる。2026-11-26 に約5万件消えた)
       - run: python crawler/fetch_docs.py ${{ matrix.pref }}
+        env: { INCREMENTAL: "1" }
       - run: python crawler/ocr.py ${{ matrix.pref }}
         continue-on-error: true
       - name: 途中結果を再保存(原本の取得結果を含む)
