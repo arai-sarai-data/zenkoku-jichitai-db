@@ -10,6 +10,7 @@ import json
 import os
 import subprocess
 import sys
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -34,6 +35,26 @@ def main():
         for f in as_completed([ex.submit(run, p) for p in prefs]):
             p, rc, tail = f.result()
             print(f"[{p}] rc={rc} " + " / ".join(tail), flush=True)
+            if rc is not None:
+                push(p)
+
+
+_lock = threading.Lock()
+
+
+def push(pref):
+    """1県終わるごとに結果を一時ブランチへ送る(PCの通信が途中で切れても、終わった県は残る)"""
+    branch = os.environ.get("RESULT_BRANCH")
+    if not branch:
+        return
+    with _lock:
+        for cmd in (["git", "add", f"data/docs/{pref}.csv"],
+                    ["git", "commit", "-q", "-m", f"jp results {pref}"],
+                    ["git", "push", "-q", "-f", "origin", f"HEAD:refs/heads/{branch}"]):
+            r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+            if r.returncode != 0 and cmd[1] != "commit":
+                print(f"[{pref}] 送信失敗: {' '.join(cmd[:2])} {r.stderr.strip()[:200]}", flush=True)
+                return
     # 一部の県が失敗しても、他の県の結果は保存したいので止めない
 
 
