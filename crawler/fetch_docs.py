@@ -30,11 +30,11 @@ UA = "zenkoku-jichitai-db/0.1 (public-interest open database of local government
 WAIT = 2.0
 MAX_FILES_PER_ENTITY = 40
 MAX_BYTES = 60 * 1024 * 1024
-WORKERS = 16
+WORKERS = int(os.environ.get("WORKERS", "16"))   # 同時に取りに行く団体の数
 DEAD_AFTER = 3
 DEAD_ERRORS = ("ConnectTimeout", "ConnectionError", "ReadTimeout", "HTTPError: 5", "HTTPError: 403", "SSLError")
 RETRIES = 3
-ENTITY_BUDGET = 30 * 60   # 1団体あたりの上限時間(秒)。超えた分は「時間上限」として次回取り直す
+ENTITY_BUDGET = float(os.environ.get("ENTITY_BUDGET_MIN", "30")) * 60   # 1団体あたりの上限時間(秒)。超えた分は「時間上限」として次回取り直す
 # INCREMENTAL=1: 既存の data/docs/<県>.csv で取得済みの原本は残し、未取得・失敗分だけ取りに行く
 INCREMENTAL = os.environ.get("INCREMENTAL") == "1"
 ONLY_CODES = set(filter(None, os.environ.get("ONLY_CODES", "").split(",")))
