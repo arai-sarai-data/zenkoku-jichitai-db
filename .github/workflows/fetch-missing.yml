@@ -100,15 +100,16 @@ jobs:
           PARALLEL: "8"
           PREFS: ${{ inputs.prefs }}
         run: '%PY% crawler/run_many.py'
+      # 途中で中止されても、終わった県の結果は保存する(11/29 に2時間40分分が中止で失われたため)
       - uses: actions/upload-artifact@v4
-        if: ${{ !cancelled() }}
+        if: always()
         with:
           name: docs-jp-all
           path: data/docs/*.csv
 
   save-jp:
     needs: fetch-from-japan
-    if: ${{ !cancelled() && needs.fetch-from-japan.result != 'skipped' }}
+    if: ${{ always() && needs.fetch-from-japan.result != 'skipped' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
