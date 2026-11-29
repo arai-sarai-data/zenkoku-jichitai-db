@@ -11,6 +11,10 @@ on:
         description: '一部の都道府県だけ(例: ["39","43"])。空なら全国'
         required: false
         default: ''
+      japan_only:
+        description: 'GitHub側の取得を飛ばし、国内PCでの取得だけ行う'
+        type: boolean
+        default: false
   workflow_run:
     workflows: ["recrawl-japan"]
     types: [completed]
@@ -27,6 +31,7 @@ env:
 
 jobs:
   fetch:
+    if: ${{ !inputs.japan_only }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     strategy:
@@ -49,7 +54,7 @@ jobs:
 
   save-gh:
     needs: fetch
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && !inputs.japan_only }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -77,11 +82,7 @@ jobs:
     if: ${{ !cancelled() }}
     runs-on: [self-hosted, japan]
     timeout-minutes: 600
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        pref: ${{ fromJSON(inputs.prefs || '["01","02","03","04","05","06","07","08","09","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","28","29","30","31","32","33","34","35","36","37","38","39","40","41","42","43","44","45","46","47"]') }}
+    # 県ごとのジョブに分けるとランナー1台で1県ずつしか進まないため、1つのジョブの中で複数の県を同時に取る
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
@@ -91,14 +92,19 @@ jobs:
           where py >nul 2>&1 && (echo PY=py -3>>"%GITHUB_ENV%") || (echo PY=python>>"%GITHUB_ENV%")
       - shell: cmd
         run: '%PY% -m pip install --user requests lxml openpyxl pypdf urllib3'
-      - name: 国内から、まだ取れていない分を取得
+      - name: 国内から、まだ取れていない分を取得(8県ずつ同時に)
         shell: cmd
-        env: { INCREMENTAL: "1", PYTHONIOENCODING: utf-8 }
-        run: '%PY% crawler/fetch_docs.py ${{ matrix.pref }}'
+        env:
+          INCREMENTAL: "1"
+          PYTHONIOENCODING: utf-8
+          PARALLEL: "8"
+          PREFS: ${{ inputs.prefs }}
+        run: '%PY% crawler/run_many.py'
       - uses: actions/upload-artifact@v4
+        if: ${{ !cancelled() }}
         with:
-          name: docs-jp-${{ matrix.pref }}
-          path: data/docs/${{ matrix.pref }}.csv
+          name: docs-jp-all
+          path: data/docs/*.csv
 
   save-jp:
     needs: fetch-from-japan
