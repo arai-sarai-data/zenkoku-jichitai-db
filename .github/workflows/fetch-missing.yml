@@ -98,6 +98,9 @@ jobs:
           INCREMENTAL: "1"
           PYTHONIOENCODING: utf-8
           PARALLEL: "8"
+          # 団体の多い県(北海道179団体など)で1県数時間かかったため、1団体の上限を短くし、同時に取る団体を増やす
+          WORKERS: "24"
+          ENTITY_BUDGET_MIN: "10"
           PREFS: ${{ inputs.prefs }}
         run: '%PY% crawler/run_many.py'
       # 結果は一時ブランチに git で送る(PCでは upload-artifact の部品の取得が毎回時間切れになったため)
