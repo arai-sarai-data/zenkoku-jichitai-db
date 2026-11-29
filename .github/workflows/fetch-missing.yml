@@ -92,18 +92,22 @@ jobs:
           where py >nul 2>&1 && (echo PY=py -3>>"%GITHUB_ENV%") || (echo PY=python>>"%GITHUB_ENV%")
       - shell: cmd
         run: '%PY% -m pip install --user requests lxml openpyxl pypdf urllib3'
-      - name: 国内から、まだ取れていない分を取得(8県ずつ同時に)
+      - name: 国内から、まだ取れていない分を取得(4県ずつ同時に。1県終わるごとに結果を送る)
         shell: cmd
         env:
           INCREMENTAL: "1"
           PYTHONIOENCODING: utf-8
           # 8県×24団体同時ではPCの通信が詰まり、ランナーが切断された(11/29)ため控えめに
-          PARALLEL: "6"
+          PARALLEL: "4"
+          RESULT_BRANCH: jp-results-${{ github.run_id }}
           # 団体の多い県(北海道179団体など)で1県数時間かかったため、1団体の上限を短くし、同時に取る団体を増やす
           WORKERS: "16"
           ENTITY_BUDGET_MIN: "10"
           PREFS: ${{ inputs.prefs }}
-        run: '%PY% crawler/run_many.py'
+        run: |
+          git config user.name collector-bot
+          git config user.email collector-bot@users.noreply.github.com
+          %PY% crawler/run_many.py
       # 結果は一時ブランチに git で送る(PCでは upload-artifact の部品の取得が毎回時間切れになったため)
       # 途中で中止されても、終わった県の結果は送る(11/29 に2時間40分分が中止で失われたため)
       - name: 結果を一時ブランチに送る
@@ -113,7 +117,7 @@ jobs:
           git config user.name collector-bot
           git config user.email collector-bot@users.noreply.github.com
           git add data/docs
-          git commit -q -m "jp results ${{ github.run_id }}"
+          git commit -q -m "jp results ${{ github.run_id }}" || echo 変更なし
           git push -f origin HEAD:refs/heads/jp-results-${{ github.run_id }}
 
   save-jp:
