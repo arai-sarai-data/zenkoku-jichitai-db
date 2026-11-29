@@ -16,7 +16,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 122165,千葉県,習志野市,https://www.city.narashino.lg.jp/,300,,234,102,0,48,https://www.city.narashino.lg.jp,200:300 ConnectionError:1
 122173,千葉県,柏市,https://www.city.kashiwa.lg.jp/,300,,124,12,0,323,https://www.city.kashiwa.lg.jp,200:234 404:66 ConnectionError:1
 122181,千葉県,勝浦市,https://www.city.katsuura.lg.jp/,300,,20,8,0,157,https://www.city.katsuura.lg.jp,200:302 ConnectionError:1
-122190,千葉県,市原市,https://www.city.ichihara.chiba.jp/,300,描画で再読,657,180,0,232,https://www.city.ichihara.chiba.jp,200:300 403:1 Error:2
+122190,千葉県,市原市,https://www.city.ichihara.chiba.jp/,300,描画で再読,657,180,0,232,https://www.city.ichihara.chiba.jp,200:300 Error:2
 122203,千葉県,流山市,https://www.city.nagareyama.chiba.jp/,300,,807,178,0,122,https://www.city.nagareyama.chiba.jp,200:300 ConnectionError:2
 122211,千葉県,八千代市,https://www.city.yachiyo.chiba.jp/,300,,487,83,0,357,https://www.city.yachiyo.lg.jp,200:300 ConnectionError:3
 122220,千葉県,我孫子市,https://www.city.abiko.chiba.jp/,300,,1219,10,0,463,https://www.city.abiko.chiba.jp,200:312 ConnectionError:2
@@ -40,7 +40,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 123226,千葉県,酒々井町,https://www.town.shisui.chiba.jp/,300,,243,3,0,211,https://www.town.shisui.chiba.jp,200:324 404:4 ConnectionError:2
 123293,千葉県,栄町,https://www.town.sakae.chiba.jp/,300,,191,156,0,145,https://www.town.sakae.chiba.jp,200:289 404:11 ConnectTimeout:1 ConnectionError:1
 123421,千葉県,神崎町,https://www.town.kozaki.chiba.jp/,300,,191,70,0,99,https://www.town.kozaki.chiba.jp,200:290 403:9 404:2 ConnectionError:2
-123471,千葉県,多古町,https://www.town.tako.chiba.jp/,254,時間上限,106,966,0,239,https://www.town.tako.chiba.jp,200:283 403:1 404:4 ConnectionError:2
+123471,千葉県,多古町,https://www.town.tako.chiba.jp/,300,,265,966,0,239,https://www.town.tako.chiba.jp,200:329 403:1 404:4 ConnectionError:2
 123498,千葉県,東庄町,https://www.town.tohnosho.chiba.jp/,300,,16,37,0,138,https://www.town.tohnosho.chiba.jp,200:300 ConnectTimeout:1 ConnectionError:3
 124036,千葉県,九十九里町,https://www.town.kujukuri.chiba.jp/,300,,44,35,0,95,https://www.town.kujukuri.chiba.jp,200:301 ConnectionError:2
 124095,千葉県,芝山町,https://www.town.shibayama.lg.jp/,300,,142,437,0,187,https://www.town.shibayama.lg.jp,200:329 ConnectionError:1
