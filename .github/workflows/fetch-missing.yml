@@ -100,12 +100,17 @@ jobs:
           PARALLEL: "8"
           PREFS: ${{ inputs.prefs }}
         run: '%PY% crawler/run_many.py'
-      # 途中で中止されても、終わった県の結果は保存する(11/29 に2時間40分分が中止で失われたため)
-      - uses: actions/upload-artifact@v4
+      # 結果は一時ブランチに git で送る(PCでは upload-artifact の部品の取得が毎回時間切れになったため)
+      # 途中で中止されても、終わった県の結果は送る(11/29 に2時間40分分が中止で失われたため)
+      - name: 結果を一時ブランチに送る
         if: always()
-        with:
-          name: docs-jp-all
-          path: data/docs/*.csv
+        shell: cmd
+        run: |
+          git config user.name collector-bot
+          git config user.email collector-bot@users.noreply.github.com
+          git add data/docs
+          git commit -q -m "jp results ${{ github.run_id }}"
+          git push -f origin HEAD:refs/heads/jp-results-${{ github.run_id }}
 
   save-jp:
     needs: fetch-from-japan
@@ -114,12 +119,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: main }
-      - uses: actions/download-artifact@v4
-        with: { pattern: "docs-jp-*", path: dl }
       - name: 国内PCからの取得結果を反映
         run: |
-          mkdir -p data/docs
-          for d in dl/docs-jp-*; do cp -f $d/*.csv data/docs/ 2>/dev/null || true; done
+          if git fetch -q origin jp-results-${{ github.run_id }}; then
+            git checkout FETCH_HEAD -- data/docs
+          else
+            echo "国内PCの結果ブランチがない"
+          fi
           # 丸ごと上書きすると、この取得の開始後に他の処理が足した取得済みの行が消えるので戻す
           python3 crawler/restore_docs.py HEAD
           python3 crawler/docs_summary.py
@@ -130,3 +136,4 @@ jobs:
           git add data/docs
           git commit -m "fetch-missing(japan): $(date +%Y-%m-%d) [skip ci]" || echo "no changes"
           for i in 1 2 3; do git pull -q --rebase --autostash && git push && break; sleep 10; done
+          git push -q origin --delete jp-results-${{ github.run_id }} || true
