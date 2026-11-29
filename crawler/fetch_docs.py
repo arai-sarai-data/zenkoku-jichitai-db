@@ -31,6 +31,8 @@ WAIT = 2.0
 MAX_FILES_PER_ENTITY = 40
 MAX_BYTES = 60 * 1024 * 1024
 WORKERS = 16
+DEAD_AFTER = 3
+DEAD_ERRORS = ("ConnectTimeout", "ConnectionError", "ReadTimeout", "HTTPError: 5", "HTTPError: 403", "SSLError")
 RETRIES = 3
 ENTITY_BUDGET = 30 * 60   # 1団体あたりの上限時間(秒)。超えた分は「時間上限」として次回取り直す
 # INCREMENTAL=1: 既存の data/docs/<県>.csv で取得済みの原本は残し、未取得・失敗分だけ取りに行く
@@ -198,6 +200,7 @@ def process_entity(args):
     sess.headers["User-Agent"] = UA
     robots = {}
     last = defaultdict(float)
+    fails = defaultdict(int)   # サイトごとの連続失敗回数
     results = []
     started = time.time()
     for r in pick(rows):
@@ -218,6 +221,12 @@ def process_entity(args):
             robots[host] = rp
         rec = {"code": code, "kind": r["kind"], "url": url, "link_text": r["link_text"], "found_on": r["found_on"],
                "sha256": "", "bytes": 0, "pages": 0, "text_chars": 0, "needs_ocr": "", "stored_as": "", "error": ""}
+        # 同じサイトで接続失敗が3回続いたら、そのサイトの残りは今回は飛ばして次回に回す
+        # (止まっているサイトで1件ごとに接続待ちを繰り返し、国内PCで1県1時間以上かかっていたため)
+        if fails[host] >= DEAD_AFTER:
+            rec["error"] = "同じサイトで失敗が続いたため次回取り直し"
+            results.append(rec)
+            continue
         if not robots[host].can_fetch(UA, url):
             rec["error"] = "robots"
             results.append(rec)
@@ -228,9 +237,12 @@ def process_entity(args):
         last[host] = time.time()
         data, err = download(sess, url, r.get("found_on", ""))
         if err:
+            if err.startswith(DEAD_ERRORS):
+                fails[host] += 1
             rec["error"] = err
             results.append(rec)
             continue
+        fails[host] = 0
         sha = hashlib.sha256(data).hexdigest()
         ext = sniff_ext(data, url)
         if ext is None:
