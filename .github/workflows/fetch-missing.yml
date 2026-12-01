@@ -98,10 +98,11 @@ jobs:
           INCREMENTAL: "1"
           PYTHONIOENCODING: utf-8
           # 8県×24団体同時ではPCの通信が詰まり、ランナーが切断された(11/29)ため控えめに
-          PARALLEL: "4"
+          # 4県同時でもランナーの通信切れが続いた(11/29)ため、さらに控えめに
+          PARALLEL: "2"
           RESULT_BRANCH: jp-results-${{ github.run_id }}
           # 団体の多い県(北海道179団体など)で1県数時間かかったため、1団体の上限を短くし、同時に取る団体を増やす
-          WORKERS: "16"
+          WORKERS: "8"
           ENTITY_BUDGET_MIN: "10"
           PREFS: ${{ inputs.prefs }}
         run: |
