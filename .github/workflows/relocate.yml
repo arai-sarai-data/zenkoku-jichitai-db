@@ -1,0 +1,36 @@
+name: relocate
+
+# リンク切れ(404・410)の原本の移転先を、見つけたページから探し直して URL を差し替える
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: write-docs, cancel-in-progress: false }
+
+jobs:
+  relocate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests lxml
+      - name: 移転先を探す
+        run: python crawler/relocate.py
+      - name: 保存(衝突したら最新の main に対してやり直す)
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp -r data/docs data/links /tmp/keep/
+          for i in 1 2 3 4 5 6; do
+            git add data/docs data/links
+            git commit -q -m "relocate: リンク切れの移転先を差し替え [skip ci]" || exit 0
+            git push && exit 0
+            sleep $((i * 10))
+            git fetch -q origin main && git reset -q --hard origin/main
+            python crawler/relocate.py
+          done
+          exit 1
