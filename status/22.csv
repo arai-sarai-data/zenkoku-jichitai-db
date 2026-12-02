@@ -1,37 +1,37 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
-220001,静岡県,静岡県,https://www.pref.shizuoka.jp,300,,1667,623,0,249,https://www.pref.shizuoka.jp,200:300 ConnectionError:2
-221007,静岡県,静岡市,https://www.city.shizuoka.lg.jp/,300,,169,125,0,300,https://www.city.shizuoka.lg.jp,200:300 404:1 ConnectionError:1
+220001,静岡県,静岡県,https://www.pref.shizuoka.jp,300,,1671,625,0,249,https://www.pref.shizuoka.jp,200:300 ConnectionError:2
+221007,静岡県,静岡市,https://www.city.shizuoka.lg.jp/,300,,170,125,0,304,https://www.city.shizuoka.lg.jp,200:300 404:1 ConnectionError:1
 221309,静岡県,浜松市,https://www.city.hamamatsu.shizuoka.jp/,300,,1216,344,0,109,https://www.city.hamamatsu.shizuoka.jp,200:299 404:1 ConnectionError:2
 222038,静岡県,沼津市,https://www.city.numazu.shizuoka.jp/,300,,392,106,0,447,https://www.city.numazu.shizuoka.jp,200:300 ConnectionError:1
 222054,静岡県,熱海市,https://www.city.atami.lg.jp/,300,,341,1053,0,102,https://www.city.atami.lg.jp,200:300 ConnectionError:1
-222062,静岡県,三島市,https://www.city.mishima.shizuoka.jp/,300,,224,85,9,317,https://www.city.mishima.shizuoka.jp,200:300 ConnectionError:2
+222062,静岡県,三島市,https://www.city.mishima.shizuoka.jp/,300,,224,86,9,317,https://www.city.mishima.shizuoka.jp,200:300 ConnectionError:2
 222071,静岡県,富士宮市,https://www.city.fujinomiya.lg.jp/,300,,105,249,0,356,https://www.city.fujinomiya.lg.jp,200:298 403:1 404:3 ConnectionError:1
-222089,静岡県,伊東市,https://www.city.ito.shizuoka.jp/,300,,296,0,0,196,https://www.city.ito.shizuoka.jp,200:300 ConnectionError:2
+222089,静岡県,伊東市,https://www.city.ito.shizuoka.jp/,300,,297,0,0,196,https://www.city.ito.shizuoka.jp,200:300 ConnectionError:2
 222097,静岡県,島田市,https://www.city.shimada.shizuoka.jp/,300,,403,12,0,663,https://www.city.shimada.shizuoka.jp,200:300 403:1 404:5 ConnectionError:2
 222101,静岡県,富士市,https://www.city.fuji.shizuoka.jp/,300,,37,26,2,846,https://www.city.fuji.shizuoka.jp,200:302 ConnectionError:2
-222119,静岡県,磐田市,https://www.city.iwata.shizuoka.jp/,300,,136,431,0,236,https://www.city.iwata.shizuoka.jp,200:308 ConnectionError:2 robots:2
+222119,静岡県,磐田市,https://www.city.iwata.shizuoka.jp/,300,,137,428,0,246,https://www.city.iwata.shizuoka.jp,200:308 ConnectionError:2 robots:2
 222127,静岡県,焼津市,https://www.city.yaizu.lg.jp/,300,,305,445,29,654,https://www.city.yaizu.lg.jp,200:300 ConnectTimeout:1
-222135,静岡県,掛川市,https://www.city.kakegawa.shizuoka.jp/,300,,123,36,5,234,https://www.city.kakegawa.shizuoka.jp,200:297 404:3 ConnectionError:2
+222135,静岡県,掛川市,https://www.city.kakegawa.shizuoka.jp/,300,,125,36,5,259,https://www.city.kakegawa.shizuoka.jp,200:296 404:4 ConnectionError:2
 222143,静岡県,藤枝市,https://www.city.fujieda.shizuoka.jp/,300,,472,51,3,309,https://www.city.fujieda.shizuoka.jp,200:300 ConnectionError:2
 222151,静岡県,御殿場市,https://www.city.gotemba.lg.jp/,300,,235,362,6,394,https://www.city.gotemba.lg.jp,200:297 404:4 ConnectionError:1
-222160,静岡県,袋井市,https://www.city.fukuroi.shizuoka.jp/,300,,154,38,0,70,https://www.city.fukuroi.shizuoka.jp,200:302 404:1 ConnectionError:2
+222160,静岡県,袋井市,https://www.city.fukuroi.shizuoka.jp/,300,,154,38,0,71,https://www.city.fukuroi.shizuoka.jp,200:302 404:1 ConnectionError:2
 222194,静岡県,下田市,https://www.city.shimoda.shizuoka.jp/,300,,48,332,0,420,https://www.city.shimoda.shizuoka.jp,200:300 404:1 ConnectionError:1
-222208,静岡県,裾野市,https://www.city.susono.shizuoka.jp/,300,,165,1446,0,105,https://www.city.susono.shizuoka.jp,200:302 ConnectionError:2
-222216,静岡県,湖西市,https://www.city.kosai.shizuoka.jp/,300,,260,69,0,261,https://www.city.kosai.shizuoka.jp,200:300 ConnectionError:2
-222224,静岡県,伊豆市,https://www.city.izu.shizuoka.jp/,300,,9,120,0,40,https://www.city.izu.shizuoka.jp,200:300 404:1 ConnectionError:2
+222208,静岡県,裾野市,https://www.city.susono.shizuoka.jp/,300,,165,1445,0,105,https://www.city.susono.shizuoka.jp,200:302 ConnectionError:2
+222216,静岡県,湖西市,https://www.city.kosai.shizuoka.jp/,300,,283,69,0,290,https://www.city.kosai.shizuoka.jp,200:300 ConnectionError:2
+222224,静岡県,伊豆市,https://www.city.izu.shizuoka.jp/,300,,9,121,0,40,https://www.city.izu.shizuoka.jp,200:300 404:1 ConnectionError:2
 222232,静岡県,御前崎市,https://www.city.omaezaki.shizuoka.jp/,300,,192,440,0,54,https://www.city.omaezaki.shizuoka.jp,200:300 ConnectionError:2
 222241,静岡県,菊川市,https://www.city.kikugawa.shizuoka.jp/,300,,549,185,0,262,https://www.city.kikugawa.shizuoka.jp,200:285 404:15 ConnectionError:2
-222259,静岡県,伊豆の国市,https://www.city.izunokuni.shizuoka.jp/,300,,161,508,0,150,https://www.city.izunokuni.shizuoka.jp,200:302 ConnectionError:2
-222267,静岡県,牧之原市,https://www.city.makinohara.shizuoka.jp/,300,,78,319,0,299,https://www.city.makinohara.shizuoka.jp,200:301 ConnectTimeout:1 ConnectionError:1
-223018,静岡県,東伊豆町,https://www.town.higashiizu.lg.jp/,300,,165,12,0,168,https://www.town.higashiizu.lg.jp,200:312 ConnectionError:1
+222259,静岡県,伊豆の国市,https://www.city.izunokuni.shizuoka.jp/,300,,168,508,0,152,https://www.city.izunokuni.shizuoka.jp,200:302 ConnectionError:2
+222267,静岡県,牧之原市,https://www.city.makinohara.shizuoka.jp/,300,,78,326,0,299,https://www.city.makinohara.shizuoka.jp,200:301 ConnectTimeout:1 ConnectionError:1
+223018,静岡県,東伊豆町,https://www.town.higashiizu.lg.jp/,300,,167,11,0,168,https://www.town.higashiizu.lg.jp,200:312 ConnectionError:1
 223026,静岡県,河津町,https://www.town.kawazu.shizuoka.jp/,300,,92,46,0,125,https://www.town.kawazu.shizuoka.jp,200:299 404:1 ConnectionError:1
 223042,静岡県,南伊豆町,https://www.town.minamiizu.shizuoka.jp/,300,,287,175,0,161,https://www.town.minamiizu.shizuoka.jp,200:411 404:1 ConnectionError:2
-223051,静岡県,松崎町,https://www.town.matsuzaki.shizuoka.jp/,250,,13,2,0,110,https://www.town.matsuzaki.shizuoka.jp,200:255 404:1 ConnectTimeout:1 ConnectionError:2
+223051,静岡県,松崎町,https://www.town.matsuzaki.shizuoka.jp/,251,,13,2,0,110,https://www.town.matsuzaki.shizuoka.jp,200:256 404:1 ConnectTimeout:1 ConnectionError:2
 223069,静岡県,西伊豆町,https://www.town.nishiizu.shizuoka.jp/,187,,65,106,0,241,https://www.town.nishiizu.shizuoka.jp,200:184 404:3 ConnectionError:2
-223255,静岡県,函南町,https://www.town.kannami.shizuoka.jp/,300,,69,555,0,142,https://www.town.kannami.shizuoka.jp,200:300 ConnectionError:2
+223255,静岡県,函南町,https://www.town.kannami.shizuoka.jp/,300,,69,557,0,143,https://www.town.kannami.shizuoka.jp,200:300 ConnectionError:2
 223417,静岡県,清水町,https://www.town.shimizu.shizuoka.jp/,173,,5,154,0,113,https://www.town.shimizu.shizuoka.jp,200:173 404:1 ConnectionError:2
-223425,静岡県,長泉町,https://www.town.nagaizumi.lg.jp/,300,,10,360,0,285,https://www.town.nagaizumi.lg.jp,200:300 404:1 ConnectionError:1
+223425,静岡県,長泉町,https://www.town.nagaizumi.lg.jp/,300,,10,363,0,285,https://www.town.nagaizumi.lg.jp,200:300 404:1 ConnectionError:1
 223441,静岡県,小山町,https://www.fuji-oyama.jp/,300,,237,150,0,268,https://www.fuji-oyama.jp,200:299 404:1 ConnectionError:1
 224243,静岡県,吉田町,https://www.town.yoshida.shizuoka.jp/,300,,110,1271,0,129,https://www.town.yoshida.shizuoka.jp,200:301 ConnectionError:2
-224294,静岡県,川根本町,https://www.town.kawanehon.shizuoka.jp/,300,,226,70,0,128,https://www.town.kawanehon.shizuoka.jp,200:302 ConnectionError:2
+224294,静岡県,川根本町,https://www.town.kawanehon.shizuoka.jp/,300,,226,70,0,131,https://www.town.kawanehon.shizuoka.jp,200:302 ConnectionError:2
 224618,静岡県,森町,https://www.town.morimachi.shizuoka.jp/,300,,325,90,1,142,https://www.town.morimachi.shizuoka.jp,200:301 ConnectionError:2
