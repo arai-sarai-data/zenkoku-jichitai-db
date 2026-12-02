@@ -15,14 +15,14 @@ code,name,policy_url,reuse,link,evidence
 012131,苫小牧市,https://www.city.tomakomai.hokkaido.jp/copyright.html,consult,unknown,掲載している記事や写真の無断使用はお断りします。
 012149,稚内市,https://www.city.wakkanai.hokkaido.jp/disclaimer.html,consult,free,掲載されている文書や画像等は、「私的使用のための複製」や「引用」など法的に認められている場合を除き、稚内市の許可なく、複製、転載、改変、印刷、販売、配布することを禁止します。
 012157,美唄市,https://www.city.bibai.hokkaido.jp/soshiki/2/1375.html,consult,unknown,私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。
-012165,芦別市,https://www.city.ashibetsu.hokkaido.jp/link-koho-ashibetsu/5700.html?redirect=https%3A%2F%2Fwww.city.ashibetsu.hokkaido.jp%2Fdocs%2F3183287.html,unknown,unknown,
+012165,芦別市,https://www.city.ashibetsu.hokkaido.jp/link-koho-ashibetsu/5700.html?redirect=https%3A%2F%2Fwww.city.ashibetsu.hokkaido.jp%2Fdocs%2F3275702.html,unknown,unknown,
 012173,江別市,https://www.city.ebetsu.hokkaido.jp/soshiki/koucho/7269.html,consult,free,江別市公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
 012181,赤平市,,unknown,unknown,
 012190,紋別市,https://mombetsu.jp/content/?content=1034,unknown,free,
 012203,士別市,https://www.city.shibetsu.lg.jp/1881.html,unknown,free,
 012211,名寄市,,unknown,unknown,
 012220,三笠市,https://www.city.mikasa.hokkaido.jp/hotnews/detail/00000002.html,consult,notice,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、三笠市の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
-012238,根室市,https://www.city.nemuro.hokkaido.jp/lifeinfo/jyuyo/15493.html,unknown,unknown,
+012238,根室市,,unknown,unknown,
 012246,千歳市,https://www.city.chitose.lg.jp/1003243.html,consult,free,私的使用のための複製や、引用など著作権法上認められた場合を除き、本ホームページに掲載している著作物は、権利者の許可なく使用・転載することはできません。
 012254,滝川市,https://www.city.takikawa.lg.jp/site/userguide/,unknown,unknown,
 012262,砂川市,https://www.city.sunagawa.hokkaido.jp/website/chosakuken.html,consult,unknown,｢私的使用｣や｢引用｣など著作権法上認められる場合を除き、砂川市の許可なく文書・写真などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
@@ -51,7 +51,7 @@ code,name,policy_url,reuse,link,evidence
 013633,厚沢部町,https://www.town.assabu.lg.jp/page/1797.html,consult,notice,これらの情報の「私的使用のための複製」や「引用」などは、著作権法上で認められた場合を除き、厚沢部町の許可なく複製、転用等をすることは法律で禁止されています。
 013641,乙部町,https://www.town.otobe.lg.jp/info/e0taal00000001j0.html,unknown,unknown,
 013676,奥尻町,https://www.town.okushiri.lg.jp/hotnews/detail/00000002.html,consult,free,当サイトの情報の全部又は一部については、私的使用や引用等、著作権法上認められる場合を除き無断で転載することはできません。
-013706,今金町,https://www.town.imakane.lg.jp/gyousei/gyousei_info/post_4964.html,unknown,unknown,
+013706,今金町,,unknown,unknown,
 013714,せたな町,https://www.town.setana.lg.jp/link,unknown,unknown,
 013919,島牧村,,unknown,unknown,
 013927,寿都町,http://www.town.suttu.lg.jp/life/detail.php?id=195,unknown,unknown,
@@ -63,7 +63,7 @@ code,name,policy_url,reuse,link,evidence
 013986,喜茂別町,https://www.town.kimobetsu.hokkaido.jp/detail.php?content=227,unknown,unknown,
 013994,京極町,https://www.town-kyogoku.jp/page/1439.html,unknown,unknown,
 014001,倶知安町,https://www.town.kutchan.hokkaido.jp/town_administration/about/,consult,free,著作権法上、認められた場合を除き、無断で複製・転用することはできません。
-014010,共和町,,unknown,unknown,
+014010,共和町,https://www.town.kyowa.hokkaido.jp/content/?content=345,unknown,unknown,
 014028,岩内町,https://www.town.iwanai.hokkaido.jp/?p=31852,consult,unknown,著作権法上、認められた場合を除き、無断で複製・転用することはできません。
 014036,泊村,https://www.vill.tomari.hokkaido.jp/menseki.html,consult,free,個人的な使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを無断で複製・転載することを禁止します。
 014044,神恵内村,https://www.vill.kamoenai.hokkaido.jp/hotnews/detail/00000004.html,unknown,unknown,

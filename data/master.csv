@@ -61,7 +61,7 @@ code,pref,name,kind,official_url,url_check
 012131,北海道,苫小牧市,市,https://www.city.tomakomai.hokkaido.jp,ok
 012149,北海道,稚内市,市,https://www.city.wakkanai.hokkaido.jp/,ok
 012157,北海道,美唄市,市,https://www.city.bibai.hokkaido.jp/,ok
-012165,北海道,芦別市,市,https://www.city.ashibetsu.hokkaido.jp/,ng
+012165,北海道,芦別市,市,https://www.city.ashibetsu.hokkaido.jp/,ok
 012173,北海道,江別市,市,https://www.city.ebetsu.hokkaido.jp/,ok
 012181,北海道,赤平市,市,https://www.city.akabira.hokkaido.jp/,ok
 012190,北海道,紋別市,市,https://mombetsu.jp/,ok
@@ -78,7 +78,7 @@ code,pref,name,kind,official_url,url_check
 012301,北海道,登別市,市,https://www.city.noboribetsu.lg.jp/,ok
 012319,北海道,恵庭市,市,https://www.city.eniwa.hokkaido.jp/,ok
 012335,北海道,伊達市,市,https://www.city.date.hokkaido.jp/,ok
-012343,北海道,北広島市,市,https://www.city.kitahiroshima.hokkaido.jp/,ng
+012343,北海道,北広島市,市,https://www.city.kitahiroshima.hokkaido.jp/,ok
 012351,北海道,石狩市,市,https://www.city.ishikari.hokkaido.jp/,ok
 012360,北海道,北斗市,市,https://www.city.hokuto.hokkaido.jp/,ok
 022012,青森県,青森市,市,https://www.city.aomori.aomori.jp/,ok
@@ -563,7 +563,7 @@ code,pref,name,kind,official_url,url_check
 262081,京都府,向日市,市,https://www.city.muko.kyoto.jp/,ok
 262099,京都府,長岡京市,市,https://www.city.nagaokakyo.lg.jp/,ok
 262102,京都府,八幡市,市,https://www.city.yawata.kyoto.jp/,ok
-262111,京都府,京田辺市,市,https://www.city.kyotanabe.lg.jp/,ok
+262111,京都府,京田辺市,市,https://www.city.kyotanabe.lg.jp/,ng
 262129,京都府,京丹後市,市,https://www.city.kyotango.lg.jp/,ok
 262137,京都府,南丹市,市,https://www.city.nantan.kyoto.jp/www/,ok
 262145,京都府,木津川市,市,https://www.city.kizugawa.lg.jp/,ok
@@ -756,7 +756,7 @@ code,pref,name,kind,official_url,url_check
 402133,福岡県,行橋市,市,https://www.city.yukuhashi.fukuoka.jp/,ok
 402141,福岡県,豊前市,市,https://www.city.buzen.lg.jp/,ok
 402150,福岡県,中間市,市,https://www.city.nakama.lg.jp/,ok
-402168,福岡県,小郡市,市,https://www.city.ogori.fukuoka.jp/,unreachable
+402168,福岡県,小郡市,市,https://www.city.ogori.fukuoka.jp/,ok
 402176,福岡県,筑紫野市,市,https://www.city.chikushino.fukuoka.jp/,ok
 402184,福岡県,春日市,市,https://www.city.kasuga.fukuoka.jp/,ok
 402192,福岡県,大野城市,市,https://www.city.onojo.fukuoka.jp/,ok
@@ -889,13 +889,13 @@ code,pref,name,kind,official_url,url_check
 013986,北海道,喜茂別町,町村,https://www.town.kimobetsu.hokkaido.jp/,ok
 013994,北海道,京極町,町村,https://www.town-kyogoku.jp/,ok
 014001,北海道,倶知安町,町村,https://www.town.kutchan.hokkaido.jp/,ok
-014010,北海道,共和町,町村,https://www.town.kyowa.hokkaido.jp/,unreachable
+014010,北海道,共和町,町村,https://www.town.kyowa.hokkaido.jp/,ok
 014028,北海道,岩内町,町村,https://www.town.iwanai.hokkaido.jp/,ok
 014036,北海道,泊村,町村,https://www.vill.tomari.hokkaido.jp/,ok
 014044,北海道,神恵内村,町村,https://www.vill.kamoenai.hokkaido.jp/,ok
 014052,北海道,積丹町,町村,https://www.town.shakotan.lg.jp/,ok
 014061,北海道,古平町,町村,https://www.town.furubira.lg.jp/,ok
-014079,北海道,仁木町,町村,https://www.town.niki.hokkaido.jp/,unreachable
+014079,北海道,仁木町,町村,https://www.town.niki.hokkaido.jp/,ok
 014087,北海道,余市町,町村,https://www.town.yoichi.hokkaido.jp/,ok
 014095,北海道,赤井川村,町村,https://www.akaigawa.com/,ok
 014231,北海道,南幌町,町村,https://www.town.nanporo.hokkaido.jp/,ok
@@ -923,7 +923,7 @@ code,pref,name,kind,official_url,url_check
 014605,北海道,上富良野町,町村,https://www.town.kamifurano.hokkaido.jp/,ok
 014613,北海道,中富良野町,町村,https://www.town.nakafurano.lg.jp/,ok
 014621,北海道,南富良野町,町村,https://www.town.minamifurano.hokkaido.jp/,ok
-014630,北海道,占冠村,町村,https://www.vill.shimukappu.lg.jp/,unreachable
+014630,北海道,占冠村,町村,https://www.vill.shimukappu.lg.jp/,ok
 014648,北海道,和寒町,町村,https://www.town.wassamu.hokkaido.jp/,ok
 014656,北海道,剣淵町,町村,https://www.town.kembuchi.hokkaido.jp/,ok
 014681,北海道,下川町,町村,https://www.town.shimokawa.hokkaido.jp/,ok
@@ -942,7 +942,7 @@ code,pref,name,kind,official_url,url_check
 015121,北海道,浜頓別町,町村,http://www.town.hamatonbetsu.hokkaido.jp/,ok
 015130,北海道,中頓別町,町村,https://www.town.nakatombetsu.hokkaido.jp/,ok
 015148,北海道,枝幸町,町村,https://www.esashi.jp/,ok
-015164,北海道,豊富町,町村,https://www.town.toyotomi.hokkaido.jp/,unreachable
+015164,北海道,豊富町,町村,https://www.town.toyotomi.hokkaido.jp/,ok
 015172,北海道,礼文町,町村,https://www.town.rebun.hokkaido.jp/,ok
 015181,北海道,利尻町,町村,https://www.town.rishiri.hokkaido.jp/,unreachable
 015199,北海道,利尻富士町,町村,https://www.town.rishirifuji.hokkaido.jp/rishirifuji/,ok
@@ -1034,7 +1034,7 @@ code,pref,name,kind,official_url,url_check
 024431,青森県,田子町,町村,https://www.town.takko.lg.jp/,ok
 024457,青森県,南部町,町村,https://www.town.aomori-nanbu.lg.jp/,ok
 024465,青森県,階上町,町村,https://www.town.hashikami.lg.jp/,ok
-024503,青森県,新郷村,町村,http://www.vill.shingo.aomori.jp/,unreachable
+024503,青森県,新郷村,町村,http://www.vill.shingo.aomori.jp/,ok
 033014,岩手県,雫石町,町村,https://www.town.shizukuishi.iwate.jp/,ok
 033022,岩手県,葛巻町,町村,https://www.town.kuzumaki.iwate.jp/,ok
 033031,岩手県,岩手町,町村,https://town.iwate.iwate.jp/,ok
@@ -1213,7 +1213,7 @@ code,pref,name,kind,official_url,url_check
 113484,埼玉県,鳩山町,町村,https://www.town.hatoyama.saitama.jp/,ok
 113492,埼玉県,ときがわ町,町村,https://www.town.tokigawa.lg.jp/,ok
 113611,埼玉県,横瀬町,町村,https://www.town.yokoze.saitama.jp/,unreachable
-113620,埼玉県,皆野町,町村,https://www.town.minano.saitama.jp/,ng
+113620,埼玉県,皆野町,町村,https://www.town.minano.saitama.jp/,ok
 113638,埼玉県,長瀞町,町村,https://www.town.nagatoro.saitama.jp/,ok
 113654,埼玉県,小鹿野町,町村,https://www.town.ogano.lg.jp/,ok
 113697,埼玉県,東秩父村,町村,https://www.vill.higashichichibu.saitama.jp/,ok
@@ -1604,7 +1604,7 @@ code,pref,name,kind,official_url,url_check
 383864,愛媛県,久万高原町,町村,https://www.kumakogen.jp/,ok
 384011,愛媛県,松前町,町村,https://www.town.masaki.ehime.jp/,ok
 384020,愛媛県,砥部町,町村,https://www.town.tobe.ehime.jp/,ok
-384224,愛媛県,内子町,町村,https://www.town.uchiko.ehime.jp/,unreachable
+384224,愛媛県,内子町,町村,https://www.town.uchiko.ehime.jp/,ok
 384429,愛媛県,伊方町,町村,https://www.town.ikata.ehime.jp/,ok
 384844,愛媛県,松野町,町村,https://www.town.matsuno.ehime.jp/,ok
 384887,愛媛県,鬼北町,町村,https://www.town.kihoku.ehime.jp/,ok
@@ -1615,7 +1615,7 @@ code,pref,name,kind,official_url,url_check
 393045,高知県,安田町,町村,https://www.town.yasuda.kochi.jp/,ok
 393053,高知県,北川村,町村,https://www.kitagawamura.jp/,ok
 393061,高知県,馬路村,町村,https://vill.umaji.lg.jp/,ok
-393070,高知県,芸西村,町村,https://www.vill.geisei.kochi.jp/,unreachable
+393070,高知県,芸西村,町村,https://www.vill.geisei.kochi.jp/,ok
 393410,高知県,本山町,町村,https://www.town.motoyama.kochi.jp/,ok
 393444,高知県,大豊町,町村,https://www.town.otoyo.kochi.jp/,ok
 393631,高知県,土佐町,町村,http://www.town.tosa.kochi.jp/,ok
@@ -1656,7 +1656,7 @@ code,pref,name,kind,official_url,url_check
 406040,福岡県,糸田町,町村,https://www.town.itoda.lg.jp/,ok
 406058,福岡県,川崎町,町村,https://www.town-kawasaki.com/,ok
 406082,福岡県,大任町,町村,https://www.town.oto.fukuoka.jp/,ok
-406091,福岡県,赤村,町村,https://www.akamura.net/,ok
+406091,福岡県,赤村,町村,https://www.akamura.net/,unreachable
 406104,福岡県,福智町,町村,https://www.town.fukuchi.lg.jp/,ok
 406210,福岡県,苅田町,町村,https://www.town.kanda.lg.jp/,ok
 406252,福岡県,みやこ町,町村,https://www.town.miyako.lg.jp/,ok

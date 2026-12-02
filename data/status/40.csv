@@ -1,62 +1,62 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
 400009,福岡県,福岡県,https://www.pref.fukuoka.lg.jp/,300,,2316,318,1281,282,https://www.pref.fukuoka.lg.jp,200:299 404:1 ConnectionError:1
 401005,福岡県,北九州市,https://www.city.kitakyushu.lg.jp/,300,,530,268,0,199,https://www.city.kitakyushu.lg.jp,200:299 404:1 ConnectionError:1
-401307,福岡県,福岡市,https://www.city.fukuoka.lg.jp/,300,,389,136,0,5184,https://www.city.fukuoka.lg.jp,200:288 403:14 404:3 ConnectionError:1
+401307,福岡県,福岡市,https://www.city.fukuoka.lg.jp/,300,,607,20,0,8533,https://www.city.fukuoka.lg.jp,200:300 ConnectionError:1
 402028,福岡県,大牟田市,https://www.city.omuta.lg.jp/,300,,517,198,0,131,https://www.city.omuta.lg.jp,200:300 ConnectionError:1
 402036,福岡県,久留米市,https://www.city.kurume.fukuoka.jp/,300,,238,3462,0,6,https://www.city.kurume.fukuoka.jp,200:300 ConnectTimeout:1 ConnectionError:1
 402044,福岡県,直方市,https://www.city.nogata.fukuoka.jp/,300,描画で再読,4,475,0,273,https://www.city.nogata.fukuoka.jp,200:300 404:1 Error:2
-402052,福岡県,飯塚市,https://www.city.iizuka.lg.jp/,300,,163,86,0,379,https://www.city.iizuka.lg.jp,200:299 404:1 ConnectTimeout:1 ConnectionError:1
-402061,福岡県,田川市,https://www.joho.tagawa.fukuoka.jp/,201,,163,269,0,82,https://www.joho.tagawa.fukuoka.jp,200:199 404:2 ConnectionError:1
-402079,福岡県,柳川市,https://www.city.yanagawa.fukuoka.jp/,300,,104,1432,0,66,https://www.city.yanagawa.fukuoka.jp,200:307 404:2 ConnectionError:2
+402052,福岡県,飯塚市,https://www.city.iizuka.lg.jp/,300,,163,86,0,380,https://www.city.iizuka.lg.jp,200:299 404:1 ConnectTimeout:1 ConnectionError:1
+402061,福岡県,田川市,https://www.joho.tagawa.fukuoka.jp/,203,,163,269,0,82,https://www.joho.tagawa.fukuoka.jp,200:201 404:2 ConnectionError:1
+402079,福岡県,柳川市,https://www.city.yanagawa.fukuoka.jp/,300,,104,1433,0,67,https://www.city.yanagawa.fukuoka.jp,200:307 404:2 ConnectionError:2
 402109,福岡県,八女市,https://www.city.yame.fukuoka.jp/,300,,300,196,0,330,https://www.city.yame.fukuoka.jp,200:300 ConnectionError:2
-402117,福岡県,筑後市,https://www.city.chikugo.lg.jp/,300,,128,404,0,222,https://www.city.chikugo.lg.jp,200:300 ConnectionError:1
+402117,福岡県,筑後市,https://www.city.chikugo.lg.jp/,300,,128,407,0,222,https://www.city.chikugo.lg.jp,200:300 ConnectionError:1
 402125,福岡県,大川市,https://www.city.okawa.lg.jp/,290,,2,58,0,160,https://www.city.okawa.lg.jp,200:288 404:6 ConnectionError:1
-402133,福岡県,行橋市,https://www.city.yukuhashi.fukuoka.jp/,300,,36,341,0,129,https://www.city.yukuhashi.fukuoka.jp,200:295 404:5 ConnectionError:1 SSLError:1
+402133,福岡県,行橋市,https://www.city.yukuhashi.fukuoka.jp/,300,,36,400,0,119,https://www.city.yukuhashi.fukuoka.jp,200:296 404:4 ConnectionError:1 SSLError:1
 402141,福岡県,豊前市,https://www.city.buzen.lg.jp/,300,,211,1182,0,76,https://www.city.buzen.lg.jp,200:273 403:3 404:24 ConnectionError:1
 402150,福岡県,中間市,https://www.city.nakama.lg.jp/,263,,126,103,0,43,https://www.city.nakama.lg.jp,200:263 401:1 ConnectTimeout:2 ConnectionError:2
-402168,福岡県,小郡市,https://www.city.ogori.fukuoka.jp/,300,,1004,1790,0,117,https://www.city.ogori.fukuoka.jp,200:305 403:2 ConnectionError:2
-402176,福岡県,筑紫野市,https://www.city.chikushino.fukuoka.jp/,300,,77,1382,0,38,https://www.city.chikushino.fukuoka.jp,200:300 ConnectionError:2
+402168,福岡県,小郡市,https://www.city.ogori.fukuoka.jp/,300,,1004,1792,0,117,https://www.city.ogori.fukuoka.jp,200:304 403:3 ConnectionError:2
+402176,福岡県,筑紫野市,https://www.city.chikushino.fukuoka.jp/,300,,77,1385,0,57,https://www.city.chikushino.fukuoka.jp,200:300 ConnectionError:2
 402184,福岡県,春日市,https://www.city.kasuga.fukuoka.jp/,300,,255,150,0,14,https://www.city.kasuga.fukuoka.jp,200:300 ConnectionError:2
-402192,福岡県,大野城市,https://www.city.onojo.fukuoka.jp/,212,,70,81,0,66,https://www.city.onojo.fukuoka.jp,200:212 ConnectTimeout:1 ConnectionError:1
-402206,福岡県,宗像市,https://www.city.munakata.lg.jp/,300,,103,651,0,232,https://www.city.munakata.lg.jp,200:300 ConnectTimeout:1
-402214,福岡県,太宰府市,https://www.city.dazaifu.lg.jp/,300,,461,516,0,205,https://www.city.dazaifu.lg.jp,200:297 404:3 ConnectTimeout:1
+402192,福岡県,大野城市,https://www.city.onojo.fukuoka.jp/,214,,70,83,0,66,https://www.city.onojo.fukuoka.jp,200:214 ConnectTimeout:1 ConnectionError:1
+402206,福岡県,宗像市,https://www.city.munakata.lg.jp/,300,,103,652,0,232,https://www.city.munakata.lg.jp,200:300 ConnectTimeout:1
+402214,福岡県,太宰府市,https://www.city.dazaifu.lg.jp/,300,,462,516,0,205,https://www.city.dazaifu.lg.jp,200:297 404:3 ConnectTimeout:1
 402231,福岡県,古賀市,https://www.city.koga.fukuoka.jp/,289,,29,18,0,22,https://www.city.koga.fukuoka.jp,200:288 403:1 404:1 ConnectTimeout:1 ConnectionError:1
-402249,福岡県,福津市,https://www.city.fukutsu.lg.jp/,300,,229,247,0,70,https://www.city.fukutsu.lg.jp,200:300 ConnectTimeout:1
+402249,福岡県,福津市,https://www.city.fukutsu.lg.jp/,300,,234,259,0,68,https://www.city.fukutsu.lg.jp,200:300 ConnectTimeout:1
 402257,福岡県,うきは市,https://www.city.ukiha.fukuoka.jp/,300,,127,110,0,257,https://www.city.ukiha.fukuoka.jp,200:299 404:2 ConnectionError:2
 402265,福岡県,宮若市,https://www.city.miyawaka.lg.jp/,300,,117,25,0,227,https://www.city.miyawaka.lg.jp,200:290 403:4 404:7 ConnectTimeout:1
-402273,福岡県,嘉麻市,https://www.city.kama.lg.jp/,300,,240,535,0,124,https://www.city.kama.lg.jp,200:303 403:1 ConnectionError:1
-402281,福岡県,朝倉市,https://www.city.asakura.lg.jp/,300,,498,238,0,131,https://www.city.asakura.lg.jp,200:287 404:13 SSLError:1
+402273,福岡県,嘉麻市,https://www.city.kama.lg.jp/,300,,241,490,0,237,https://www.city.kama.lg.jp,200:305 404:1 ConnectionError:1
+402281,福岡県,朝倉市,https://www.city.asakura.lg.jp/,300,,504,239,0,134,https://www.city.asakura.lg.jp,200:300 SSLError:1
 402290,福岡県,みやま市,https://www.city.miyama.lg.jp/,300,,143,1301,0,129,https://www.city.miyama.lg.jp,200:298 404:5 ConnectionError:1
 402303,福岡県,糸島市,https://www.city.itoshima.lg.jp/,300,,167,60,0,151,https://www.city.itoshima.lg.jp,200:444 404:1 ConnectionError:1
 402311,福岡県,那珂川市,https://www.city.nakagawa.lg.jp/,300,,29,756,0,99,https://www.city.nakagawa.lg.jp,200:299 404:1 ConnectionError:1
-403415,福岡県,宇美町,https://www.town.umi.lg.jp/,300,,45,320,0,103,https://www.town.umi.lg.jp,200:297 404:3 ConnectionError:1
+403415,福岡県,宇美町,https://www.town.umi.lg.jp/,300,,45,322,0,110,https://www.town.umi.lg.jp,200:298 404:2 ConnectionError:1
 403423,福岡県,篠栗町,https://www.town.sasaguri.fukuoka.jp/,300,,274,15,0,34,https://www.town.sasaguri.fukuoka.jp,200:300 ConnectionError:1
 403431,福岡県,志免町,https://www.town.shime.lg.jp/,300,,259,26,0,63,https://www.town.shime.lg.jp,200:293 404:7 ConnectionError:1
-403440,福岡県,須恵町,https://www.town.sue.fukuoka.jp/,300,,143,68,0,57,https://www.town.sue.fukuoka.jp,200:300 ConnectionError:2
+403440,福岡県,須恵町,https://www.town.sue.fukuoka.jp/,300,,143,69,0,57,https://www.town.sue.fukuoka.jp,200:300 ConnectionError:2
 403458,福岡県,新宮町,https://www.town.shingu.fukuoka.jp/,300,,149,1267,0,3,https://www.town.shingu.fukuoka.jp,200:300 ConnectionError:2
 403482,福岡県,久山町,https://www.town.hisayama.fukuoka.jp/,300,,217,96,0,22,https://www.town.hisayama.fukuoka.jp,200:300 ConnectionError:1
 403491,福岡県,粕屋町,https://www.town.kasuya.fukuoka.jp/,276,,145,14,0,55,https://www.town.kasuya.fukuoka.jp,200:284 404:1 ConnectionError:1 SSLError:1
-403814,福岡県,芦屋町,https://www.town.ashiya.lg.jp/,300,,30,225,0,135,https://www.town.ashiya.lg.jp,200:306 404:2 ConnectionError:1
-403822,福岡県,水巻町,https://www.town.mizumaki.lg.jp/,300,,3,136,0,77,https://www.town.mizumaki.lg.jp,200:415 404:4 503:1 ConnectionError:1
-403831,福岡県,岡垣町,https://www.town.okagaki.lg.jp/,300,,228,67,0,167,https://www.town.okagaki.lg.jp,200:298 404:7 ConnectionError:1
-403849,福岡県,遠賀町,https://www.town.onga.lg.jp/,300,,38,93,0,123,https://www.town.onga.lg.jp,200:298 404:2 ConnectionError:1
+403814,福岡県,芦屋町,https://www.town.ashiya.lg.jp/,300,,30,227,0,140,https://www.town.ashiya.lg.jp,200:306 404:2 ConnectionError:1
+403822,福岡県,水巻町,https://www.town.mizumaki.lg.jp/,300,,3,139,0,77,https://www.town.mizumaki.lg.jp,200:415 404:4 503:1 ConnectionError:1
+403831,福岡県,岡垣町,https://www.town.okagaki.lg.jp/,300,,228,67,0,169,https://www.town.okagaki.lg.jp,200:298 404:7 ConnectionError:1
+403849,福岡県,遠賀町,https://www.town.onga.lg.jp/,300,,38,93,0,126,https://www.town.onga.lg.jp,200:297 404:3 ConnectionError:1
 404012,福岡県,小竹町,https://town.kotake.lg.jp/,300,,70,8,0,93,https://town.kotake.lg.jp,200:300 403:1 ConnectionError:1
 404021,福岡県,鞍手町,https://www.town.kurate.lg.jp/,145,,343,134,0,160,https://www.town.kurate.lg.jp,200:159 404:4 ConnectionError:1
 404217,福岡県,桂川町,https://www.town.keisen.fukuoka.jp/,214,,134,213,0,53,https://www.town.keisen.fukuoka.jp,200:213 404:1 ConnectionError:2
-404471,福岡県,筑前町,https://www.town.chikuzen.fukuoka.jp/,300,,439,1090,0,1,https://www.town.chikuzen.fukuoka.jp,200:300 ConnectTimeout:1 ConnectionError:1
+404471,福岡県,筑前町,https://www.town.chikuzen.fukuoka.jp/,300,,413,1098,0,64,https://www.town.chikuzen.fukuoka.jp,200:300 ConnectTimeout:1 ConnectionError:1
 404489,福岡県,東峰村,https://vill.toho-info.com/,77,,8,1,0,31,https://vill.toho-info.com,200:77 ConnectionError:2
-405035,福岡県,大刀洗町,https://www.town.tachiarai.fukuoka.jp/,300,,113,63,0,76,https://www.town.tachiarai.fukuoka.jp,200:303 404:1 ConnectTimeout:1 ConnectionError:1
+405035,福岡県,大刀洗町,https://www.town.tachiarai.fukuoka.jp/,300,,113,63,0,79,https://www.town.tachiarai.fukuoka.jp,200:303 404:1 ConnectTimeout:1 ConnectionError:1
 405221,福岡県,大木町,https://www.town.ooki.lg.jp/,300,,141,16,0,69,https://www.town.ooki.lg.jp,200:300 ConnectionError:1
-405442,福岡県,広川町,https://www.town.hirokawa.fukuoka.jp/,300,,246,209,0,107,https://www.town.hirokawa.fukuoka.jp,200:300 ConnectionError:2
-406015,福岡県,香春町,https://www.town.kawara.fukuoka.jp/,181,,379,35,0,91,https://www.town.kawara.fukuoka.jp,200:131 404:61 ConnectTimeout:1 ConnectionError:1 SSLError:1
+405442,福岡県,広川町,https://www.town.hirokawa.fukuoka.jp/,300,,246,212,0,107,https://www.town.hirokawa.fukuoka.jp,200:300 ConnectionError:2
+406015,福岡県,香春町,https://www.town.kawara.fukuoka.jp/,193,,381,35,0,93,https://www.town.kawara.fukuoka.jp,200:143 404:61 ConnectTimeout:1 ConnectionError:1 SSLError:1
 406023,福岡県,添田町,https://www.town.soeda.fukuoka.jp/,282,,134,40,0,82,https://www.town.soeda.fukuoka.jp,200:283 202:1 301:1 ConnectionError:2 ReadTimeout:1
 406040,福岡県,糸田町,https://www.town.itoda.lg.jp/,240,,14,26,0,72,https://www.town.itoda.lg.jp,200:216 404:26 ConnectionError:1 ReadTimeout:1
-406058,福岡県,川崎町,https://www.town-kawasaki.com/,300,,209,226,0,136,https://www.town-kawasaki.com,200:283 404:7 500:10
-406082,福岡県,大任町,https://www.town.oto.fukuoka.jp/,151,,0,0,0,18,https://www.town.oto.fukuoka.jp,200:153 ConnectTimeout:1 ConnectionError:1
+406058,福岡県,川崎町,https://www.town-kawasaki.com/,300,,209,227,0,136,https://www.town-kawasaki.com,200:283 404:7 500:10
+406082,福岡県,大任町,https://www.town.oto.fukuoka.jp/,152,,0,0,0,18,https://www.town.oto.fukuoka.jp,200:154 ConnectTimeout:1 ConnectionError:1
 406091,福岡県,赤村,https://www.akamura.net/,49,,53,26,1,3,https://www.akamura.net,200:49
 406104,福岡県,福智町,https://www.town.fukuchi.lg.jp/,300,,37,42,0,140,https://www.town.fukuchi.lg.jp,200:299 404:1 ConnectionError:1
 406210,福岡県,苅田町,https://www.town.kanda.lg.jp/,300,,290,190,0,120,https://www.town.kanda.lg.jp,200:295 404:5 ConnectionError:1
-406252,福岡県,みやこ町,https://www.town.miyako.lg.jp/,300,,29,15,0,147,https://www.town.miyako.lg.jp,200:304 ConnectionError:1
+406252,福岡県,みやこ町,https://www.town.miyako.lg.jp/,300,,29,16,0,148,https://www.town.miyako.lg.jp,200:304 ConnectionError:1
 406422,福岡県,吉富町,https://www.town.yoshitomi.lg.jp/,300,,9,19,0,108,https://www.town.yoshitomi.lg.jp,200:297 404:3 ConnectionError:1
 406465,福岡県,上毛町,https://www.town.koge.lg.jp/,300,,17,3,0,147,https://www.town.koge.lg.jp,200:300 ConnectionError:1
 406473,福岡県,築上町,https://www.town.chikujo.fukuoka.jp/,300,,114,96,0,131,https://www.town.chikujo.fukuoka.jp,200:303 ConnectTimeout:1 ConnectionError:1
