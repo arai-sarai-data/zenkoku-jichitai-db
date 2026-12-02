@@ -5,16 +5,16 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 442038,大分県,中津市,https://www.city-nakatsu.jp/,300,,123,22,0,227,https://www.city-nakatsu.jp,200:300 ConnectionError:1
 442046,大分県,日田市,https://www.city.hita.oita.jp/,300,,115,2,23,214,https://www.city.hita.oita.jp,200:300 ConnectTimeout:1 ConnectionError:1
 442054,大分県,佐伯市,https://www.city.saiki.oita.jp/,300,,256,9,0,112,https://www.city.saiki.oita.jp,200:311 ConnectionError:1 SSLError:1
-442062,大分県,臼杵市,https://www.city.usuki.oita.jp/,220,,93,87,0,91,https://www.city.usuki.oita.jp,200:208 404:14 ConnectionError:2
+442062,大分県,臼杵市,https://www.city.usuki.oita.jp/,220,,96,87,0,91,https://www.city.usuki.oita.jp,200:208 404:14 ConnectionError:2
 442071,大分県,津久見市,https://www.city.tsukumi.oita.jp/,300,,20,78,0,73,https://www.city.tsukumi.oita.jp,200:299 404:1 ConnectionError:2
-442089,大分県,竹田市,https://www.city.taketa.oita.jp/,300,,331,32,0,20,https://www.city.taketa.oita.jp,200:300 ConnectionError:2
-442097,大分県,豊後高田市,https://www.city.bungotakada.oita.jp/,300,,148,10,0,157,https://www.city.bungotakada.oita.jp,200:301 404:4 ConnectionError:2
-442101,大分県,杵築市,https://www.city.kitsuki.lg.jp/,300,,212,90,0,70,https://www.city.kitsuki.lg.jp,200:300 ConnectionError:1
+442089,大分県,竹田市,https://www.city.taketa.oita.jp/,300,,340,32,0,19,https://www.city.taketa.oita.jp,200:300 ConnectionError:2
+442097,大分県,豊後高田市,https://www.city.bungotakada.oita.jp/,300,,148,10,0,157,https://www.city.bungotakada.oita.jp,200:302 404:3 ConnectionError:2
+442101,大分県,杵築市,https://www.city.kitsuki.lg.jp/,300,,213,90,0,70,https://www.city.kitsuki.lg.jp,200:300 ConnectionError:1
 442119,大分県,宇佐市,https://www.city.usa.oita.jp/,300,,92,57,0,227,https://www.city.usa.oita.jp,200:305 ConnectionError:2
 442127,大分県,豊後大野市,https://www.bungo-ohno.jp/,300,,474,31,8,155,https://www.bungo-ohno.jp,200:300
 442135,大分県,由布市,https://www.city.yufu.oita.jp/,300,,219,2,0,44,https://www.city.yufu.oita.jp,200:300 ConnectionError:2
 442143,大分県,国東市,https://www.city.kunisaki.oita.jp/,300,,204,26,5,195,https://www.city.kunisaki.oita.jp,200:300 ConnectionError:2
-443221,大分県,姫島村,https://www.himeshima.jp/,243,,26,0,0,70,https://www.himeshima.jp,200:243 ConnectionError:1
+443221,大分県,姫島村,https://www.himeshima.jp/,247,,26,0,0,70,https://www.himeshima.jp,200:247 ConnectionError:1
 443417,大分県,日出町,https://www.town.hiji.lg.jp/,300,,268,145,0,114,https://www.town.hiji.lg.jp,200:303 ConnectionError:1
-444618,大分県,九重町,https://www.town.kokonoe.oita.jp/,157,,6,123,0,66,https://www.town.kokonoe.oita.jp,200:268 404:1 ConnectionError:2
-444626,大分県,玖珠町,https://www.town.kusu.oita.jp/,300,,0,31,0,12,https://www.town.kusu.oita.jp,200:300 ConnectTimeout:1 ConnectionError:1
+444618,大分県,九重町,https://www.town.kokonoe.oita.jp/,157,,6,123,0,66,https://www.town.kokonoe.oita.jp,200:270 404:1 ConnectionError:2
+444626,大分県,玖珠町,https://www.town.kusu.oita.jp/,300,,0,31,0,12,https://www.town.kusu.oita.jp,200:300 ConnectionError:2
