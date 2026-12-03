@@ -9,7 +9,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 102075,群馬県,館林市,https://www.city.tatebayashi.gunma.jp/,300,,29,3,0,312,https://www.city.tatebayashi.gunma.jp,200:300 ConnectionError:2,
 102083,群馬県,渋川市,https://www.city.shibukawa.lg.jp/,300,,262,90,0,743,https://www.city.shibukawa.lg.jp,200:301 404:1 ConnectionError:1,
 102091,群馬県,藤岡市,https://www.city.fujioka.gunma.jp/,300,,149,60,0,151,https://www.city.fujioka.gunma.jp,200:301 ConnectionError:1,
-102105,群馬県,富岡市,https://www.city.tomioka.lg.jp/,300,描画で再読,122,18,0,315,https://www.city.tomioka.lg.jp,200:302 404:1 Error:1 TimeoutError:1,
+102105,群馬県,富岡市,https://www.city.tomioka.lg.jp/,300,描画で再読,122,18,0,315,https://www.city.tomioka.lg.jp,200:303 404:1 Error:1 TimeoutError:3,
 102113,群馬県,安中市,https://www.city.annaka.lg.jp/,300,,52,141,0,246,https://www.city.annaka.lg.jp,200:300 404:1 ConnectTimeout:1,
 102121,群馬県,みどり市,https://www.city.midori.gunma.jp/,300,,131,178,0,197,https://www.city.midori.gunma.jp,200:300 ConnectionError:2,
 103446,群馬県,榛東村,https://www.vill.shinto.gunma.jp/,267,,11,3,0,175,https://www.vill.shinto.gunma.jp,200:265 401:3 404:3 ConnectionError:2,

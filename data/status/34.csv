@@ -13,7 +13,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 342122,広島県,東広島市,https://www.city.higashihiroshima.lg.jp/,300,,340,2609,0,78,https://www.city.higashihiroshima.lg.jp,200:301 ConnectionError:1
 342131,広島県,廿日市市,https://www.city.hatsukaichi.hiroshima.jp/,300,,229,133,0,389,https://www.city.hatsukaichi.hiroshima.jp,200:299 404:1 ConnectionError:2
 342149,広島県,安芸高田市,https://www.akitakata.jp/,300,,337,237,0,442,https://www.akitakata.jp,200:309 ConnectionError:1
-342157,広島県,江田島市,https://www.city.etajima.hiroshima.jp/,6,描画で再読,0,0,0,0,https://www.city.etajima.hiroshima.jp,200:6 Error:2
+342157,広島県,江田島市,https://www.city.etajima.hiroshima.jp/,6,,0,0,0,0,https://www.city.etajima.hiroshima.jp,200:6 ConnectionError:2
 343021,広島県,府中町,https://www.town.fuchu.hiroshima.jp/,300,,126,13,0,87,https://www.town.fuchu.hiroshima.jp,200:297 404:3 ConnectionError:2
 343048,広島県,海田町,https://www.town.kaita.lg.jp/,300,,48,65,0,26,https://www.town.kaita.lg.jp,200:298 404:2 ConnectionError:1
 343072,広島県,熊野町,https://www.town.kumano.hiroshima.jp/,239,,137,282,0,117,https://www.town.kumano.lg.jp,200:237 403:1 404:3 ConnectionError:3
