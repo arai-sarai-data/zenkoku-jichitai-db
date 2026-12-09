@@ -1,6 +1,6 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
-090000,栃木県,栃木県,https://www.pref.tochigi.lg.jp/,300,,724,253,10,315,https://www.pref.tochigi.lg.jp,200:300 404:1 ConnectionError:1
-092011,栃木県,宇都宮市,https://www.city.utsunomiya.lg.jp/,300,,373,520,1,450,https://www.city.utsunomiya.lg.jp,200:300 ConnectTimeout:1 SSLError:1
+090000,栃木県,栃木県,https://www.pref.tochigi.lg.jp/,300,,724,237,10,371,https://www.pref.tochigi.lg.jp,200:300 404:1 ConnectionError:1
+092011,栃木県,宇都宮市,https://www.city.utsunomiya.lg.jp/,300,,373,689,1,450,https://www.city.utsunomiya.lg.jp,200:300 ConnectTimeout:1 SSLError:1
 092029,栃木県,足利市,https://www.city.ashikaga.tochigi.jp/,300,,47,442,0,489,https://www.city.ashikaga.tochigi.jp,200:301 ConnectionError:2
 092037,栃木県,栃木市,https://www.city.tochigi.lg.jp/,300,,124,138,0,290,https://www.city.tochigi.lg.jp,200:294 404:6 ConnectionError:1
 092045,栃木県,佐野市,https://www.city.sano.lg.jp/,300,,173,3549,0,12,https://www.city.sano.lg.jp,200:300 SSLError:1
@@ -8,20 +8,20 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 092061,栃木県,日光市,https://www.city.nikko.lg.jp/,300,,171,211,0,136,https://www.city.nikko.lg.jp,200:299 404:1 ConnectionError:1
 092088,栃木県,小山市,https://www.city.oyama.tochigi.jp/,300,,319,4,6,104,https://www.city.oyama.tochigi.jp,200:300 ConnectTimeout:1 ConnectionError:1
 092096,栃木県,真岡市,https://www.city.moka.lg.jp/,300,,161,599,0,134,https://www.city.moka.lg.jp,200:300 404:2 ConnectionError:1
-092100,栃木県,大田原市,https://www.city.ohtawara.tochigi.jp/,300,,123,72,0,279,https://www.city.ohtawara.tochigi.jp,200:303 404:1 ConnectionError:2
+092100,栃木県,大田原市,https://www.city.ohtawara.tochigi.jp/,300,,123,73,0,279,https://www.city.ohtawara.tochigi.jp,200:303 404:1 ConnectionError:2
 092118,栃木県,矢板市,https://www.city.yaita.tochigi.jp/,300,,65,481,0,317,https://www.city.yaita.tochigi.jp,200:289 404:11 ConnectionError:2
-092134,栃木県,那須塩原市,https://www.city.nasushiobara.lg.jp/,300,,791,241,6,234,https://www.city.nasushiobara.tochigi.jp,200:300 ConnectionError:1
+092134,栃木県,那須塩原市,https://www.city.nasushiobara.lg.jp/,300,,791,243,6,270,https://www.city.nasushiobara.tochigi.jp,200:300 ConnectionError:1
 092142,栃木県,さくら市,https://www.city.tochigi-sakura.lg.jp/,300,,152,1429,0,297,https://www.city.tochigi-sakura.lg.jp,200:302
 092151,栃木県,那須烏山市,https://www.city.nasukarasuyama.lg.jp/,300,,170,523,0,241,https://www.city.nasukarasuyama.lg.jp,200:300 ConnectTimeout:1
 092169,栃木県,下野市,https://www.city.shimotsuke.lg.jp/,300,,931,239,10,496,https://www.city.shimotsuke.lg.jp,200:300 ConnectTimeout:1
-093017,栃木県,上三川町,https://www.town.kaminokawa.lg.jp/,300,,9,1069,0,526,https://www.town.kaminokawa.lg.jp,200:304 404:1 SSLError:1
+093017,栃木県,上三川町,https://www.town.kaminokawa.lg.jp/,300,,9,1070,0,526,https://www.town.kaminokawa.lg.jp,200:304 404:1 SSLError:1
 093424,栃木県,益子町,https://www.town.mashiko.lg.jp/,287,,26,122,0,247,https://www.town.mashiko.lg.jp,200:284 202:1 404:2 ConnectionError:1
 093432,栃木県,茂木町,https://www.town.motegi.tochigi.jp/,132,,164,4,0,15,https://www.town.motegi.tochigi.jp,200:135 ConnectionError:2
-093441,栃木県,市貝町,https://www.town.ichikai.tochigi.jp/,300,,61,103,0,127,https://www.town.ichikai.tochigi.jp,200:303 ConnectionError:2 robots:2
+093441,栃木県,市貝町,https://www.town.ichikai.tochigi.jp/,300,,63,103,0,128,https://www.town.ichikai.tochigi.jp,200:303 ConnectionError:2 robots:2
 093459,栃木県,芳賀町,https://www.town.tochigi-haga.lg.jp/,300,,72,351,0,130,https://www.town.tochigi-haga.lg.jp,200:308 404:12 ConnectTimeout:1
 093611,栃木県,壬生町,https://www.town.mibu.tochigi.jp/,300,,137,72,1,180,https://www.town.mibu.tochigi.jp,200:394 ConnectionError:1 SSLError:1
 093645,栃木県,野木町,https://www.town.nogi.lg.jp/,300,,348,320,0,245,https://www.town.nogi.lg.jp,200:300 ConnectionError:1
-093840,栃木県,塩谷町,https://www.town.shioya.tochigi.jp/,230,,44,8,0,84,https://www.town.shioya.tochigi.jp,200:232 ConnectTimeout:1 ConnectionError:1 robots:1
-093866,栃木県,高根沢町,https://www.town.takanezawa.tochigi.jp/,300,,501,534,0,157,https://www.town.takanezawa.tochigi.jp,200:305 404:2 ConnectionError:1
-094072,栃木県,那須町,https://www.town.nasu.lg.jp/,300,,58,174,0,613,https://www.town.nasu.lg.jp,200:325 ConnectionError:1
-094111,栃木県,那珂川町,https://www.town.tochigi-nakagawa.lg.jp/,300,,226,97,0,351,https://www.town.tochigi-nakagawa.lg.jp,200:294 404:22 ConnectTimeout:1 ConnectionError:1
+093840,栃木県,塩谷町,https://www.town.shioya.tochigi.jp/,227,,48,9,0,77,https://www.town.shioya.tochigi.jp,200:229 ConnectTimeout:1 ConnectionError:1 robots:1
+093866,栃木県,高根沢町,https://www.town.takanezawa.tochigi.jp/,300,,505,537,0,157,https://www.town.takanezawa.tochigi.jp,200:305 404:2 ConnectionError:1
+094072,栃木県,那須町,https://www.town.nasu.lg.jp/,300,,58,177,0,615,https://www.town.nasu.lg.jp,200:325 ConnectionError:1
+094111,栃木県,那珂川町,https://www.town.tochigi-nakagawa.lg.jp/,300,,236,97,0,351,https://www.town.tochigi-nakagawa.lg.jp,200:295 404:21 ConnectTimeout:1 ConnectionError:1
