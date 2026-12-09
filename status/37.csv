@@ -1,19 +1,19 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
 370002,香川県,香川県,https://www.pref.kagawa.lg.jp/,300,,1125,102,0,505,https://www.pref.kagawa.lg.jp,200:298 404:2 ConnectionError:1
-372013,香川県,高松市,https://www.city.takamatsu.kagawa.jp/,300,,294,1378,0,226,https://www.city.takamatsu.kagawa.jp,200:298 404:2 ConnectionError:2
-372021,香川県,丸亀市,https://www.city.marugame.lg.jp/,300,,175,346,0,493,https://www.city.marugame.lg.jp,200:305 ConnectionError:1
-372030,香川県,坂出市,https://www.city.sakaide.lg.jp/,300,,78,102,0,268,https://www.city.sakaide.lg.jp,200:300 ConnectionError:1
+372013,香川県,高松市,https://www.city.takamatsu.kagawa.jp/,300,,294,1355,0,295,https://www.city.takamatsu.kagawa.jp,200:299 404:1 ConnectionError:2
+372021,香川県,丸亀市,https://www.city.marugame.lg.jp/,300,,175,348,0,553,https://www.city.marugame.lg.jp,200:305 ConnectionError:1
+372030,香川県,坂出市,https://www.city.sakaide.lg.jp/,300,,78,102,0,270,https://www.city.sakaide.lg.jp,200:300 ConnectionError:1
 372048,香川県,善通寺市,https://www.city.zentsuji.kagawa.jp/,300,,65,156,0,198,https://www.city.zentsuji.kagawa.jp,200:300 ConnectionError:2
 372056,香川県,観音寺市,https://www.city.kanonji.kagawa.jp/,300,,44,128,0,346,https://www.city.kanonji.kagawa.jp,200:299 404:1 ConnectionError:2
 372064,香川県,さぬき市,https://www.city.sanuki.kagawa.jp/,300,,26,301,0,143,https://www.city.sanuki.kagawa.jp,200:302 SSLError:2
 372072,香川県,東かがわ市,https://www.higashikagawa.jp/,285,,51,162,0,312,https://www.higashikagawa.jp,200:298 ConnectionError:1
-372081,香川県,三豊市,https://www.city.mitoyo.lg.jp/,300,,182,60,0,32,https://www.city.mitoyo.lg.jp,200:300 ConnectionError:1
+372081,香川県,三豊市,https://www.city.mitoyo.lg.jp/,300,,182,107,0,32,https://www.city.mitoyo.lg.jp,200:300 ConnectionError:1
 373222,香川県,土庄町,https://www.town.tonosho.kagawa.jp/,175,,34,25,0,195,https://www.town.tonosho.kagawa.jp,200:177 ConnectTimeout:1 ConnectionError:1
 373249,香川県,小豆島町,https://www.town.shodoshima.lg.jp/,300,,54,3,0,158,https://www.town.shodoshima.lg.jp,200:300 ConnectTimeout:1
-373419,香川県,三木町,https://www.town.miki.lg.jp/,201,,88,189,0,176,https://www.town.miki.lg.jp,200:201 ConnectionError:1
+373419,香川県,三木町,https://www.town.miki.lg.jp/,199,,88,201,0,176,https://www.town.miki.lg.jp,200:199 ConnectionError:1
 373648,香川県,直島町,https://www.town.naoshima.lg.jp/,300,,72,1007,0,108,https://www.town.naoshima.lg.jp,200:294 404:8 ConnectionError:1
 373869,香川県,宇多津町,https://www.town.utazu.lg.jp/,300,,1,152,0,207,https://www.town.utazu.lg.jp,200:298 404:2 ConnectionError:1
 373877,香川県,綾川町,https://www.town.ayagawa.lg.jp/,300,,64,484,0,347,https://www.town.ayagawa.lg.jp,200:297 404:13 ConnectionError:1
 374032,香川県,琴平町,https://www.town.kotohira.kagawa.jp/,300,,10,91,0,86,https://www.town.kotohira.kagawa.jp,200:277 403:2 404:21 ConnectTimeout:1 ConnectionError:1
 374041,香川県,多度津町,https://www.town.tadotsu.kagawa.jp/,300,,8,227,0,91,https://www.town.tadotsu.kagawa.jp,200:306 ConnectionError:2
-374067,香川県,まんのう町,https://www.town.manno.lg.jp/,300,,0,1,0,132,https://www.town.manno.lg.jp,200:300 ConnectionError:1
+374067,香川県,まんのう町,https://www.town.manno.lg.jp/,300,,0,1,0,133,https://www.town.manno.lg.jp,200:300 ConnectionError:1
