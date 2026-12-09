@@ -1,21 +1,21 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
 350001,山口県,山口県,https://www.pref.yamaguchi.lg.jp/,300,,471,153,0,231,https://www.pref.yamaguchi.lg.jp,200:297 404:3 ConnectionError:1
 352012,山口県,下関市,https://www.city.shimonoseki.lg.jp/,300,,1276,270,0,145,https://www.city.shimonoseki.lg.jp,200:300 ConnectionError:1
-352021,山口県,宇部市,https://www.city.ube.yamaguchi.jp/,300,,79,710,0,574,https://www.city.ube.yamaguchi.jp,200:300 ConnectionError:2 robots:2
+352021,山口県,宇部市,https://www.city.ube.yamaguchi.jp/,300,,79,711,0,578,https://www.city.ube.yamaguchi.jp,200:300 ConnectionError:2 robots:1
 352039,山口県,山口市,https://www.city.yamaguchi.lg.jp/,300,,65,464,0,73,https://www.city.yamaguchi.lg.jp,200:300 ConnectionError:1
-352047,山口県,萩市,https://www.city.hagi.lg.jp/,300,,220,33,10,337,https://www.city.hagi.lg.jp,200:299 404:2 ConnectionError:1
-352063,山口県,防府市,https://www.city.hofu.yamaguchi.jp/,300,,136,512,0,401,https://www.city.hofu.yamaguchi.jp,200:300 ConnectionError:2
+352047,山口県,萩市,https://www.city.hagi.lg.jp/,300,,221,33,10,336,https://www.city.hagi.lg.jp,200:299 404:2 ConnectionError:1
+352063,山口県,防府市,https://www.city.hofu.yamaguchi.jp/,300,,136,518,0,397,https://www.city.hofu.yamaguchi.jp,200:300 ConnectionError:2
 352071,山口県,下松市,https://www.city.kudamatsu.lg.jp/,300,,94,235,0,142,https://www.city.kudamatsu.lg.jp,200:302 ConnectionError:1
-352080,山口県,岩国市,https://www.city.iwakuni.lg.jp/,300,,69,83,0,630,https://www.city.iwakuni.lg.jp,200:300 ConnectionError:1
+352080,山口県,岩国市,https://www.city.iwakuni.lg.jp/,300,,69,83,0,634,https://www.city.iwakuni.lg.jp,200:300 ConnectionError:1
 352101,山口県,光市,https://www.city.hikari.lg.jp/,300,,64,427,6,75,https://www.city.hikari.lg.jp,200:300 ConnectionError:1
 352110,山口県,長門市,https://www.city.nagato.yamaguchi.jp/,300,,75,162,0,261,https://www.city.nagato.yamaguchi.jp,200:300 ConnectionError:2
-352128,山口県,柳井市,https://www.city-yanai.jp/,300,,139,279,0,247,https://www.city-yanai.jp,200:297 404:3 ConnectionError:1
-352136,山口県,美祢市,https://www2.city.mine.lg.jp/,300,,145,351,8,131,https://www2.city.mine.lg.jp,200:303 404:2 ConnectionError:1
+352128,山口県,柳井市,https://www.city-yanai.jp/,300,,139,293,0,265,https://www.city-yanai.jp,200:297 404:3 ConnectionError:1
+352136,山口県,美祢市,https://www2.city.mine.lg.jp/,300,,145,353,8,131,https://www2.city.mine.lg.jp,200:303 404:2 ConnectionError:1
 352152,山口県,周南市,https://www.city.shunan.lg.jp/,300,,119,67,0,450,https://www.city.shunan.lg.jp,200:300 ConnectionError:1
 352161,山口県,山陽小野田市,https://www.city.sanyo-onoda.lg.jp/,300,,126,549,0,289,https://www.city.sanyo-onoda.lg.jp,200:299 404:1 ConnectionError:1
-353051,山口県,周防大島町,https://www.town.suo-oshima.lg.jp/,300,,75,1258,0,226,https://www.town.suo-oshima.lg.jp,200:299 404:1 ConnectionError:1
-353213,山口県,和木町,https://www.town.waki.lg.jp/,300,,13,68,0,109,https://www.town.waki.lg.jp,200:300 ConnectionError:1
+353051,山口県,周防大島町,https://www.town.suo-oshima.lg.jp/,300,,75,1268,0,226,https://www.town.suo-oshima.lg.jp,200:299 404:1 ConnectionError:1
+353213,山口県,和木町,https://www.town.waki.lg.jp/,300,,13,72,0,107,https://www.town.waki.lg.jp,200:300 ConnectionError:1
 353418,山口県,上関町,https://www.town.kaminoseki.lg.jp/,194,,7,0,0,189,https://www.town.kaminoseki.lg.jp,200:192 404:2 ConnectionError:1
-353434,山口県,田布施町,https://www.town.tabuse.lg.jp/,300,,25,3,0,102,https://www.town.tabuse.lg.jp,200:299 404:2 ConnectionError:1
+353434,山口県,田布施町,https://www.town.tabuse.lg.jp/,300,,25,3,0,112,https://www.town.tabuse.lg.jp,200:303 404:2 ConnectionError:1
 353442,山口県,平生町,https://www.town.hirao.lg.jp/,132,,13,116,0,24,https://www.town.hirao.lg.jp,200:135 ConnectionError:1
 355020,山口県,阿武町,https://www.town.abu.lg.jp/,149,,84,0,0,56,https://www.town.abu.lg.jp,200:149 ConnectionError:1
