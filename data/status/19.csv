@@ -1,28 +1,28 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
-190004,山梨県,山梨県,https://www.pref.yamanashi.jp/,300,,1386,814,3,906,https://www.pref.yamanashi.jp,200:298 404:2 ConnectionError:2
+190004,山梨県,山梨県,https://www.pref.yamanashi.jp/,300,,1387,819,8,890,https://www.pref.yamanashi.jp,200:298 404:2 ConnectionError:2
 192015,山梨県,甲府市,https://www.city.kofu.yamanashi.jp/,300,,29,1056,0,219,https://www.city.kofu.lg.jp,200:296 404:4 ConnectionError:1
-192023,山梨県,富士吉田市,https://www.city.fujiyoshida.yamanashi.jp/,286,,50,11,0,250,https://www.city.fujiyoshida.yamanashi.jp,200:287 ConnectionError:2
+192023,山梨県,富士吉田市,https://www.city.fujiyoshida.yamanashi.jp/,285,,50,12,0,252,https://www.city.fujiyoshida.yamanashi.jp,200:286 ConnectionError:2
 192040,山梨県,都留市,https://www.city.tsuru.yamanashi.jp/,300,,178,194,0,212,https://www.city.tsuru.yamanashi.jp,200:301 ConnectionError:2
 192058,山梨県,山梨市,https://www.city.yamanashi.yamanashi.jp/,300,,176,81,0,185,https://www.city.yamanashi.yamanashi.jp,200:300 ConnectTimeout:1 ConnectionError:2
 192066,山梨県,大月市,https://www.city.otsuki.yamanashi.jp/,300,,23,237,0,167,https://www.city.otsuki.yamanashi.jp,200:307 404:2 ConnectionError:7
 192074,山梨県,韮崎市,https://www.city.nirasaki.lg.jp/,300,,135,261,0,93,https://www.city.nirasaki.lg.jp,200:300 ConnectionError:1
-192082,山梨県,南アルプス市,https://www.city.minami-alps.yamanashi.jp/,300,,258,64,0,244,https://www.city.minami-alps.yamanashi.jp,200:303 ConnectionError:2
+192082,山梨県,南アルプス市,https://www.city.minami-alps.yamanashi.jp/,300,,258,64,0,245,https://www.city.minami-alps.yamanashi.jp,200:303 ConnectionError:2
 192091,山梨県,北杜市,https://www.city.hokuto.yamanashi.jp/,300,,19,74,0,312,https://www.city.hokuto.yamanashi.jp,200:303 ConnectionError:1 SSLError:1
 192104,山梨県,甲斐市,https://www.city.kai.yamanashi.jp/,300,,56,32,0,214,https://www.city.kai.yamanashi.jp,200:319 ConnectionError:2
 192112,山梨県,笛吹市,https://www.city.fuefuki.yamanashi.jp/,300,,60,171,0,147,https://www.city.fuefuki.yamanashi.jp,200:245 404:62 ConnectionError:2
 192121,山梨県,上野原市,https://www.city.uenohara.yamanashi.jp/,300,,40,731,0,0,https://www.city.uenohara.yamanashi.jp,200:301 ConnectTimeout:1 ConnectionError:2
-192139,山梨県,甲州市,https://www.city.koshu.yamanashi.jp/,300,,124,47,0,240,https://www.city.koshu.yamanashi.jp,200:300 404:1 ConnectionError:1
+192139,山梨県,甲州市,https://www.city.koshu.yamanashi.jp/,300,,124,50,0,240,https://www.city.koshu.yamanashi.jp,200:301 ConnectionError:1
 192147,山梨県,中央市,https://www.city.chuo.yamanashi.jp/,300,,572,68,0,41,https://www.city.chuo.yamanashi.jp,200:300 ConnectionError:1
 193461,山梨県,市川三郷町,https://www.town.ichikawamisato.yamanashi.jp/,222,,346,96,0,85,https://www.town.ichikawamisato.yamanashi.jp,200:224 404:1 ConnectionError:2
-193640,山梨県,早川町,https://www.town.hayakawa.yamanashi.jp/,184,,83,116,0,74,https://www.town.hayakawa.yamanashi.jp,200:198 ConnectionError:2
+193640,山梨県,早川町,https://www.town.hayakawa.yamanashi.jp/,185,,83,116,0,74,https://www.town.hayakawa.yamanashi.jp,200:199 ConnectionError:2
 193658,山梨県,身延町,https://www.town.minobu.lg.jp/,195,,625,3,0,168,https://www.town.minobu.lg.jp,200:196 ConnectionError:1
 193666,山梨県,南部町,https://www.town.nanbu.yamanashi.jp/,197,,55,5,0,82,https://www.town.nanbu.yamanashi.jp,200:194 404:3 ConnectionError:2
 193682,山梨県,富士川町,https://www.town.fujikawa.yamanashi.jp/,300,,0,47,0,158,https://www.town.fujikawa.yamanashi.jp,200:338 ConnectTimeout:1 ConnectionError:2
 193844,山梨県,昭和町,https://www.town.showa.yamanashi.jp/,300,,771,168,1,65,https://www.town.showa.yamanashi.jp,200:299 404:2 ConnectionError:2
-194221,山梨県,道志村,http://www.vill.doshi.lg.jp/,172,,2,231,0,40,http://www.vill.doshi.lg.jp,200:172 ConnectTimeout:1 ConnectionError:1
+194221,山梨県,道志村,http://www.vill.doshi.lg.jp/,171,,2,235,0,40,http://www.vill.doshi.lg.jp,200:171 ConnectTimeout:1 ConnectionError:1
 194239,山梨県,西桂町,https://www.town.nishikatsura.yamanashi.jp/,300,,119,19,0,130,https://www.town.nishikatsura.yamanashi.jp,200:303 ConnectionError:2 robots:2
-194247,山梨県,忍野村,https://www.vill.oshino.lg.jp/,255,,26,20,0,97,https://www.vill.oshino.lg.jp,200:255 ConnectionError:1
-194255,山梨県,山中湖村,https://www.vill.yamanakako.lg.jp/,211,,11,21,0,52,https://www.vill.yamanakako.lg.jp,200:231 ConnectTimeout:1 robots:2
+194247,山梨県,忍野村,https://www.vill.oshino.lg.jp/,255,,26,21,0,97,https://www.vill.oshino.lg.jp,200:255 ConnectionError:1
+194255,山梨県,山中湖村,https://www.vill.yamanakako.lg.jp/,212,,11,21,0,52,https://www.vill.yamanakako.lg.jp,200:232 ConnectTimeout:1 robots:2
 194298,山梨県,鳴沢村,https://www.vill.narusawa.yamanashi.jp/,300,,57,59,0,129,https://www.vill.narusawa.yamanashi.jp,200:308 ConnectionError:2
 194301,山梨県,富士河口湖町,https://www.town.fujikawaguchiko.lg.jp/,300,,116,46,0,166,https://www.town.fujikawaguchiko.lg.jp,200:304 ConnectionError:1
 194425,山梨県,小菅村,http://www.vill.kosuge.yamanashi.jp/,67,,0,6,0,11,http://www.vill.kosuge.yamanashi.jp,200:67 404:1 ConnectTimeout:1 ConnectionError:2

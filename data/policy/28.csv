@@ -32,7 +32,7 @@ code,name,policy_url,reuse,link,evidence
 283011,猪名川町,https://www.town.inagawa.lg.jp/1504.html,consult,unknown,これらの情報について、「私的使用のための複製」や「引用」など著作権法上で認められている行為を除き、無断で複製・転用等をすることは法律で禁止されています。
 283657,多可町,,unknown,unknown,error: SSLError
 283819,稲美町,https://www.town.hyogo-inami.lg.jp/0000000294.html,consult,free,私的使用のための複製や引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。
-283827,播磨町,,unknown,unknown,error: ConnectTimeout
+283827,播磨町,,unknown,unknown,error: SSLError
 284424,市川町,https://www.town.ichikawa.lg.jp/link/itemlist/103,unknown,unknown,
 284432,福崎町,https://www.town.fukusaki.hyogo.jp/site_policy/0000000005.html,consult,free,これらの情報は、「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。
 284467,神河町,https://www.town.kamikawa.hyogo.jp/0000003889.html#link-12gatsu,unknown,unknown,

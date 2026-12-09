@@ -3,20 +3,20 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 382019,愛媛県,松山市,https://www.city.matsuyama.ehime.jp/,300,,686,255,0,778,https://www.city.matsuyama.ehime.jp,200:300 ConnectionError:2
 382027,愛媛県,今治市,https://www.city.imabari.ehime.jp/,296,,518,874,0,299,https://www.city.imabari.ehime.jp,200:295 404:2 500:2 ConnectionError:3
 382035,愛媛県,宇和島市,https://www.city.uwajima.ehime.jp/,300,,324,510,0,293,https://www.city.uwajima.ehime.jp,200:299 404:1 ConnectionError:2
-382043,愛媛県,八幡浜市,https://www.city.yawatahama.ehime.jp/,300,,143,164,0,47,https://www.city.yawatahama.ehime.jp,200:406 ConnectionError:2
-382051,愛媛県,新居浜市,https://www.city.niihama.lg.jp/,300,,358,246,0,21,https://www.city.niihama.lg.jp,200:299 404:1 ConnectionError:1
+382043,愛媛県,八幡浜市,https://www.city.yawatahama.ehime.jp/,300,,143,166,0,48,https://www.city.yawatahama.ehime.jp,200:402 ConnectionError:2
+382051,愛媛県,新居浜市,https://www.city.niihama.lg.jp/,300,,358,243,0,37,https://www.city.niihama.lg.jp,200:299 404:1 ConnectionError:1
 382060,愛媛県,西条市,https://www.city.saijo.ehime.jp/,300,,125,58,0,90,https://www.city.saijo.ehime.jp,200:300 404:1 ConnectionError:2
-382078,愛媛県,大洲市,https://www.city.ozu.ehime.jp/,300,,384,342,0,571,https://www.city.ozu.ehime.jp,200:299 404:1 ConnectionError:2
+382078,愛媛県,大洲市,https://www.city.ozu.ehime.jp/,300,,385,345,0,584,https://www.city.ozu.ehime.jp,200:297 403:2 404:1 ConnectionError:2
 382108,愛媛県,伊予市,https://www.city.iyo.lg.jp/,300,,400,80,4,304,https://www.city.iyo.lg.jp,200:300 ConnectionError:1
 382132,愛媛県,四国中央市,https://www.city.shikokuchuo.ehime.jp/,300,,346,190,0,580,https://www.city.shikokuchuo.ehime.jp,200:297 404:3 ConnectionError:2
-382141,愛媛県,西予市,https://www.city.seiyo.ehime.jp/,300,,524,329,0,94,https://www.city.seiyo.ehime.jp,200:299 404:1 ConnectionError:2
+382141,愛媛県,西予市,https://www.city.seiyo.ehime.jp/,300,,528,329,0,101,https://www.city.seiyo.ehime.jp,200:299 404:1 ConnectionError:2
 382159,愛媛県,東温市,https://www.city.toon.ehime.jp/,300,,262,28,0,269,https://www.city.toon.ehime.jp,200:300 ConnectionError:2
-383562,愛媛県,上島町,https://www.town.kamijima.lg.jp/,300,,11,30,0,170,https://www.town.kamijima.lg.jp,200:295 404:5 ConnectionError:1
-383864,愛媛県,久万高原町,https://www.kumakogen.jp/,300,,31,25,0,122,https://www.kumakogen.jp,200:299 404:1 ConnectionError:1
+383562,愛媛県,上島町,https://www.town.kamijima.lg.jp/,300,,11,32,0,170,https://www.town.kamijima.lg.jp,200:295 404:5 ConnectionError:1
+383864,愛媛県,久万高原町,https://www.kumakogen.jp/,300,,31,25,0,126,https://www.kumakogen.jp,200:299 404:1 ConnectionError:1
 384011,愛媛県,松前町,https://www.town.masaki.ehime.jp/,300,,180,79,0,168,https://www.town.masaki.ehime.jp,200:299 404:1 ConnectionError:2
-384020,愛媛県,砥部町,https://www.town.tobe.ehime.jp/,300,,440,380,0,102,https://www.town.tobe.ehime.jp,200:300 ConnectionError:2
+384020,愛媛県,砥部町,https://www.town.tobe.ehime.jp/,300,,440,382,0,102,https://www.town.tobe.ehime.jp,200:300 ConnectionError:2
 384224,愛媛県,内子町,https://www.town.uchiko.ehime.jp/,300,,188,101,0,250,https://www.town.uchiko.ehime.jp,200:297 404:3 ConnectionError:2
 384429,愛媛県,伊方町,https://www.town.ikata.ehime.jp/,300,,177,150,0,249,https://www.town.ikata.ehime.jp,200:300 ConnectionError:2
 384844,愛媛県,松野町,https://www.town.matsuno.ehime.jp/,300,,239,637,0,118,https://www.town.matsuno.ehime.jp,200:293 404:7 ConnectionError:2
-384887,愛媛県,鬼北町,https://www.town.kihoku.ehime.jp/,300,,134,988,0,142,https://www.town.kihoku.ehime.jp,200:297 404:3 ConnectionError:2
+384887,愛媛県,鬼北町,https://www.town.kihoku.ehime.jp/,300,,136,1040,0,140,https://www.town.kihoku.ehime.jp,200:298 404:2 ConnectionError:2
 385069,愛媛県,愛南町,https://www.town.ainan.ehime.jp/,300,,254,487,0,375,https://www.town.ainan.ehime.jp,200:300 404:1 ConnectionError:2

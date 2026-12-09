@@ -5,17 +5,17 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 392031,高知県,安芸市,https://www.city.aki.kochi.jp/,300,,35,59,0,257,https://www.city.aki.kochi.jp,200:300 ConnectTimeout:1 ConnectionError:1
 392049,高知県,南国市,https://www.city.nankoku.lg.jp/,176,,0,39,0,210,https://www.city.nankoku.lg.jp,200:176 ConnectionError:1
 392057,高知県,土佐市,https://www.city.tosa.lg.jp/,300,,0,2,0,83,https://www.city.tosa.lg.jp,200:415 403:74 ConnectionError:1
-392065,高知県,須崎市,https://www.city.susaki.lg.jp/,213,,74,35,0,206,https://www.city.susaki.lg.jp,200:212 404:1 ConnectionError:1
-392081,高知県,宿毛市,https://www.city.sukumo.kochi.jp/,229,,6,432,0,169,https://www.city.sukumo.kochi.jp,200:228 404:2 ConnectionError:2
+392065,高知県,須崎市,https://www.city.susaki.lg.jp/,214,,74,35,0,206,https://www.city.susaki.lg.jp,200:213 404:1 ConnectionError:1
+392081,高知県,宿毛市,https://www.city.sukumo.kochi.jp/,229,,6,433,0,169,https://www.city.sukumo.kochi.jp,200:227 404:3 ConnectionError:2
 392090,高知県,土佐清水市,https://www.city.tosashimizu.kochi.jp/,300,,44,469,0,123,https://www.city.tosashimizu.kochi.jp,200:299 404:1 ConnectionError:1
 392103,高知県,四万十市,https://www.city.shimanto.lg.jp/,300,,80,738,0,214,https://www.city.shimanto.lg.jp,200:299 404:1 ConnectionError:1
 392111,高知県,香南市,https://www.city.kochi-konan.lg.jp/,300,,644,87,0,145,https://www.city.kochi-konan.lg.jp,200:306 ConnectionError:1
-392120,高知県,香美市,https://www.city.kami.lg.jp/,300,,84,17,0,366,https://www.city.kami.lg.jp,200:291 404:9 ConnectionError:1
+392120,高知県,香美市,https://www.city.kami.lg.jp/,300,,88,17,0,370,https://www.city.kami.lg.jp,200:291 404:9 ConnectionError:1
 393011,高知県,東洋町,http://www.town.toyo.kochi.jp/,0,ConnectTimeout,0,0,0,0,http://www.town.toyo.kochi.jp,ConnectTimeout:4
 393029,高知県,奈半利町,https://www.town.nahari.kochi.jp/,114,,0,0,0,146,https://www.town.nahari.kochi.jp,200:114 ConnectionError:2
 393037,高知県,田野町,https://tanocho.jp/,113,,0,1,0,143,https://tanocho.jp,200:112 401:1 SSLError:1
 393045,高知県,安田町,https://www.town.yasuda.kochi.jp/,72,,0,3,0,46,https://www.town.yasuda.kochi.jp,200:72 ConnectionError:1 SSLError:1
-393053,高知県,北川村,https://www.kitagawamura.jp/,168,,1,6,0,94,https://www.kitagawamura.jp,200:168 ConnectionError:1
+393053,高知県,北川村,https://www.kitagawamura.jp/,169,,1,6,0,94,https://www.kitagawamura.jp,200:169 ConnectionError:1
 393061,高知県,馬路村,https://vill.umaji.lg.jp/,87,,0,0,0,18,https://vill.umaji.lg.jp,200:87 SSLError:1
 393070,高知県,芸西村,https://www.vill.geisei.kochi.jp/,89,,99,14,0,112,https://www.vill.geisei.kochi.jp,200:90 404:1 ConnectionError:2
 393410,高知県,本山町,https://www.town.motoyama.kochi.jp/,224,,23,4,0,66,https://www.town.motoyama.kochi.jp,200:225 ConnectTimeout:1 ConnectionError:1
@@ -23,14 +23,14 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 393631,高知県,土佐町,http://www.town.tosa.kochi.jp/,138,,2,0,0,121,http://www.town.tosa.kochi.jp,200:143 ConnectionError:1
 393649,高知県,大川村,https://www.vill.okawa.kochi.jp/,131,,16,6,0,24,https://www.vill.okawa.kochi.jp,200:132 ConnectionError:2
 393860,高知県,いの町,https://www.town.ino.kochi.jp/,300,,1,120,4,191,https://www.town.ino.kochi.jp,200:303 404:1 ConnectionError:2
-393878,高知県,仁淀川町,https://www.town.niyodogawa.lg.jp/,233,,26,206,0,91,https://www.town.niyodogawa.lg.jp,200:234 ConnectionError:1
+393878,高知県,仁淀川町,https://www.town.niyodogawa.lg.jp/,236,,26,206,0,91,https://www.town.niyodogawa.lg.jp,200:237 ConnectionError:1
 394017,高知県,中土佐町,https://www.town.nakatosa.lg.jp/,127,,3,6,0,125,https://www.town.nakatosa.lg.jp,200:128 ConnectionError:1
 394025,高知県,佐川町,https://www.town.sakawa.lg.jp/,147,,4,156,0,122,https://www.town.sakawa.lg.jp,200:149 ConnectionError:1
-394033,高知県,越知町,http://www.town.ochi.kochi.jp/,150,,0,495,0,76,http://www.town.ochi.kochi.jp,200:149 404:1 ConnectionError:2
+394033,高知県,越知町,http://www.town.ochi.kochi.jp/,154,,0,495,0,76,http://www.town.ochi.kochi.jp,200:153 404:1 ConnectionError:2
 394050,高知県,梼原町,http://www.town.yusuhara.kochi.jp/,300,,0,2,0,18,https://www.town.yusuhara.lg.jp,200:300 ConnectionError:2
-394106,高知県,日高村,https://www.vill.hidaka.kochi.jp/,300,,0,160,0,166,https://www.vill.hidaka.kochi.jp,200:302 ConnectionError:2
+394106,高知県,日高村,https://www.vill.hidaka.kochi.jp/,300,,0,161,0,166,https://www.vill.hidaka.kochi.jp,200:302 ConnectionError:2
 394114,高知県,津野町,https://town.kochi-tsuno.lg.jp/,134,,0,1,0,84,https://town.kochi-tsuno.lg.jp,200:133 404:2 SSLError:1
 394122,高知県,四万十町,https://www.town.shimanto.lg.jp/,300,,268,26,0,180,https://www.town.shimanto.lg.jp,200:300 ConnectionError:1
-394246,高知県,大月町,https://www.town.otsuki.kochi.jp/,112,,0,424,0,106,https://www.town.otsuki.kochi.jp,200:112 ConnectionError:2
+394246,高知県,大月町,https://www.town.otsuki.kochi.jp/,112,,0,427,0,106,https://www.town.otsuki.kochi.jp,200:112 ConnectionError:2
 394271,高知県,三原村,http://www.vill.mihara.kochi.jp/,144,,11,1,0,34,http://www.vill.mihara.kochi.jp,200:144 404:1 ConnectionError:2
 394289,高知県,黒潮町,https://www.town.kuroshio.lg.jp/,236,,70,79,0,202,https://www.town.kuroshio.lg.jp,200:236 ConnectionError:1
