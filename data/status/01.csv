@@ -94,7 +94,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 014575,北海道,上川町,https://www.town.hokkaido-kamikawa.lg.jp/,300,,160,62,0,304,https://www.town.hokkaido-kamikawa.lg.jp,200:300 ConnectionError:1
 014583,北海道,東川町,https://town.higashikawa.hokkaido.jp/,180,,17,0,0,59,https://higashikawa-town.jp,200:180 404:1 ConnectionError:1
 014591,北海道,美瑛町,https://town.biei.hokkaido.jp/,300,,396,749,0,154,https://town.biei.hokkaido.jp,200:291 403:6 404:4 ConnectionError:1
-014605,北海道,上富良野町,https://www.town.kamifurano.hokkaido.jp/,151,時間上限,181,15,1,66,https://www.town.kamifurano.hokkaido.jp,200:539 404:6 ConnectionError:1
+014605,北海道,上富良野町,https://www.town.kamifurano.hokkaido.jp/,151,時間上限,181,15,1,66,https://www.town.kamifurano.hokkaido.jp,200:552 404:6 ConnectionError:1
 014613,北海道,中富良野町,https://www.town.nakafurano.lg.jp/,148,,0,35,2,237,https://www.town.nakafurano.lg.jp,200:149 ConnectionError:1
 014621,北海道,南富良野町,https://www.town.minamifurano.hokkaido.jp/,300,,12,89,0,25,https://www.town.minamifurano.hokkaido.jp,200:299 404:6 ConnectionError:1 SSLError:1
 014630,北海道,占冠村,https://www.vill.shimukappu.lg.jp/,268,,66,0,40,140,https://www.vill.shimukappu.lg.jp,200:268 ConnectionError:1

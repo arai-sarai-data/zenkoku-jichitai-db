@@ -2,7 +2,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 330001,岡山県,岡山県,https://www.pref.okayama.jp/,300,,70,87,0,530,https://www.pref.okayama.lg.jp,200:291 404:9 ConnectionError:1
 331007,岡山県,岡山市,https://www.city.okayama.jp/,300,,149,244,0,728,https://www.city.okayama.jp,200:301 404:1 ConnectionError:2
 332020,岡山県,倉敷市,https://www.city.kurashiki.okayama.jp/,300,,140,10,0,438,https://www.city.kurashiki.okayama.jp,200:297 400:4 ConnectionError:2
-332038,岡山県,津山市,https://www.city.tsuyama.lg.jp/,243,描画で再読,351,181,6,97,https://www.city.tsuyama.lg.jp,200:243 404:1 TimeoutError:3
+332038,岡山県,津山市,https://www.city.tsuyama.lg.jp/,222,描画で再読,351,180,6,108,https://www.city.tsuyama.lg.jp,200:222 404:1 TimeoutError:3
 332046,岡山県,玉野市,https://www.city.tamano.lg.jp/,300,,221,124,0,222,https://www.city.tamano.lg.jp,200:297 404:3 ConnectionError:1
 332054,岡山県,笠岡市,https://www.city.kasaoka.okayama.jp/,300,,430,172,15,522,https://www.city.kasaoka.okayama.jp,200:295 404:5 ConnectionError:2
 332071,岡山県,井原市,https://www.city.ibara.okayama.jp/,300,,48,1390,0,467,https://www.city.ibara.okayama.jp,200:299 404:1 ConnectionError:2
