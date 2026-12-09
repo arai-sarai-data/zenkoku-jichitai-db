@@ -18,7 +18,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 454036,宮崎県,西米良村,https://www.vill.nishimera.lg.jp/,40,,6,31,0,20,https://www.vill.nishimera.lg.jp,200:40 404:1 ConnectionError:1
 454044,宮崎県,木城町,https://www.town.kijo.lg.jp/,231,,16,76,0,57,https://www.town.kijo.lg.jp,200:227 404:4 ConnectionError:1
 454052,宮崎県,川南町,https://www.town.kawaminami.miyazaki.jp/,300,,20,93,0,146,https://www.town.kawaminami.miyazaki.jp,200:295 404:5 ConnectionError:2
-454061,宮崎県,都農町,https://www.town.tsuno.lg.jp/,103,描画で再読,8,85,0,54,https://www.town.tsuno.lg.jp,200:103 Error:1 TimeoutError:1
+454061,宮崎県,都農町,https://www.town.tsuno.lg.jp/,104,描画で再読,8,85,0,54,https://www.town.tsuno.lg.jp,200:104 Error:1
 454214,宮崎県,門川町,https://www.town.kadogawa.lg.jp/,218,,42,102,1,51,https://www.town.kadogawa.lg.jp,200:217 403:1 ConnectionError:1
 454290,宮崎県,諸塚村,https://www.vill.morotsuka.miyazaki.jp/,300,,19,14,0,31,https://www.vill.morotsuka.miyazaki.jp,200:299 404:1 ConnectionError:2
 454303,宮崎県,椎葉村,https://www.vill.shiiba.miyazaki.jp/,66,,20,5,0,0,https://www.vill.shiiba.miyazaki.jp,200:69 ConnectionError:2
