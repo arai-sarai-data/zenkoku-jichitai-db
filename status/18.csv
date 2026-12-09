@@ -9,11 +9,11 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 182087,福井県,あわら市,https://www.city.awara.lg.jp/,300,,64,134,0,280,https://www.city.awara.lg.jp,200:299 404:3 ConnectionError:1
 182095,福井県,越前市,https://www.city.echizen.lg.jp/,300,,381,182,0,330,https://www.city.echizen.lg.jp,200:295 404:7 ConnectionError:1
 182109,福井県,坂井市,https://www.city.fukui-sakai.lg.jp/,300,,286,1287,0,814,https://www.city.fukui-sakai.lg.jp,200:301 ConnectionError:1
-183229,福井県,永平寺町,https://www.town.eiheiji.lg.jp/,300,,0,631,0,127,https://www.town.eiheiji.lg.jp,200:300 SSLError:1
+183229,福井県,永平寺町,https://www.town.eiheiji.lg.jp/,300,,1,623,0,138,https://www.town.eiheiji.lg.jp,200:299 404:1 SSLError:1
 183822,福井県,池田町,https://www.town.ikeda.fukui.jp/,300,,36,7,0,141,https://www.town.ikeda.fukui.jp,200:298 404:3 ConnectionError:1
 184047,福井県,南越前町,https://www.town.minamiechizen.lg.jp/,300,,2,82,0,271,https://www.town.minamiechizen.lg.jp,200:300 SSLError:1
-184233,福井県,越前町,https://www.town.echizen.fukui.jp/,300,,162,25,0,285,https://www.town.echizen.fukui.jp,200:305 ConnectTimeout:1 ConnectionError:1
+184233,福井県,越前町,https://www.town.echizen.fukui.jp/,300,,162,27,0,290,https://www.town.echizen.fukui.jp,200:306 ConnectTimeout:1 ConnectionError:1
 184420,福井県,美浜町,https://www.town.fukui-mihama.lg.jp/,300,,231,9,0,301,https://www.town.fukui-mihama.lg.jp,200:298 404:2 ConnectionError:1
-184811,福井県,高浜町,https://www.town.takahama.fukui.jp/,300,,164,312,0,301,https://www.town.takahama.fukui.jp,200:297 404:4 ConnectionError:2
+184811,福井県,高浜町,https://www.town.takahama.fukui.jp/,300,,164,312,0,318,https://www.town.takahama.fukui.jp,200:297 404:4 ConnectionError:2
 184837,福井県,おおい町,https://www.town.ohi.fukui.jp/,300,,413,210,0,105,https://www.town.ohi.fukui.jp,200:300 ConnectionError:1 SSLError:1
 185019,福井県,若狭町,https://www.town.fukui-wakasa.lg.jp/,300,,14,85,0,84,https://www.town.fukui-wakasa.lg.jp,200:300 ConnectionError:1
