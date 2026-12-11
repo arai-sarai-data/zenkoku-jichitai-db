@@ -38,6 +38,6 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 284467,兵庫県,神河町,https://www.town.kamikawa.hyogo.jp/,235,,11,790,0,122,https://www.town.kamikawa.hyogo.jp,200:239 403:1 ConnectionError:2,
 284645,兵庫県,太子町,https://www.town.hyogo-taishi.lg.jp/,289,,149,197,0,94,https://www.town.hyogo-taishi.lg.jp,200:292 ConnectionError:1,
 284815,兵庫県,上郡町,https://www.town.kamigori.hyogo.jp/,300,,55,124,0,66,https://www.town.kamigori.hyogo.jp,200:302 404:2 ConnectTimeout:1 ConnectionError:1,
-285013,兵庫県,佐用町,https://www.town.sayo.lg.jp/,236,描画で再読,20,30,0,61,https://www.town.sayo.lg.jp,200:236 404:4 Error:1 TimeoutError:2,
+285013,兵庫県,佐用町,https://www.town.sayo.lg.jp/,237,描画で再読,20,30,0,61,https://www.town.sayo.lg.jp,200:237 404:4 Error:3,
 285854,兵庫県,香美町,https://www.town.mikata-kami.lg.jp/,300,,125,423,0,69,https://www.town.mikata-kami.lg.jp,200:300 ConnectionError:1,
 285862,兵庫県,新温泉町,https://www.town.shinonsen.hyogo.jp/,280,,144,4,4,226,https://www.town.shinonsen.hyogo.jp,200:285 403:1 404:1 ConnectionError:2,
