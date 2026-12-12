@@ -39,7 +39,7 @@ ENTITY_BUDGET = float(os.environ.get("ENTITY_BUDGET_MIN", "30")) * 60   # 1団�
 INCREMENTAL = os.environ.get("INCREMENTAL") == "1"
 ONLY_CODES = set(filter(None, os.environ.get("ONLY_CODES", "").split(",")))
 # 取り直しても無駄な失敗(robots.txtで禁止・ファイルが無い)
-FINAL_ERRORS = ("robots", "HTTPError: 404 (別URLも不可)", "HTTPError: 410", "not a document", "too large")
+FINAL_ERRORS = ("HTTPError: 404 (別URLも不可)", "HTTPError: 410", "not a document", "too large")
 
 
 def pdf_text(data):
