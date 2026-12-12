@@ -16,7 +16,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlparse
-from urllib.robotparser import RobotFileParser
+from urllib.robotparser import RobotFileParser; import robots_patch  # noqa: F401
 
 import requests
 import urllib3
