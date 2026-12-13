@@ -3589,7 +3589,7 @@ code,kind,url,link_text,found_on,sha256,bytes,pages,text_chars,needs_ocr,stored_
 312029,bids,https://www.city.yonago.lg.jp/secure/51531/zuikei-kouhyouR4-2.pdf,令和4年度随意契約締結状況,https://www.city.yonago.lg.jp/40807.htm,06730aec74c906e3ade7afa84e83c76341dbfaca91bad68fe11e8d96ba748914,722127,35,41769,0,,
 312029,bids,https://www.city.yonago.lg.jp/secure/54397/kouhyouyou.pdf,令和5年度上半期随意契約締結状況,https://www.city.yonago.lg.jp/43119.htm,5786386913864fc4f270c6d0b0db34569f736498df8a27cef299c39b12fbb3a8,264020,16,18988,0,,
 312029,bids,https://www.city.yonago.lg.jp/secure/54404/siruba.pdf,令和6年度における地方自治法施行令第167条の2第1項第3号の規定による随意契約について,https://www.city.yonago.lg.jp/43126.htm,b4ed024bb8a876d9c6819674e08742f8167a2d3c80c19378524be9d196df07d2,56062,1,1301,0,,
-312029,bids,https://www.city.yonago.lg.jp/secure/54739/jigyousyaseiseki.pdf,令和6,https://www.city.yonago.lg.jp/10370.htm,,0,0,0,,,HTTPError: 404 (別URLも不可)
+312029,bids,https://www.city.yonago.lg.jp/secure/58766/jigyousyaseiseki.pdf,令和6,https://www.city.yonago.lg.jp/10370.htm,,0,0,0,,,
 312029,bids,https://www.city.yonago.lg.jp/secure/55381/jissekityousyo-2.docx,実,https://www.city.yonago.lg.jp/43770.htm,d627c3c2bdd78de0ab935c06ad681ac962ffc883a8ca0c7be7c524db6dad80a9,10706,0,0,,,
 312029,bids,https://www.city.yonago.lg.jp/secure/55381/jissiyouryou.pdf,実施,https://www.city.yonago.lg.jp/43770.htm,88e035fbc361d18d1137dd372583ff4b20f7db634a07e6902a4041160e6a3c6d,190116,7,5793,0,,
 312029,bids,https://www.city.yonago.lg.jp/secure/55381/jitaitodoke-8.docx,辞退届（様式第8号）,https://www.city.yonago.lg.jp/43770.htm,fa435fbed1c0af034763be016c1dc7506cf8f5cf592576fe023996084cf90ee6,8979,0,0,,,
