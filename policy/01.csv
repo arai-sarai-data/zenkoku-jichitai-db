@@ -34,7 +34,7 @@ code,name,policy_url,reuse,link,evidence
 012335,伊達市,https://www.city.date.hokkaido.jp/hotnews/detail/00000002.html,unknown,unknown,
 012343,北広島市,https://www.city.kitahiroshima.hokkaido.jp/hotnews/detail/00000002.html,unknown,free,
 012351,石狩市,https://www.city.ishikari.hokkaido.jp/about/1003713.html,consult,free,本ホームページは、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転載、販売、貸与することはできません。
-012360,北斗市,https://www.city.hokuto.hokkaido.jp/docs/1996.html,free,free,本ホームページでは、すべての権利を主張又はすべての権利を放棄する以外の著作物について、クリエイティブ・コモンズが提供している、「クリエイティブ・コモンズ・ライセンス」を採用し、これに沿ってライセンス表示を行います。
+012360,北斗市,https://www.city.hokuto.hokkaido.jp/docs/1996.html,free,free,本ホームページでは、オープンデータとして公開している著作物について、クリエイティブ・コモンズが提供している、「クリエイティブ・コモンズ・ライセンス（外部リンク）」を採用し、これに沿ってライセンス表示を行います。
 013030,当別町,,unknown,unknown,
 013048,新篠津村,https://www.vill.shinshinotsu.hokkaido.jp/hotnews/category/51.html,unknown,unknown,
 013315,松前町,https://www.town.matsumae.hokkaido.jp/hotnews/detail/00000003.html,unknown,unknown,
@@ -53,7 +53,7 @@ code,name,policy_url,reuse,link,evidence
 013676,奥尻町,https://www.town.okushiri.lg.jp/hotnews/detail/00000002.html,consult,free,当サイトの情報の全部又は一部については、私的使用や引用等、著作権法上認められる場合を除き無断で転載することはできません。
 013706,今金町,,unknown,unknown,
 013714,せたな町,https://www.town.setana.lg.jp/link,unknown,unknown,
-013919,島牧村,,unknown,unknown,
+013919,島牧村,https://www.vill.shimamaki.lg.jp/news/detail.php?news=258,unknown,unknown,
 013927,寿都町,http://www.town.suttu.lg.jp/life/detail.php?id=195,unknown,unknown,
 013935,黒松内町,http://www.kuromatsunai.com/link/,unknown,unknown,
 013943,蘭越町,https://www.town.rankoshi.hokkaido.jp/administration/detail.html?content=26,unknown,free,
@@ -114,7 +114,7 @@ code,name,policy_url,reuse,link,evidence
 014877,天塩町,https://www.teshiotown.hokkaido.jp/?page_id=35,consult,free,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、天塩町の許可なく複製、転載等することを禁止します。
 015113,猿払村,https://www.vill.sarufutsu.hokkaido.jp/hotnews/detail/00000002.html,unknown,notice,
 015121,浜頓別町,http://www.town.hamatonbetsu.hokkaido.jp/detail.php?content=659,consult,free,本サイトの画像や文章等の著作権は、当町またはコンテンツ提供者にありますが、著作権法で認められた場合を除き、無断で転用・引用することはできません。
-015130,中頓別町,https://www.town.nakatombetsu.hokkaido.jp/bunya/7621,unknown,unknown,
+015130,中頓別町,,unknown,unknown,
 015148,枝幸町,https://www.esashi.jp/using/index.html,consult,free,私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。
 015164,豊富町,https://www.town.toyotomi.hokkaido.jp/section/soumuka/a7cug60000002us2.html,unknown,unknown,
 015172,礼文町,https://www.town.rebun.hokkaido.jp/hotnews/detail/00000002.html,unknown,unknown,
@@ -127,7 +127,7 @@ code,name,policy_url,reuse,link,evidence
 015466,清里町,https://www.town.kiyosato.hokkaido.jp/content/?content=910,unknown,free,
 015474,小清水町,https://www.town.koshimizu.hokkaido.jp/hotnews/detail/00000002.html,consult,notice,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、小清水町の許可なく当ホームページに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
 015491,訓子府町,https://www.town.kunneppu.hokkaido.jp/about_riku.html,consult,free,私的使用のための複製や引用など著作権法上認められた場合を除き、ホームページに掲載されている写真、イラスト、音声、記事などは、無断で複製・転用することはできません。
-015504,置戸町,,unknown,unknown,
+015504,置戸町,https://www.town.oketo.hokkaido.jp/mensekijiko/,consult,free,著作権法上認められた場合を除き、無断で転用・引用することはできません。
 015521,佐呂間町,https://www.town.saroma.hokkaido.jp/shisetsu/jidoukan/zidoukan_riyou.html,unknown,unknown,
 015555,遠軽町,https://engaru.jp/content/page.php?id=529,unknown,free,
 015598,湧別町,https://www.town.yubetsu.lg.jp/administration/detail.html?content=429,consult,free,本サイトの画像や文章等の著作権は、当町またはコンテンツ提供者にありますが、著作権法で認められた場合を除き、無断で転用・引用することはできません。
