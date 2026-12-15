@@ -2036,10 +2036,10 @@ code,name,kind,url,link_text,found_on,is_document,external,strong,retrieved
 382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/shinseiyouryou_konsaru0910.pdf,建設コンサルタント（PDF：146KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/sinsei.html,1,0,0,2026-11-25
 382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/shinseiyouryou_kouji0910.pdf,建設工事（PDF：158KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/sinsei.html,1,0,0,2026-11-25
 382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/siyouinkantodoke.xls,使用印鑑届（エクセル：46KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu4-2.html,1,0,0,2026-11-25
-382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibobuppin081101.pdf,競争入札参加資格者登録名簿（物品）（PDF：555KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
-382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibogyoumuitaku081101.pdf,競争入札参加資格者登録名簿（業務委託）（PDF：646KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
-382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibokonsaru081101.pdf,競争入札参加資格者登録名簿（測量・建設コンサルタント）（PDF：402KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
-382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibokouji081101.pdf,競争入札参加資格者登録名簿（建設工事）（PDF：861KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
+382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibobuppin081201.pdf,競争入札参加資格者登録名簿（物品）（PDF：555KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
+382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibogyoumuitaku081201.pdf,競争入札参加資格者登録名簿（業務委託）（PDF：646KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
+382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibokonsaru081201.pdf,競争入札参加資格者登録名簿（測量・建設コンサルタント）（PDF：402KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
+382108,伊予市,bids,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/documents/tourokumeibokouji081201.pdf,競争入札参加資格者登録名簿（建設工事）（PDF：861KB）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/shikaku/ibetsu3.html,1,0,0,2026-11-25
 382108,伊予市,bids,https://www.pref.ehime.jp/e60100/e-bid-nyuusatsu/gaiyou.html,えひめ電子入札共同システム＞システムの概要（外部サイトへリンク）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/denshi/denshinyuusatsu.html,0,1,0,2026-11-25
 382108,伊予市,bids,https://www.pref.ehime.jp/e60100/e-bid-nyuusatsu/index.html,えひめ電子入札共同システム（愛媛県HP）（外部サイトへリンク）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/denshi/denshinyuusatsu.html,0,1,0,2026-11-25
 382108,伊予市,bids,https://www.pref.ehime.jp/e60100/e-bid-nyuusatsu/setup.html,えひめ電子入札共同システム＞システムの設定（外部サイトへリンク）,https://www.city.iyo.lg.jp/kanri/machizukuri/sangyo/nyusatsu/denshi/denshinyuusatsu.html,0,1,0,2026-11-25
@@ -4211,7 +4211,7 @@ code,name,kind,url,link_text,found_on,is_document,external,strong,retrieved
 384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17500.pdf,結婚新生活支援補助金（所得要件緩和、時短家電及び省エネ家電購入）,https://www.town.ikata.ehime.jp/soshiki/4/20916.html,1,0,1,2026-11-25
 384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17501.pdf,出産子育て交通費助成金,https://www.town.ikata.ehime.jp/site/kosodate/22471.html,1,0,1,2026-11-25
 384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17502.pdf,記入例,https://www.town.ikata.ehime.jp/site/kosodate/22471.html,1,0,0,2026-11-25
-384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17503.pdf,記入例,https://www.town.ikata.ehime.jp/site/kosodate/22471.html,1,0,0,2026-11-25
+384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/18073.pdf,記入例,https://www.town.ikata.ehime.jp/site/kosodate/22471.html,1,0,0,2026-11-25
 384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17504.pdf,記入例,https://www.town.ikata.ehime.jp/site/kosodate/22471.html,1,0,0,2026-11-25
 384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17529.doc,Word,https://www.town.ikata.ehime.jp/soshiki/4/20916.html,1,0,0,2026-11-25
 384429,伊方町,grants,https://www.town.ikata.ehime.jp/uploaded/attachment/17530.pdf,PDF,https://www.town.ikata.ehime.jp/soshiki/4/20916.html,1,0,0,2026-11-25
@@ -13560,7 +13560,7 @@ code,name,kind,url,link_text,found_on,is_document,external,strong,retrieved
 382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47088.docx,実績報告書（交付要綱様式第5号） [Wordファイル／24KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/53907.html,1,0,0,2026-12-09
 382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47089.docx,精算払請求書（交付要綱様式第6号） [Wordファイル／22KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/53907.html,1,0,0,2026-12-09
 382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47143.pdf,令和８年度愛媛県事業承継支援事業チラシ [PDFファイル／5.62MB],https://www.city.ozu.ehime.jp/soshiki/shoukou/53907.html,1,0,0,2026-12-09
-382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47166.pdf,令和８年度大洲市中小企業者・小規模事業者応援事業補助金チラシ [PDFファイル／652KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/26248.html,1,0,1,2026-12-09
+382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/49218.pdf,令和８年度大洲市中小企業者・小規模事業者応援事業補助金チラシ [PDFファイル／652KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/26248.html,1,0,1,2026-12-09
 382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47167.docx,交付申請書 [Wordファイル／19KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/26248.html,1,0,0,2026-12-09
 382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47168.pdf,交付申請書 [PDFファイル／91KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/26248.html,1,0,0,2026-12-09
 382078,大洲市,grants,https://www.city.ozu.ehime.jp/uploaded/attachment/47170.pdf,事業計画書（申請者の概要） [PDFファイル／103KB],https://www.city.ozu.ehime.jp/soshiki/shoukou/26248.html,1,0,0,2026-12-09
