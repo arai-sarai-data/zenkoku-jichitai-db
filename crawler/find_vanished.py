@@ -17,7 +17,8 @@ from openpyxl.utils import get_column_letter
 ROOT = Path(__file__).resolve().parent.parent
 UA = "zenkoku-jichitai-db/0.1 (public-interest open database of local government finance; +https://github.com/arai-sarai-data/zenkoku-jichitai-db)"
 CDX = "https://web.archive.org/cdx/search/cdx"
-INTERVAL = 0.6   # 全体で 0.6 秒に 1 回までしか問い合わせない
+INTERVAL = 0.4   # 全体で 0.4 秒に 1 回までしか問い合わせない
+DEADLINE = time.time() + 200 * 60   # 200 分で打ち切り(それまでの結果は必ず保存する)
 lock = threading.Lock()
 last = [0.0]
 
@@ -33,12 +34,14 @@ def wait_turn():
 def lookup(sess, url):
     """最新の正常な保存版を 1 件返す。(timestamp, mimetype) / 無ければ None / 問い合わせ失敗は 'error'"""
     params = {"url": url, "output": "json", "fl": "timestamp,mimetype", "filter": "statuscode:200", "limit": "-1"}
-    for i in range(5):
+    for i in range(3):
+        if time.time() > DEADLINE:
+            return "error"
         wait_turn()
         try:
-            r = sess.get(CDX, params=params, timeout=60)
+            r = sess.get(CDX, params=params, timeout=25)
         except requests.RequestException:
-            time.sleep(10 * (i + 1))
+            time.sleep(5 * (i + 1))
             continue
         if r.status_code == 200:
             try:
@@ -47,7 +50,7 @@ def lookup(sess, url):
                 return "error"
             return (rows[-1][0], rows[-1][1]) if len(rows) > 1 else None
         if r.status_code in (429, 500, 502, 503, 504):
-            time.sleep(30 * (i + 1))
+            time.sleep(15 * (i + 1))
             continue
         return "error"
     return "error"
@@ -72,8 +75,10 @@ def main():
 
     def job(u):
         found[u] = lookup(sess, u)
+        if len(found) % 100 == 0:
+            print(f"進行 {len(found)}/{len(urls)} 件", flush=True)
 
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(6) as ex:
         list(ex.map(job, urls))
     out = []
     for r in items:
