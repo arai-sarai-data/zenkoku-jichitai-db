@@ -1,0 +1,35 @@
+name: vanished
+
+# サイトから消えた文書(404・410)の保存版(インターネットアーカイブ)のリンクを探して Excel にまとめる
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: write-docs, cancel-in-progress: false }
+
+jobs:
+  vanished:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests openpyxl
+      - run: python crawler/find_vanished.py
+      - name: 保存
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          mkdir -p /tmp/keep && cp -r data/vanished /tmp/keep/
+          for i in 1 2 3 4 5 6; do
+            git add data/vanished
+            git commit -q -m "vanished: 消えた文書の保存版リンク一覧 [skip ci]" || exit 0
+            git push && exit 0
+            sleep $((i * 10))
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p data && cp -r /tmp/keep/vanished data/
+          done
+          exit 1
