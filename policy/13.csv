@@ -14,7 +14,7 @@ code,name,policy_url,reuse,link,evidence
 131121,世田谷区,https://www.city.setagaya.lg.jp/02002/7723.html,consult,free,区ホームページ上の文書や画像等については、本区がオープンデータとして公開しているものを除き、無断での使用・転載、二次利用を禁じます。
 131130,渋谷区,https://www.city.shibuya.tokyo.jp/guide/website/list/site_policy.html,unknown,unknown,
 131148,中野区,https://www.city.tokyo-nakano.lg.jp/about/policy.html,consult,free,私的使用や引用など、著作権法上認められている行為を除き、当ホームページ上の文書や画像等を無断で二次利用することを禁じます。
-131156,杉並区,,unknown,unknown,error: ConnectTimeout
+131156,杉並区,https://www.city.suginami.tokyo.jp/cgi-bin/advert/click_total/click.cgi?cms_area_id=1&cms_banner_id=13&cms_link_url=https%3A%2F%2Fha6480.com%2F,unknown,unknown,
 131164,豊島区,https://www.city.toshima.lg.jp/012/kuse/koho/homepage/sitepolicy.html,consult,free,当サイト上の文書や画像等は、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
 131172,北区,https://www.city.kita.lg.jp/about/1016811.html,unknown,free,
 131181,荒川区,,unknown,unknown,error: ConnectTimeout
