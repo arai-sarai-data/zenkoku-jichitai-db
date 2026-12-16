@@ -11,7 +11,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 202096,長野県,伊那市,https://www.inacity.jp/,300,,310,162,0,363,https://www.inacity.jp,200:300 ConnectionError:1
 202100,長野県,駒ケ根市,https://www.city.komagane.nagano.jp/,300,,298,206,0,181,https://www.city.komagane.nagano.jp,200:300 ConnectionError:2
 202118,長野県,中野市,https://www.city.nakano.nagano.jp/,300,,134,2656,0,330,https://www.city.nakano.nagano.jp,200:300 ConnectionError:2
-202126,長野県,大町市,https://www.city.omachi.nagano.jp/,300,,57,121,0,64,https://www.city.omachi.nagano.jp,200:279 404:21 ConnectionError:2
+202126,長野県,大町市,https://www.city.omachi.nagano.jp/,300,,151,7,0,135,https://www.city.omachi.nagano.jp,200:297 404:3 ConnectionError:2
 202134,長野県,飯山市,https://www.city.iiyama.nagano.jp/,300,,255,91,0,306,https://www.city.iiyama.nagano.jp,200:296 404:4 ConnectionError:2
 202142,長野県,茅野市,https://www.city.chino.lg.jp/,300,,91,85,1,307,https://www.city.chino.lg.jp,200:316 ConnectionError:1
 202151,長野県,塩尻市,https://www.city.shiojiri.lg.jp/,300,,67,51,0,425,https://www.city.shiojiri.lg.jp,200:297 404:3 ConnectionError:1
@@ -20,9 +20,9 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 202193,長野県,東御市,https://www.city.tomi.nagano.jp/,300,,105,19,0,152,https://www.city.tomi.nagano.jp,200:198 404:102 ConnectionError:2
 202207,長野県,安曇野市,https://www.city.azumino.nagano.jp/,300,,956,179,0,697,https://www.city.azumino.nagano.jp,200:293 404:7 ConnectionError:2
 203033,長野県,小海町,https://www.koumi-town.jp/,183,,62,107,1,63,https://www.koumi-town.jp,200:182 403:1 404:1 ConnectionError:1
-203041,長野県,川上村,https://www.vill.kawakami.nagano.jp/,63,,9,2,0,39,https://www.vill.kawakami.nagano.jp,200:64 ConnectionError:2
+203041,長野県,川上村,https://www.vill.kawakami.nagano.jp/,64,,9,2,0,39,https://www.vill.kawakami.nagano.jp,200:65 ConnectionError:2
 203050,長野県,南牧村,https://www.minamimakimura.jp/,52,,30,5,0,34,https://www.minamimakimura.jp,200:52 ConnectionError:1
-203068,長野県,南相木村,https://www.minamiaiki.jp/,257,,0,0,0,66,https://www.minamiaiki.jp,200:256 404:2 SSLError:1
+203068,長野県,南相木村,https://www.minamiaiki.jp/,258,,0,0,0,66,https://www.minamiaiki.jp,200:257 404:2 SSLError:1
 203076,長野県,北相木村,http://www.vill.kitaaiki.nagano.jp/,127,,0,2,1,47,http://www.vill.kitaaiki.nagano.jp,200:132 ConnectionError:1 SSLError:1
 203092,長野県,佐久穂町,https://www.town.sakuho.nagano.jp/,300,,60,50,0,240,https://www.town.sakuho.nagano.jp,200:304 ConnectionError:2
 203211,長野県,軽井沢町,https://www.town.karuizawa.lg.jp/,300,,42,100,0,246,https://www.town.karuizawa.lg.jp,200:300 ConnectionError:1
@@ -41,12 +41,12 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 203882,長野県,宮田村,https://www.vill.miyada.nagano.jp/,250,描画で再読,13,30,0,46,https://www.vill.miyada.nagano.jp,200:250 403:1 Error:2
 204021,長野県,松川町,https://www.town.matsukawa.lg.jp/,300,,316,1345,0,83,https://www.town.matsukawa.lg.jp,200:305 ConnectionError:1
 204030,長野県,高森町,https://www.town.nagano-takamori.lg.jp/,298,,98,249,0,139,https://www.town.nagano-takamori.lg.jp,200:305 ConnectionError:1
-204048,長野県,阿南町,http://www.town.anan.nagano.jp/,146,,3,9,0,90,http://www.town.anan.nagano.jp,200:156 500:1 ConnectionError:1 SSLError:1
-204072,長野県,阿智村,https://www.vill.achi.lg.jp/,300,,19,53,0,194,https://www.vill.achi.lg.jp,200:292 404:8 ConnectionError:1
+204048,長野県,阿南町,http://www.town.anan.nagano.jp/,146,,3,9,0,91,http://www.town.anan.nagano.jp,200:157 500:1 ConnectionError:1 SSLError:1
+204072,長野県,阿智村,https://www.vill.achi.lg.jp/,300,,19,53,0,194,https://www.vill.achi.lg.jp,200:291 404:9 ConnectionError:1
 204099,長野県,平谷村,https://www.hirayamura.jp/,129,,1,0,0,6,https://www.hirayamura.jp,200:144 400:2 403:1
 204102,長野県,根羽村,https://www.nebamura.jp/,33,,39,0,0,0,https://www.nebamura.jp,200:33 SSLError:1
 204111,長野県,下條村,https://www.vill-shimojo.jp/,300,,18,9,0,101,https://www.vill-shimojo.jp,200:297 403:4
-204129,長野県,売木村,https://www.urugi.jp/,111,,5,7,0,39,https://www.urugi.jp,200:116 403:1
+204129,長野県,売木村,https://www.urugi.jp/,112,,5,7,0,39,https://www.urugi.jp,200:117 403:1
 204137,長野県,天龍村,https://www.vill-tenryu.jp/,236,,9,6,0,57,https://www.vill-tenryu.jp,200:253 404:1 ConnectionError:1
 204145,長野県,泰阜村,https://vill.yasuoka.nagano.jp/,71,,27,0,0,91,https://vill.yasuoka.nagano.jp,200:72 ConnectionError:1
 204153,長野県,喬木村,https://www.vill.takagi.lg.jp/,101,,102,2,0,57,https://www.vill.takagi.lg.jp,200:119 ConnectionError:1
@@ -58,15 +58,15 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 204293,長野県,王滝村,https://www.vill.otaki.nagano.jp/,300,,78,17,6,52,https://www.vill.otaki.nagano.jp,200:300 ConnectionError:2
 204307,長野県,大桑村,https://www.vill.okuwa.lg.jp/,72,,0,49,0,47,https://www.vill.okuwa.lg.jp,200:71 404:1 ConnectionError:1
 204323,長野県,木曽町,https://www.town-kiso.com/,300,,14,43,0,275,https://www.town-kiso.com,200:295 404:5 ConnectionError:1
-204463,長野県,麻績村,https://www.vill.omi.nagano.jp/,239,,3,10,0,61,https://www.vill.omi.nagano.jp,200:238 404:1 ConnectionError:2
+204463,長野県,麻績村,https://www.vill.omi.nagano.jp/,240,,3,10,0,61,https://www.vill.omi.nagano.jp,200:239 404:1 ConnectionError:2
 204480,長野県,生坂村,https://www.village.ikusaka.nagano.jp/,214,,11,2,0,112,https://www.village.ikusaka.nagano.jp,200:210 404:6 ConnectionError:2
-204501,長野県,山形村,https://www.vill.yamagata.nagano.jp/,122,,3,1,0,91,https://www.vill.yamagata.nagano.jp,200:124 404:1 ConnectionError:2
-204510,長野県,朝日村,https://www.vill.asahi.nagano.jp/,300,,101,49,0,86,https://www.vill.asahi.nagano.jp,200:304 ConnectionError:2
+204501,長野県,山形村,https://www.vill.yamagata.nagano.jp/,123,,3,1,0,98,https://www.vill.yamagata.nagano.jp,200:125 404:1 ConnectionError:2
+204510,長野県,朝日村,https://www.vill.asahi.nagano.jp/,300,,101,49,0,92,https://www.vill.asahi.nagano.jp,200:304 ConnectionError:2
 204528,長野県,筑北村,https://www.vill.chikuhoku.lg.jp/,148,,429,0,3,115,https://www.vill.chikuhoku.lg.jp,200:154 ConnectionError:1
-204811,長野県,池田町,https://www.ikedamachi.net/,282,,94,41,0,101,https://www.ikedamachi.net,200:284 SSLError:1
-204820,長野県,松川村,https://www.vill.matsukawa.nagano.jp/,300,,20,181,0,243,https://www.vill.matsukawa.nagano.jp,200:299 404:1 ConnectionError:2
+204811,長野県,池田町,https://www.ikedamachi.net/,284,,96,41,0,115,https://www.ikedamachi.net,200:286 SSLError:1
+204820,長野県,松川村,https://www.vill.matsukawa.nagano.jp/,300,,20,196,0,253,https://www.vill.matsukawa.nagano.jp,200:299 404:1 ConnectionError:2
 204854,長野県,白馬村,https://www.vill.hakuba.lg.jp/,300,,14,45,0,122,https://www.vill.hakuba.lg.jp,200:300 ConnectionError:1
-204862,長野県,小谷村,https://www.vill.otari.nagano.jp/,300,,50,11,0,99,https://www.vill.otari.nagano.jp,200:302 ConnectionError:2
+204862,長野県,小谷村,https://www.vill.otari.nagano.jp/,300,,51,11,0,99,https://www.vill.otari.nagano.jp,200:302 ConnectionError:2
 205214,長野県,坂城町,https://www.town.sakaki.nagano.jp/,300,,38,7,0,162,https://www.town.sakaki.nagano.jp,200:300 ConnectionError:2
 205419,長野県,小布施町,https://www.town.obuse.nagano.jp/,115,,11,16,0,109,https://www.town.obuse.nagano.jp,200:118 404:1 ConnectionError:2
 205435,長野県,高山村,https://www.vill.takayama.nagano.jp/,300,,8,88,0,165,https://www.vill.takayama.nagano.jp,200:307 404:2 ConnectionError:1
@@ -75,5 +75,5 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 205630,長野県,野沢温泉村,https://www.vill.nozawaonsen.nagano.jp/,138,,0,0,0,108,https://www.vill.nozawaonsen.nagano.jp,200:138 ConnectionError:2
 205834,長野県,信濃町,https://www.town.shinano.lg.jp/,300,,50,92,0,128,https://www.town.shinano.lg.jp,200:305 404:1 ConnectionError:1
 205885,長野県,小川村,https://www.vill.ogawa.nagano.jp/,132,,35,0,0,99,https://www.vill.ogawa.nagano.jp,200:133 ConnectionError:2
-205907,長野県,飯綱町,https://www.town.iizuna.nagano.jp/,300,,50,1,0,230,https://www.town.iizuna.nagano.jp,200:307 404:4 ConnectionError:2
-206024,長野県,栄村,http://www.vill.sakae.nagano.jp/,219,,33,1,0,107,http://www.vill.sakae.nagano.jp,200:215 403:1 404:6 ConnectTimeout:1 ConnectionError:1 SSLError:1
+205907,長野県,飯綱町,https://www.town.iizuna.nagano.jp/,300,,50,1,0,231,https://www.town.iizuna.nagano.jp,200:307 404:4 ConnectionError:2
+206024,長野県,栄村,http://www.vill.sakae.nagano.jp/,220,,36,1,0,112,http://www.vill.sakae.nagano.jp,200:216 403:1 404:6 ConnectTimeout:1 ConnectionError:1 SSLError:1

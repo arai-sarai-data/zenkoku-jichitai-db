@@ -11,7 +11,7 @@ code,name,policy_url,reuse,link,evidence
 392103,四万十市,https://www.city.shimanto.lg.jp/site/userguide/4515.html,unknown,free,
 392111,香南市,https://www.city.kochi-konan.lg.jp/important_notice/13612.html,unknown,unknown,
 392120,香美市,https://www.city.kami.lg.jp/site/userguide/copyright.html,unknown,unknown,
-393011,東洋町,,unknown,unknown,error: ConnectTimeout
+393011,東洋町,https://www.town.toyo.kochi.jp/contents/link.php,unknown,unknown,
 393029,奈半利町,,unknown,unknown,
 393037,田野町,https://tanocho.jp/life/detail.php?hdnKey=237,unknown,unknown,
 393045,安田町,,unknown,unknown,
