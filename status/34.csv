@@ -10,7 +10,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 342092,広島県,三次市,https://www.city.miyoshi.hiroshima.jp/,300,,444,365,0,301,https://www.city.miyoshi.hiroshima.jp,200:301 ConnectionError:2
 342106,広島県,庄原市,https://www.city.shobara.hiroshima.jp/,300,,194,318,6,163,https://www.city.shobara.hiroshima.jp,200:288 404:12 ConnectTimeout:1 ConnectionError:1
 342114,広島県,大竹市,https://www.city.otake.hiroshima.jp/,300,,1016,3,0,94,https://www.city.otake.hiroshima.jp,200:300 ConnectionError:2
-342122,広島県,東広島市,https://www.city.higashihiroshima.lg.jp/,300,,340,2610,0,78,https://www.city.higashihiroshima.lg.jp,200:301 ConnectionError:1
+342122,広島県,東広島市,https://www.city.higashihiroshima.lg.jp/,300,,342,2615,0,75,https://www.city.higashihiroshima.lg.jp,200:301 ConnectionError:1
 342131,広島県,廿日市市,https://www.city.hatsukaichi.hiroshima.jp/,300,,229,133,0,389,https://www.city.hatsukaichi.hiroshima.jp,200:299 404:1 ConnectionError:2
 342149,広島県,安芸高田市,https://www.akitakata.jp/,300,,337,237,0,442,https://www.akitakata.jp,200:309 ConnectionError:1
 342157,広島県,江田島市,https://www.city.etajima.hiroshima.jp/,6,,0,0,0,0,https://www.city.etajima.hiroshima.jp,200:6 ConnectionError:2
@@ -19,7 +19,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 343072,広島県,熊野町,https://www.town.kumano.hiroshima.jp/,239,,137,282,0,117,https://www.town.kumano.lg.jp,200:237 403:1 404:3 ConnectionError:3
 343099,広島県,坂町,https://www.town.saka.lg.jp/,300,,8,61,0,72,https://www.town.saka.lg.jp,200:300 ConnectionError:1
 343684,広島県,安芸太田町,https://www.akiota.jp/,300,,1,100,0,81,https://www.akiota.jp,200:300 404:1 ConnectionError:1
-343692,広島県,北広島町,https://www.town.kitahiroshima.lg.jp/,300,,105,820,0,209,https://www.town.kitahiroshima.lg.jp,200:298 404:2 ConnectionError:1
-344311,広島県,大崎上島町,https://www.town.osakikamijima.hiroshima.jp/,300,,40,686,0,95,https://www.town.osakikamijima.hiroshima.jp,200:301 401:1 404:3 ConnectionError:2
+343692,広島県,北広島町,https://www.town.kitahiroshima.lg.jp/,300,,105,829,0,210,https://www.town.kitahiroshima.lg.jp,200:298 404:2 ConnectionError:1
+344311,広島県,大崎上島町,https://www.town.osakikamijima.hiroshima.jp/,300,,40,703,0,95,https://www.town.osakikamijima.hiroshima.jp,200:301 401:1 404:3 ConnectionError:2
 344621,広島県,世羅町,https://www.town.sera.hiroshima.jp/,300,,9,65,0,115,https://www.town.sera.hiroshima.jp,200:296 404:4 ConnectionError:2
 345458,広島県,神石高原町,https://www.jinsekigun.jp/,300,,48,23,4,243,https://www.jinsekigun.jp,200:299 404:1 ConnectionError:1
