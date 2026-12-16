@@ -24,7 +24,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 434230,熊本県,南小国町,https://www.town.minamioguni.lg.jp/,278,,349,27,0,107,https://www.town.minamioguni.lg.jp,200:288 404:7 ConnectionError:1 robots:1
 434248,熊本県,小国町,https://www.town.kumamoto-oguni.lg.jp/,300,,254,20,0,54,https://www.town.kumamoto-oguni.lg.jp,200:300 ConnectionError:1
 434256,熊本県,産山村,https://www.ubuyama-v.jp/,300,,25,71,0,79,https://www.ubuyama-v.jp,200:300 ConnectionError:1
-434281,熊本県,高森町,https://www.town.takamori.kumamoto.jp/,0,ConnectionError,0,0,0,0,https://www.town.takamori.kumamoto.jp,ConnectionError:4
+434281,熊本県,高森町,,0,公式URL不明,0,0,0,0,,
 434329,熊本県,西原村,https://www.vill.nishihara.kumamoto.jp/,81,,379,19,0,39,https://www.vill.nishihara.kumamoto.jp,200:81 ConnectionError:2
 434337,熊本県,南阿蘇村,https://www.vill.minamiaso.lg.jp/,139,,188,235,0,53,https://www.vill.minamiaso.lg.jp,200:139 ConnectionError:1
 434418,熊本県,御船町,https://www.town.mifune.kumamoto.jp/,283,,65,4,0,143,https://www.town.mifune.kumamoto.jp,200:279 404:5 ConnectTimeout:1 ConnectionError:1
