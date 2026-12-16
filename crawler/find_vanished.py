@@ -17,7 +17,7 @@ from openpyxl.utils import get_column_letter
 ROOT = Path(__file__).resolve().parent.parent
 UA = "zenkoku-jichitai-db/0.1 (public-interest open database of local government finance; +https://github.com/arai-sarai-data/zenkoku-jichitai-db)"
 CDX = "https://web.archive.org/cdx/search/cdx"
-INTERVAL = 0.4   # 全体で 0.4 秒に 1 回までしか問い合わせない
+INTERVAL = 1.5   # 全体で 1.5 秒に 1 回までしか問い合わせない(前回は速すぎて制限された)
 DEADLINE = time.time() + 200 * 60   # 200 分で打ち切り(それまでの結果は必ず保存する)
 lock = threading.Lock()
 last = [0.0]
@@ -34,7 +34,7 @@ def wait_turn():
 def lookup(sess, url):
     """最新の正常な保存版を 1 件返す。(timestamp, mimetype) / 無ければ None / 問い合わせ失敗は 'error'"""
     params = {"url": url, "output": "json", "fl": "timestamp,mimetype", "filter": "statuscode:200", "limit": "-1"}
-    for i in range(3):
+    for i in range(4):
         if time.time() > DEADLINE:
             return "error"
         wait_turn()
@@ -50,7 +50,7 @@ def lookup(sess, url):
                 return "error"
             return (rows[-1][0], rows[-1][1]) if len(rows) > 1 else None
         if r.status_code in (429, 500, 502, 503, 504):
-            time.sleep(15 * (i + 1))
+            time.sleep(30 * (i + 1))
             continue
         return "error"
     return "error"
@@ -72,14 +72,25 @@ def main():
     sess.headers["User-Agent"] = UA
     urls = sorted({r["url"] for r in items})
     found = {}
+    prev = ROOT / "data" / "vanished" / "vanished.csv"
+    if prev.exists():   # 前回までに結果が出た分(あり・なし)は取り直さない
+        with open(prev, encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                u = r["元のURL(消えている)"]
+                if r["保存版"] == "あり":
+                    found[u] = (r["保存版のリンク"].split("/web/")[1].split("/")[0], r["ファイル形式"])
+                elif r["保存版"] == "なし":
+                    found[u] = None
+    todo = [u for u in urls if u not in found]
+    print(f"前回までに結果が出た {len(found)} 件 / 今回調べる {len(todo)} 件", flush=True)
 
     def job(u):
         found[u] = lookup(sess, u)
         if len(found) % 100 == 0:
             print(f"進行 {len(found)}/{len(urls)} 件", flush=True)
 
-    with ThreadPoolExecutor(6) as ex:
-        list(ex.map(job, urls))
+    with ThreadPoolExecutor(2) as ex:
+        list(ex.map(job, todo))
     out = []
     for r in items:
         res = found.get(r["url"])
