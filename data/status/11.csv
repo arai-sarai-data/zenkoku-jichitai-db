@@ -35,7 +35,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 112381,埼玉県,蓮田市,https://www.city.hasuda.saitama.jp/,300,,198,128,0,97,https://www.city.hasuda.saitama.jp,200:301 404:2 ConnectionError:3,
 112399,埼玉県,坂戸市,https://www.city.sakado.lg.jp/,300,,117,229,0,262,https://www.city.sakado.lg.jp,200:299 404:1 SSLError:1,
 112402,埼玉県,幸手市,https://www.city.satte.lg.jp/,300,,237,62,0,57,https://www.city.satte.lg.jp,200:303 ConnectionError:1,
-112411,埼玉県,鶴ケ島市,https://www.city.tsurugashima.lg.jp/,300,描画で再読,430,1801,0,40,https://www.city.tsurugashima.lg.jp,200:296 202:4 403:1 404:1 Error:1,
+112411,埼玉県,鶴ケ島市,https://www.city.tsurugashima.lg.jp/,300,描画で再読,430,1816,0,40,https://www.city.tsurugashima.lg.jp,200:296 202:4 403:1 Error:1,
 112429,埼玉県,日高市,https://www.city.hidaka.lg.jp/,300,,127,509,0,17,https://www.city.hidaka.lg.jp,200:300 ConnectionError:1,
 112437,埼玉県,吉川市,https://www.city.yoshikawa.saitama.jp/,300,,255,56,0,180,https://www.city.yoshikawa.saitama.jp,200:300 ConnectionError:2,
 112453,埼玉県,ふじみ野市,https://www.city.fujimino.saitama.jp/,300,,502,505,0,76,https://www.city.fujimino.saitama.jp,200:300 404:1 ConnectionError:2,
