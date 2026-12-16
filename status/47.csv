@@ -5,7 +5,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 472077,沖縄県,石垣市,https://www.city.ishigaki.okinawa.jp/,300,,60,147,0,118,https://www.city.ishigaki.okinawa.jp,200:302 ConnectionError:2
 472085,沖縄県,浦添市,https://www.city.urasoe.lg.jp/,300,,144,205,5,126,https://www.city.urasoe.lg.jp,200:308 404:8 ConnectionError:1
 472093,沖縄県,名護市,https://www.city.nago.okinawa.jp/,300,,47,251,0,181,https://www.city.nago.okinawa.jp,200:292 404:8 ConnectionError:2
-472107,沖縄県,糸満市,https://www.city.itoman.lg.jp/,300,,84,303,0,205,https://www.city.itoman.lg.jp,200:295 404:6 ConnectionError:1
+472107,沖縄県,糸満市,https://www.city.itoman.lg.jp/,300,,90,305,0,210,https://www.city.itoman.lg.jp,200:295 404:6 ConnectionError:1
 472115,沖縄県,沖縄市,https://www.city.okinawa.okinawa.jp/,300,,148,274,0,160,https://www.city.okinawa.okinawa.jp,200:279 404:22 ConnectionError:2
 472123,沖縄県,豊見城市,https://www.city.tomigusuku.lg.jp/,300,,147,343,0,104,https://www.city.tomigusuku.lg.jp,200:307 ConnectionError:1
 472131,沖縄県,うるま市,https://www.city.uruma.lg.jp/,300,,145,61,0,326,https://www.city.uruma.lg.jp,200:300 404:9 ConnectionError:1
@@ -14,30 +14,30 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 473014,沖縄県,国頭村,http://www.vill.kunigami.okinawa.jp/,300,,69,0,0,25,http://www.vill.kunigami.okinawa.jp,200:80 404:220 ConnectionError:2
 473022,沖縄県,大宜味村,https://www.vill.ogimi.okinawa.jp/,300,,28,52,0,21,https://www.vill.ogimi.okinawa.jp,200:304 404:1 ConnectionError:2
 473031,沖縄県,東村,https://www.vill.higashi.okinawa.jp/,300,,8,3,0,86,https://www.vill.higashi.okinawa.jp,200:300 ConnectionError:2
-473065,沖縄県,今帰仁村,https://www.nakijin.jp/,300,,15,13,0,57,https://www.nakijin.jp,200:299 404:1 ConnectionError:1
+473065,沖縄県,今帰仁村,https://www.nakijin.jp/,300,,15,15,0,58,https://www.nakijin.jp,200:299 404:1 ConnectionError:1
 473081,沖縄県,本部町,https://www.town.motobu.okinawa.jp/,266,,28,0,0,90,https://www.town.motobu.okinawa.jp,200:270 ConnectTimeout:2 ConnectionError:2
 473111,沖縄県,恩納村,https://www.vill.onna.okinawa.jp/,112,,182,16,0,82,https://www.vill.onna.okinawa.jp,200:109 404:3 ConnectionError:2
 473138,沖縄県,宜野座村,http://www.vill.ginoza.okinawa.jp/,300,,15,35,0,67,http://www.vill.ginoza.okinawa.jp,200:300 ConnectionError:2
 473146,沖縄県,金武町,https://www.town.kin.okinawa.jp,300,,18,1,0,53,https://www.town.kin.okinawa.jp,200:305 ConnectionError:2
-473154,沖縄県,伊江村,https://www.iejima.org/,300,,0,0,0,129,https://www.iejima.org,200:380 403:6 404:1 500:1 ConnectionError:1
+473154,沖縄県,伊江村,https://www.iejima.org/,300,,9,0,0,129,https://www.iejima.org,200:384 403:7 404:2 ConnectionError:1
 473243,沖縄県,読谷村,https://www.vill.yomitan.okinawa.jp/index.html,300,,36,15,0,98,https://www.vill.yomitan.okinawa.jp,200:300 ConnectionError:1 SSLError:1
-473251,沖縄県,嘉手納町,https://www.town.kadena.okinawa.jp/,300,,26,1,0,300,https://www.town.kadena.okinawa.jp,200:303 404:6 ConnectionError:2
-473260,沖縄県,北谷町,https://www.chatan.jp/,199,,76,21,0,30,https://www.chatan.jp,200:199 404:1 ConnectionError:1
+473251,沖縄県,嘉手納町,https://www.town.kadena.okinawa.jp/,300,,27,1,0,300,https://www.town.kadena.okinawa.jp,200:302 404:7 ConnectionError:2
+473260,沖縄県,北谷町,https://www.chatan.jp/,204,,77,21,0,43,https://www.chatan.jp,200:204 404:1 ConnectionError:1
 473278,沖縄県,北中城村,https://www.vill.kitanakagusuku.lg.jp/,300,,155,12,0,48,https://www.vill.kitanakagusuku.lg.jp,200:299 404:1 ConnectionError:1
 473286,沖縄県,中城村,https://www.vill.nakagusuku.okinawa.jp/,189,,104,2,0,34,https://www.vill.nakagusuku.okinawa.jp,200:191 404:1 ConnectionError:2
-473294,沖縄県,西原町,https://www.town.nishihara.okinawa.jp/,300,,471,31,0,58,https://www.town.nishihara.okinawa.jp,200:291 404:9 ConnectionError:2
-473481,沖縄県,与那原町,https://www.town.yonabaru.okinawa.jp/,300,,120,4,0,43,https://www.town.yonabaru.okinawa.jp,200:298 404:3 ConnectionError:2
+473294,沖縄県,西原町,https://www.town.nishihara.okinawa.jp/,300,,476,31,0,58,https://www.town.nishihara.okinawa.jp,200:291 404:9 ConnectionError:2
+473481,沖縄県,与那原町,https://www.town.yonabaru.okinawa.jp/,300,,120,4,0,43,https://www.town.yonabaru.okinawa.jp,200:298 404:3 ConnectionError:3
 473502,沖縄県,南風原町,https://www.town.haebaru.lg.jp/,300,,199,99,0,20,https://www.town.haebaru.lg.jp,200:299 404:1 ConnectionError:1
 473537,沖縄県,渡嘉敷村,https://www.vill.tokashiki.okinawa.jp/,300,,179,105,0,47,https://www.vill.tokashiki.okinawa.jp,200:300 ConnectionError:2
-473545,沖縄県,座間味村,https://www.vill.zamami.okinawa.jp/,300,,8,57,0,77,https://www.vill.zamami.okinawa.jp,200:289 404:11 ConnectionError:2
+473545,沖縄県,座間味村,https://www.vill.zamami.okinawa.jp/,300,,8,64,0,77,https://www.vill.zamami.okinawa.jp,200:289 404:11 ConnectionError:2
 473553,沖縄県,粟国村,https://www.vill.aguni.okinawa.jp/,300,,9,20,0,27,https://www.vill.aguni.okinawa.jp,200:301 ConnectionError:2
 473561,沖縄県,渡名喜村,http://www.vill.tonaki.okinawa.jp/,63,,4,0,0,3,http://www.vill.tonaki.okinawa.jp,200:64 ConnectionError:2
 473570,沖縄県,南大東村,http://www.vill.minamidaito.okinawa.jp/,231,,14,29,1,40,http://www.vill.minamidaito.okinawa.jp,200:231 ConnectionError:2
 473588,沖縄県,北大東村,https://vill.kitadaito.okinawa.jp/,128,,2,0,0,42,https://vill.kitadaito.okinawa.jp,200:128 ConnectionError:1
 473596,沖縄県,伊平屋村,https://www.vill.iheya.okinawa.jp/,300,,9,4,0,34,https://www.vill.iheya.okinawa.jp,200:298 404:2 ConnectionError:2
-473600,沖縄県,伊是名村,https://vill.izena.okinawa.jp/,121,,1,0,0,30,https://vill.izena.okinawa.jp,200:126 ConnectionError:1
+473600,沖縄県,伊是名村,https://vill.izena.okinawa.jp/,122,,1,0,0,30,https://vill.izena.okinawa.jp,200:127 ConnectionError:1
 473618,沖縄県,久米島町,https://www.town.kumejima.okinawa.jp/,300,,59,185,0,139,https://www.town.kumejima.okinawa.jp,200:306 404:1 ConnectionError:2
 473626,沖縄県,八重瀬町,https://www.town.yaese.lg.jp/,300,,188,17,0,84,https://www.town.yaese.lg.jp,200:398 ConnectionError:1
 473758,沖縄県,多良間村,https://www.vill.tarama.okinawa.jp/,163,,10,5,0,43,https://www.vill.tarama.okinawa.jp,200:162 404:1 ConnectionError:2
 473812,沖縄県,竹富町,https://www.town.taketomi.lg.jp/,300,,14,0,0,97,https://www.town.taketomi.lg.jp,200:301 404:2 ConnectionError:1
-473821,沖縄県,与那国町,https://www.town.yonaguni.okinawa.jp/,158,,92,19,0,68,https://www.town.yonaguni.okinawa.jp,200:159 404:5 ConnectionError:2
+473821,沖縄県,与那国町,https://www.town.yonaguni.okinawa.jp/,159,,92,19,0,68,https://www.town.yonaguni.okinawa.jp,200:160 404:5 ConnectionError:2
