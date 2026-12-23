@@ -19,9 +19,9 @@ code,name,policy_url,reuse,link,evidence
 334235,早島町,https://www.town.hayashima.lg.jp/soshiki/machizukuri_kikaku/gyomu/koho/this_site/931.html,unknown,free,
 334456,里庄町,https://www.town.satosho.okayama.jp/site/userguide/1859.html,consult,free,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、里庄町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
 334618,矢掛町,https://www.town.yakage.okayama.jp/link/,unknown,unknown,
-335860,新庄村,,unknown,unknown,
+335860,新庄村,,unknown,unknown,error: ConnectTimeout
 336068,鏡野町,,unknown,unknown,
-336220,勝央町,https://www.town.shoo.lg.jp/site/userguide/,unknown,unknown,
+336220,勝央町,https://www.town.shoo.lg.jp/site/iju/8669.html,unknown,unknown,
 336238,奈義町,,unknown,unknown,
 336432,西粟倉村,,unknown,unknown,
 336637,久米南町,https://www.town.kumenan.lg.jp/etc/copyright.html,consult,free,当ホームページに掲載されている文書・画像などを、久米南町の許可なく無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
