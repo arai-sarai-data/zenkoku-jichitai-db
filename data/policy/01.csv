@@ -16,7 +16,7 @@ code,name,policy_url,reuse,link,evidence
 012149,稚内市,https://www.city.wakkanai.hokkaido.jp/disclaimer.html,consult,free,掲載されている文書や画像等は、「私的使用のための複製」や「引用」など法的に認められている場合を除き、稚内市の許可なく、複製、転載、改変、印刷、販売、配布することを禁止します。
 012157,美唄市,https://www.city.bibai.hokkaido.jp/soshiki/2/1375.html,consult,unknown,私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。
 012165,芦別市,https://www.city.ashibetsu.hokkaido.jp/link-koho-ashibetsu/5700.html?redirect=https%3A%2F%2Fwww.city.ashibetsu.hokkaido.jp%2Fdocs%2F3275702.html,unknown,unknown,
-012173,江別市,https://www.city.ebetsu.hokkaido.jp/soshiki/koucho/7269.html,consult,free,江別市公式ウェブサイトの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
+012173,江別市,,unknown,unknown,
 012181,赤平市,,unknown,unknown,
 012190,紋別市,https://mombetsu.jp/content/?content=1034,unknown,free,
 012203,士別市,https://www.city.shibetsu.lg.jp/1881.html,unknown,free,
@@ -53,7 +53,7 @@ code,name,policy_url,reuse,link,evidence
 013676,奥尻町,https://www.town.okushiri.lg.jp/hotnews/detail/00000002.html,consult,free,当サイトの情報の全部又は一部については、私的使用や引用等、著作権法上認められる場合を除き無断で転載することはできません。
 013706,今金町,,unknown,unknown,
 013714,せたな町,https://www.town.setana.lg.jp/link,unknown,unknown,
-013919,島牧村,https://www.vill.shimamaki.lg.jp/news/detail.php?news=258,unknown,unknown,
+013919,島牧村,,unknown,unknown,
 013927,寿都町,http://www.town.suttu.lg.jp/life/detail.php?id=195,unknown,unknown,
 013935,黒松内町,http://www.kuromatsunai.com/link/,unknown,unknown,
 013943,蘭越町,https://www.town.rankoshi.hokkaido.jp/administration/detail.html?content=26,unknown,free,
@@ -114,7 +114,7 @@ code,name,policy_url,reuse,link,evidence
 014877,天塩町,https://www.teshiotown.hokkaido.jp/?page_id=35,consult,free,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、天塩町の許可なく複製、転載等することを禁止します。
 015113,猿払村,https://www.vill.sarufutsu.hokkaido.jp/hotnews/detail/00000002.html,unknown,notice,
 015121,浜頓別町,http://www.town.hamatonbetsu.hokkaido.jp/detail.php?content=659,consult,free,本サイトの画像や文章等の著作権は、当町またはコンテンツ提供者にありますが、著作権法で認められた場合を除き、無断で転用・引用することはできません。
-015130,中頓別町,,unknown,unknown,
+015130,中頓別町,https://www.town.nakatombetsu.hokkaido.jp/bunya/7621,unknown,unknown,
 015148,枝幸町,https://www.esashi.jp/using/index.html,consult,free,私的使用のための複製や、引用など著作権法上認められた場合を除き、当ホームページの掲載コンテンツを複製・転用する際は、必ず事前にそれぞれのページを所管する各担当課にご相談ください。
 015164,豊富町,https://www.town.toyotomi.hokkaido.jp/section/soumuka/a7cug60000002us2.html,unknown,unknown,
 015172,礼文町,https://www.town.rebun.hokkaido.jp/hotnews/detail/00000002.html,unknown,unknown,
