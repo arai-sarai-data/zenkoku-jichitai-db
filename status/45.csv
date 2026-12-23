@@ -4,25 +4,25 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 452025,宮崎県,都城市,https://www.city.miyakonojo.miyazaki.jp/,300,,127,480,0,300,https://www.city.miyakonojo.miyazaki.jp,200:300 404:1 ConnectionError:2
 452033,宮崎県,延岡市,https://www.city.nobeoka.miyazaki.jp/,300,,51,445,0,209,https://www.city.nobeoka.miyazaki.jp,200:297 404:3 ConnectionError:2
 452041,宮崎県,日南市,https://www.city.nichinan.lg.jp/,300,,6,639,0,143,https://www.city.nichinan.lg.jp,200:301 ConnectionError:1
-452050,宮崎県,小林市,https://www.city.kobayashi.lg.jp/,300,,65,251,0,134,https://www.city.kobayashi.lg.jp,200:313 ConnectionError:1
-452068,宮崎県,日向市,https://www.hyugacity.jp/,300,,134,248,0,201,https://www.hyugacity.jp,200:260 404:40 ConnectionError:1
-452076,宮崎県,串間市,https://www.city.kushima.lg.jp/,176,,61,56,0,2,https://www.city.kushima.lg.jp,200:163 403:4 404:8 500:1 ConnectionError:1
+452050,宮崎県,小林市,https://www.city.kobayashi.lg.jp/,300,,65,254,0,134,https://www.city.kobayashi.lg.jp,200:314 ConnectionError:1
+452068,宮崎県,日向市,https://www.hyugacity.jp/,300,,134,248,0,205,https://www.hyugacity.jp,200:259 404:41 ConnectionError:1
+452076,宮崎県,串間市,https://www.city.kushima.lg.jp/,177,,61,56,0,2,https://www.city.kushima.lg.jp,200:160 403:5 404:11 500:1 ConnectionError:1
 452084,宮崎県,西都市,https://www.city.saito.lg.jp/,300,,173,223,0,172,https://www.city.saito.lg.jp,200:294 404:6 ConnectionError:1
 452092,宮崎県,えびの市,https://www.city.ebino.lg.jp/,300,,31,112,0,60,https://www.city.ebino.lg.jp,200:299 404:1 ConnectionError:1
-453412,宮崎県,三股町,https://www.town.mimata.lg.jp/,96,,40,12,0,53,https://www.town.mimata.lg.jp,200:96 ConnectionError:1
+453412,宮崎県,三股町,https://www.town.mimata.lg.jp/,95,,41,12,0,68,https://www.town.mimata.lg.jp,200:95 ConnectionError:1
 453617,宮崎県,高原町,https://www.town.takaharu.lg.jp/,300,,10,1,0,56,https://www.town.takaharu.lg.jp,200:293 404:7 ConnectionError:1
 453820,宮崎県,国富町,https://www.town.kunitomi.miyazaki.jp/,86,,53,0,0,46,https://www.town.kunitomi.miyazaki.jp,200:81 404:5 ConnectionError:2
 453838,宮崎県,綾町,https://www.town.aya.miyazaki.jp/,300,,27,48,0,43,https://www.town.aya.miyazaki.jp,200:281 404:19 ConnectionError:2
 454010,宮崎県,高鍋町,https://www.town.takanabe.lg.jp/,168,,6,94,0,27,https://www.town.takanabe.lg.jp,200:169 ConnectionError:1
 454028,宮崎県,新富町,https://www.town.shintomi.lg.jp/,300,,25,124,1,74,https://www.town.shintomi.lg.jp,200:299 404:1 ConnectionError:1
 454036,宮崎県,西米良村,https://www.vill.nishimera.lg.jp/,40,,6,31,0,20,https://www.vill.nishimera.lg.jp,200:40 404:1 ConnectionError:1
-454044,宮崎県,木城町,https://www.town.kijo.lg.jp/,233,,16,76,0,57,https://www.town.kijo.lg.jp,200:229 404:4 ConnectionError:1
+454044,宮崎県,木城町,https://www.town.kijo.lg.jp/,235,,16,84,0,57,https://www.town.kijo.lg.jp,200:231 404:4 ConnectionError:1
 454052,宮崎県,川南町,https://www.town.kawaminami.miyazaki.jp/,300,,20,93,0,146,https://www.town.kawaminami.miyazaki.jp,200:295 404:5 ConnectionError:2
 454061,宮崎県,都農町,https://www.town.tsuno.lg.jp/,105,描画で再読,8,85,0,54,https://www.town.tsuno.lg.jp,200:105 Error:1
 454214,宮崎県,門川町,https://www.town.kadogawa.lg.jp/,218,,42,102,1,51,https://www.town.kadogawa.lg.jp,200:217 403:1 ConnectionError:1
 454290,宮崎県,諸塚村,https://www.vill.morotsuka.miyazaki.jp/,300,,19,14,0,31,https://www.vill.morotsuka.miyazaki.jp,200:299 404:1 ConnectionError:2
 454303,宮崎県,椎葉村,https://www.vill.shiiba.miyazaki.jp/,66,,20,5,0,0,https://www.vill.shiiba.miyazaki.jp,200:69 ConnectionError:2
 454311,宮崎県,美郷町,https://www.town.miyazaki-misato.lg.jp/,276,,60,55,0,30,https://www.town.miyazaki-misato.lg.jp,200:277 404:1 ConnectionError:1
-454419,宮崎県,高千穂町,https://www.town-takachiho.jp/,300,,18,6,0,51,https://www.town-takachiho.jp,200:300 ConnectionError:1
-454427,宮崎県,日之影町,https://www.town.hinokage.lg.jp/,146,,1,0,0,33,https://www.town.hinokage.lg.jp,200:148 ConnectionError:1
+454419,宮崎県,高千穂町,https://www.town-takachiho.jp/,300,,18,7,0,51,https://www.town-takachiho.jp,200:300 ConnectionError:1
+454427,宮崎県,日之影町,https://www.town.hinokage.lg.jp/,147,,1,0,0,34,https://www.town.hinokage.lg.jp,200:149 ConnectionError:1
 454435,宮崎県,五ケ瀬町,https://www.town.gokase.miyazaki.jp/,146,,9,0,0,43,https://www.town.gokase.miyazaki.jp,200:146 ConnectionError:2
