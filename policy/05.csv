@@ -1,5 +1,5 @@
 code,name,policy_url,reuse,link,evidence
-050008,秋田県,https://www.pref.akita.lg.jp/pages/about-copyright,consult,free,これらの情報については、秋田県または第三者が著作権を有しており、「私的利用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製、転用することはできません。
+050008,秋田県,,unknown,unknown,error: SSLError
 052019,秋田市,https://www.city.akita.lg.jp/about/1015996.html,unknown,free,
 052027,能代市,https://www.city.noshiro.lg.jp/city/koho/site/667,consult,unknown,したがいまして、著作権法上認められた「私的使用のための複製」や「引用」などの場合を除き、無断で複製、転用等をすることはできません。
 052035,横手市,https://www.city.yokote.lg.jp/shisei/1001181/1003664.html,unknown,unknown,
