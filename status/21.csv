@@ -33,7 +33,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 214035,岐阜県,大野町,https://www.town-ono.jp/,253,,28,93,0,125,https://www.town-ono.jp,200:252 403:5 ConnectionError:1
 214043,岐阜県,池田町,https://www.town.gifu-ikeda.lg.jp/,300,,720,15,0,119,https://www.town.gifu-ikeda.lg.jp,200:306 ConnectionError:1
 214213,岐阜県,北方町,http://www.town.kitagata.gifu.jp/,300,,99,5,0,41,http://www.town.kitagata.gifu.jp,200:300 ConnectionError:2
-215015,岐阜県,坂祝町,https://www.town.sakahogi.gifu.jp/,300,描画で再読,0,15,0,16,https://www.town.sakahogi.gifu.jp,200:300 Error:2
+215015,岐阜県,坂祝町,https://www.town.sakahogi.gifu.jp/,300,描画で再読,0,15,0,16,https://www.town.sakahogi.gifu.jp,200:300 Error:2 TimeoutError:1
 215023,岐阜県,富加町,https://www.town.tomika.gifu.jp/,300,,27,66,0,218,https://www.town.tomika.gifu.jp,200:307 404:4 SSLError:2
 215031,岐阜県,川辺町,https://www.kawabe-gifu.jp/,188,,164,57,0,145,https://www.kawabe-gifu.jp,200:192
 215040,岐阜県,七宗町,https://www.hichiso.jp/,300,,67,135,0,68,https://www.hichiso.jp,200:301 404:1 500:2 ConnectionError:1
