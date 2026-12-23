@@ -2,17 +2,17 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 430005,熊本県,熊本県,https://www.pref.kumamoto.jp/,300,,1348,538,0,464,https://www.pref.kumamoto.jp,200:301 ConnectionError:2
 431001,熊本県,熊本市,https://www.city.kumamoto.jp/,300,,82,230,0,487,https://www.city.kumamoto.jp,200:297 404:4 ConnectionError:2
 432024,熊本県,八代市,https://www.city.yatsushiro.lg.jp/,187,,97,47,0,157,https://www.city.yatsushiro.lg.jp,200:187 ConnectionError:1
-432032,熊本県,人吉市,https://www.city.hitoyoshi.lg.jp/,300,,137,89,0,149,https://www.city.hitoyoshi.lg.jp,200:300 ConnectionError:1
+432032,熊本県,人吉市,https://www.city.hitoyoshi.lg.jp/,300,,149,89,0,149,https://www.city.hitoyoshi.lg.jp,200:300 ConnectionError:1
 432041,熊本県,荒尾市,https://www.city.arao.lg.jp/,300,,290,526,4,171,https://www.city.arao.lg.jp,200:303 404:1 ConnectionError:1
 432059,熊本県,水俣市,https://www.city.minamata.lg.jp/,116,,80,124,0,177,https://www.city.minamata.lg.jp,200:116 404:1 ConnectionError:1
 432067,熊本県,玉名市,https://www.city.tamana.lg.jp/,300,,116,222,0,184,https://www.city.tamana.lg.jp,200:296 404:4 ConnectionError:1
-432083,熊本県,山鹿市,https://www.city.yamaga.kumamoto.jp/,300,,16,25,0,156,https://www.city.yamaga.kumamoto.jp,200:309 404:2 ConnectionError:2
-432105,熊本県,菊池市,https://www.city.kikuchi.lg.jp/,300,,253,100,0,305,https://www.city.kikuchi.lg.jp,200:298 404:2 ConnectionError:1
+432083,熊本県,山鹿市,https://www.city.yamaga.kumamoto.jp/,300,,16,25,0,163,https://www.city.yamaga.kumamoto.jp,200:309 404:2 ConnectionError:2
+432105,熊本県,菊池市,https://www.city.kikuchi.lg.jp/,300,,253,100,0,325,https://www.city.kikuchi.lg.jp,200:298 404:2 ConnectionError:1
 432113,熊本県,宇土市,https://www.city.uto.lg.jp/,300,,26,26,0,215,https://www.city.uto.lg.jp,200:299 404:1
 432121,熊本県,上天草市,https://www.city.kamiamakusa.kumamoto.jp/,300,,209,13,0,175,https://www.city.kamiamakusa.kumamoto.jp,200:300 ConnectionError:2
-432130,熊本県,宇城市,https://www.city.uki.kumamoto.jp/,300,,240,205,0,127,https://www.city.uki.kumamoto.jp,200:264 403:1 404:35 ConnectionError:2
+432130,熊本県,宇城市,https://www.city.uki.kumamoto.jp/,300,,240,207,0,130,https://www.city.uki.kumamoto.jp,200:263 403:1 404:36 ConnectionError:2
 432148,熊本県,阿蘇市,https://www.city.aso.kumamoto.jp/,256,,283,71,0,93,https://www.city.aso.kumamoto.jp,200:257 404:1 ConnectionError:1
-432156,熊本県,天草市,https://www.city.amakusa.kumamoto.jp/,300,,338,50,1,231,https://www.city.amakusa.kumamoto.jp,200:300 404:1 ConnectionError:2
+432156,熊本県,天草市,https://www.city.amakusa.kumamoto.jp/,300,,338,51,1,231,https://www.city.amakusa.kumamoto.jp,200:300 404:1 ConnectionError:2
 432164,熊本県,合志市,https://www.city.koshi.lg.jp/,300,,27,4,0,83,https://www.city.koshi.lg.jp,200:304 404:1 ConnectionError:1
 433489,熊本県,美里町,https://www.town.kumamoto-misato.lg.jp/,300,,15,63,0,91,https://www.town.kumamoto-misato.lg.jp,200:310 ConnectionError:1
 433641,熊本県,玉東町,https://www.town.gyokuto.kumamoto.jp/,300,,43,4,0,64,https://www.town.gyokuto.kumamoto.jp,200:297 404:5 ConnectTimeout:1 ConnectionError:1
@@ -20,28 +20,28 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 433683,熊本県,長洲町,https://www.town.nagasu.lg.jp/,300,,25,440,0,145,https://www.town.nagasu.lg.jp,200:298 404:2 ConnectionError:1 ReadTimeout:1
 433691,熊本県,和水町,https://www.town.nagomi.lg.jp/,300,,394,42,0,137,https://www.town.nagomi.lg.jp,200:302 ConnectionError:1
 434035,熊本県,大津町,https://www.town.ozu.kumamoto.jp/,300,,728,31,0,37,https://www.town.ozu.kumamoto.jp,200:300 ConnectionError:2
-434043,熊本県,菊陽町,https://www.town.kikuyo.lg.jp/,300,,380,295,0,118,https://www.town.kikuyo.lg.jp,200:307 ConnectionError:1
+434043,熊本県,菊陽町,https://www.town.kikuyo.lg.jp/,300,,380,297,0,118,https://www.town.kikuyo.lg.jp,200:307 ConnectionError:1
 434230,熊本県,南小国町,https://www.town.minamioguni.lg.jp/,278,,349,27,0,107,https://www.town.minamioguni.lg.jp,200:288 404:7 ConnectionError:1 robots:1
 434248,熊本県,小国町,https://www.town.kumamoto-oguni.lg.jp/,300,,254,20,0,54,https://www.town.kumamoto-oguni.lg.jp,200:300 ConnectionError:1
-434256,熊本県,産山村,https://www.ubuyama-v.jp/,300,,25,71,0,79,https://www.ubuyama-v.jp,200:300 ConnectionError:1
-434281,熊本県,高森町,,0,公式URL不明,0,0,0,0,,
-434329,熊本県,西原村,https://www.vill.nishihara.kumamoto.jp/,81,,379,19,0,39,https://www.vill.nishihara.kumamoto.jp,200:81 ConnectionError:2
-434337,熊本県,南阿蘇村,https://www.vill.minamiaso.lg.jp/,139,,188,235,0,53,https://www.vill.minamiaso.lg.jp,200:139 ConnectionError:1
+434256,熊本県,産山村,https://www.ubuyama-v.jp/,300,,25,80,0,79,https://www.ubuyama-v.jp,200:300 ConnectionError:1
+434281,熊本県,高森町,https://www.town.takamori.kumamoto.jp/,0,ConnectionError,0,0,0,0,https://www.town.takamori.kumamoto.jp,ConnectionError:4
+434329,熊本県,西原村,https://www.vill.nishihara.kumamoto.jp/,82,,379,19,0,39,https://www.vill.nishihara.kumamoto.jp,200:82 ConnectionError:2
+434337,熊本県,南阿蘇村,https://www.vill.minamiaso.lg.jp/,139,,191,235,0,54,https://www.vill.minamiaso.lg.jp,200:139 ConnectionError:1
 434418,熊本県,御船町,https://www.town.mifune.kumamoto.jp/,283,,65,4,0,143,https://www.town.mifune.kumamoto.jp,200:279 404:5 ConnectTimeout:1 ConnectionError:1
 434426,熊本県,嘉島町,https://www.town.kumamoto-kashima.lg.jp/,300,,304,40,0,55,https://www.town.kumamoto-kashima.lg.jp,200:302 ConnectionError:1
-434434,熊本県,益城町,https://www.town.mashiki.lg.jp/,300,,379,9,0,188,https://www.town.mashiki.lg.jp,200:300 404:1 ConnectionError:1
+434434,熊本県,益城町,https://www.town.mashiki.lg.jp/,300,,379,9,0,190,https://www.town.mashiki.lg.jp,200:300 404:1 ConnectionError:1
 434442,熊本県,甲佐町,https://www.town.kosa.lg.jp/,175,,245,1,0,116,https://www.town.kosa.lg.jp,200:175 404:2 ConnectionError:1
-434477,熊本県,山都町,https://www.town.kumamoto-yamato.lg.jp/,176,,213,22,0,142,https://www.town.kumamoto-yamato.lg.jp,200:179 400:3 404:2 ConnectionError:1
+434477,熊本県,山都町,https://www.town.kumamoto-yamato.lg.jp/,176,,214,22,0,146,https://www.town.kumamoto-yamato.lg.jp,200:179 400:3 404:2 ConnectionError:1
 434680,熊本県,氷川町,https://www.town.hikawa.kumamoto.jp/,262,,4,9,0,91,https://www.town.hikawa.kumamoto.jp,200:281 404:1 ConnectionError:2
-434825,熊本県,芦北町,https://www.town.ashikita.lg.jp/,300,,80,15,2,57,https://www.town.ashikita.lg.jp,200:289 404:12 ConnectionError:1
-434841,熊本県,津奈木町,https://www.town.tsunagi.lg.jp/,288,,55,13,0,43,https://www.town.tsunagi.lg.jp,200:289 410:1 ConnectionError:1
+434825,熊本県,芦北町,https://www.town.ashikita.lg.jp/,300,,81,15,2,61,https://www.town.ashikita.lg.jp,200:288 404:12 ConnectionError:1
+434841,熊本県,津奈木町,https://www.town.tsunagi.lg.jp/,290,,56,13,0,46,https://www.town.tsunagi.lg.jp,200:291 410:1 ConnectionError:1 ReadTimeout:1
 435015,熊本県,錦町,https://www.town.kumamoto-nishiki.lg.jp/,123,,97,40,0,52,https://www.town.kumamoto-nishiki.lg.jp,200:115 404:8 ConnectionError:1
 435058,熊本県,多良木町,https://www.town.taragi.lg.jp/,300,,97,49,0,121,https://www.town.taragi.lg.jp,200:308 ConnectionError:1
-435066,熊本県,湯前町,https://www.town.yunomae.lg.jp/,300,,4,28,0,62,https://www.town.yunomae.lg.jp,200:303 403:3 404:1 ConnectionError:2
+435066,熊本県,湯前町,https://www.town.yunomae.lg.jp/,300,,7,28,0,62,https://www.town.yunomae.lg.jp,200:304 403:2 404:1 ConnectionError:2
 435074,熊本県,水上村,https://www.vill.mizukami.lg.jp/,80,,0,81,0,56,https://www.vill.mizukami.lg.jp,200:82 ConnectionError:1
 435104,熊本県,相良村,https://www.vill.sagara.lg.jp/,175,,5,2,0,48,https://www.vill.sagara.lg.jp,200:174 404:1 ConnectionError:1
 435112,熊本県,五木村,https://www.vill.itsuki.lg.jp/,68,,3,21,0,51,https://www.vill.itsuki.lg.jp,200:68 ConnectionError:1
 435121,熊本県,山江村,https://www.vill.yamae.lg.jp/,108,,1,169,0,39,https://www.vill.yamae.lg.jp,200:110 ConnectionError:1
 435139,熊本県,球磨村,https://www.kumamura.com/,87,,60,3,0,51,https://www.kumamura.com,200:87 ConnectionError:1
-435147,熊本県,あさぎり町,https://www.town.asagiri.lg.jp/,300,,10,154,0,111,https://www.town.asagiri.lg.jp,200:308 404:5 ConnectionError:1
+435147,熊本県,あさぎり町,https://www.town.asagiri.lg.jp/,300,,10,154,0,113,https://www.town.asagiri.lg.jp,200:308 404:5 ConnectionError:1
 435317,熊本県,苓北町,https://reihoku-kumamoto.jp/,80,,99,6,0,21,https://reihoku-kumamoto.jp,200:80 ConnectTimeout:1 SSLError:1
