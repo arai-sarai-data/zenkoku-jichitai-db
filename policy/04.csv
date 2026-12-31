@@ -15,7 +15,7 @@ code,name,policy_url,reuse,link,evidence
 042153,大崎市,,unknown,unknown,
 042161,富谷市,https://www.tomiya-city.miyagi.jp/copyright.html,consult,unknown,無断で転載することを禁じます。
 043010,蔵王町,https://www.town.zao.miyagi.jp/link/index.html,unknown,unknown,
-043028,七ケ宿町,https://town.shichikashuku.miyagi.jp/policy/,unknown,unknown,
+043028,七ケ宿町,https://www.town.shichikashuku.miyagi.jp/policy/,unknown,unknown,
 043214,大河原町,https://www.town.ogawara.miyagi.jp/1036.htm,consult,unknown,「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。
 043222,村田町,,unknown,unknown,
 043231,柴田町,"https://www.town.shibata.miyagi.jp/index.cfm/1,856,2,html",unknown,unknown,
@@ -31,7 +31,7 @@ code,name,policy_url,reuse,link,evidence
 044245,大衡村,,unknown,unknown,
 044440,色麻町,https://www.town.shikama.miyagi.jp/soshiki/somu/this_site/1877.html,consult,unknown,したがって、本ホームページに掲載されている文書や画像等の各ファイル及び内容の無断使用及び転載はご遠慮ください。
 044458,加美町,,unknown,unknown,
-045012,涌谷町,https://www.town.wakuya.miyagi.jp/gyose/koho/site.html,consult,free,「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
+045012,涌谷町,,unknown,unknown,error: ReadTimeout
 045055,美里町,https://www.town.misato.miyagi.jp/link.html,unknown,unknown,
 045811,女川町,https://www.town.onagawa.miyagi.jp/index2.html,consult,free,女川町ホームページは利用目的を問わず自由に閲覧していただくことが可能ですが、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
 046060,南三陸町,https://www.town.minamisanriku.miyagi.jp/soshiki/1002/7/5/2135.html,consult,free,南三陸町ホームページに掲載される個々の情報（文章、写真、イラストなど）は著作権の対象となっていますので、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
