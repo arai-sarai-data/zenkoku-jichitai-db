@@ -4,7 +4,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 302023,和歌山県,海南市,https://www.city.kainan.lg.jp/,300,,220,108,5,156,https://www.city.kainan.lg.jp,200:300 ConnectTimeout:1
 302031,和歌山県,橋本市,https://www.city.hashimoto.lg.jp/,300,,813,107,0,121,https://www.city.hashimoto.lg.jp,200:301 ConnectionError:1
 302040,和歌山県,有田市,https://www.city.arida.lg.jp/,300,,88,312,0,269,https://www.city.arida.lg.jp,200:300 ConnectTimeout:1
-302058,和歌山県,御坊市,https://www.city.gobo.lg.jp/,281,,211,79,0,99,https://www.city.gobo.lg.jp,200:285 ConnectionError:1
+302058,和歌山県,御坊市,https://www.city.gobo.lg.jp/,281,,220,79,0,100,https://www.city.gobo.lg.jp,200:285 ConnectionError:1
 302066,和歌山県,田辺市,https://www.city.tanabe.lg.jp/,300,,267,185,0,157,https://www.city.tanabe.lg.jp,200:300 ConnectionError:1
 302074,和歌山県,新宮市,https://www.city.shingu.lg.jp/,300,,40,44,0,177,https://www.city.shingu.lg.jp,200:300 404:1 500:1 ConnectionError:1 robots:2
 302082,和歌山県,紀の川市,https://www.city.kinokawa.lg.jp/,292,,409,411,0,281,https://www.city.kinokawa.lg.jp,200:281 404:12 ConnectionError:9
@@ -19,13 +19,13 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 303810,和歌山県,美浜町,http://www.town.mihama.wakayama.jp/,300,,437,0,0,89,http://www.town.mihama.wakayama.jp,200:338 ConnectTimeout:1 ConnectionError:1 ReadTimeout:1
 303828,和歌山県,日高町,http://www.town.wakayama-hidaka.lg.jp/,300,,170,0,0,58,http://www.town.wakayama-hidaka.lg.jp,200:336 ConnectTimeout:1
 303836,和歌山県,由良町,http://www.town.yura.wakayama.jp/,263,,17,0,0,52,https://www.town.yura.lg.jp,200:268 404:1 ConnectionError:1 SSLError:1
-303909,和歌山県,印南町,https://www.town.wakayama-inami.lg.jp/,253,,290,2,0,90,https://www.town.wakayama-inami.lg.jp,200:255 ConnectTimeout:1
+303909,和歌山県,印南町,https://www.town.wakayama-inami.lg.jp/,254,,290,2,0,90,https://www.town.wakayama-inami.lg.jp,200:256 ConnectTimeout:1
 303917,和歌山県,みなべ町,https://www.town.minabe.lg.jp/,209,,30,0,0,144,https://www.town.minabe.lg.jp,200:207 404:3 ConnectTimeout:1
 303925,和歌山県,日高川町,https://www.town.hidakagawa.lg.jp/,300,,248,260,0,146,https://www.town.hidakagawa.lg.jp,200:297 404:6 SSLError:1
 304018,和歌山県,白浜町,https://www.town.shirahama.wakayama.jp/,300,,45,11,0,84,https://www.town.shirahama.wakayama.jp,200:293 404:7 SSLError:1
-304042,和歌山県,上富田町,https://www.town.kamitonda.lg.jp/,300,,154,1,0,96,https://www.town.kamitonda.lg.jp,200:300 ConnectionError:1
+304042,和歌山県,上富田町,https://www.town.kamitonda.lg.jp/,300,,154,2,0,96,https://www.town.kamitonda.lg.jp,200:300 ConnectionError:1
 304069,和歌山県,すさみ町,http://www.town.susami.lg.jp/,176,,1,0,0,58,http://www.town.susami.lg.jp,200:169 404:7 SSLError:1
-304212,和歌山県,那智勝浦町,https://www.town.nachikatsuura.wakayama.jp/,185,,128,32,0,75,https://www.town.nachikatsuura.wakayama.jp,200:188 ConnectionError:1 SSLError:1 robots:1
+304212,和歌山県,那智勝浦町,https://www.town.nachikatsuura.wakayama.jp/,187,,128,33,0,75,https://www.town.nachikatsuura.wakayama.jp,200:190 ConnectionError:1 SSLError:1 robots:1
 304221,和歌山県,太地町,https://www.town.taiji.wakayama.jp,201,,37,19,0,52,https://www.town.taiji.wakayama.jp,200:183 404:18 SSLError:2
 304247,和歌山県,古座川町,http://www.town.kozagawa.wakayama.jp/,101,,7,0,0,3,https://www.town.kozagawa.lg.jp,200:100 404:1 SSLError:1
 304271,和歌山県,北山村,https://www.vill.kitayama.wakayama.jp/,100,,9,0,0,63,https://www.vill.kitayama.wakayama.jp,200:118 ConnectionError:1 SSLError:1
