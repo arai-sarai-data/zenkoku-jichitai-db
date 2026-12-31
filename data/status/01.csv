@@ -8,32 +8,32 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 012068,北海道,釧路市,https://www.city.kushiro.lg.jp/,300,,368,537,0,134,https://www.city.kushiro.lg.jp,200:300 ConnectionError:1
 012076,北海道,帯広市,https://www.city.obihiro.hokkaido.jp/,300,,491,221,15,169,https://www.city.obihiro.hokkaido.jp,200:304 ConnectionError:2
 012084,北海道,北見市,https://www.city.kitami.lg.jp/,285,,345,194,0,321,https://www.city.kitami.lg.jp,200:285 ConnectionError:1
-012092,北海道,夕張市,https://www.city.yubari.lg.jp/,300,,24,768,0,94,https://www.city.yubari.lg.jp,200:300 SSLError:1
+012092,北海道,夕張市,https://www.city.yubari.lg.jp/,300,,24,774,0,94,https://www.city.yubari.lg.jp,200:300 SSLError:1
 012106,北海道,岩見沢市,https://www.city.iwamizawa.hokkaido.jp/,300,,445,182,5,25,https://www.city.iwamizawa.hokkaido.jp,200:300 ConnectionError:2
 012114,北海道,網走市,https://www.city.abashiri.hokkaido.jp/,300,,30,134,0,310,https://www.city.abashiri.hokkaido.jp,200:300 ConnectTimeout:1 ConnectionError:1
-012122,北海道,留萌市,https://www.e-rumoi.jp/,290,,493,22,0,249,https://www.e-rumoi.jp,200:296 404:5 ConnectTimeout:1
+012122,北海道,留萌市,https://www.e-rumoi.jp/,295,,493,22,0,249,https://www.e-rumoi.jp,200:301 404:5 ConnectTimeout:1
 012131,北海道,苫小牧市,https://www.city.tomakomai.hokkaido.jp,300,,243,13,0,380,https://www.city.tomakomai.hokkaido.jp,200:294 404:6 ConnectTimeout:1 ConnectionError:1
 012149,北海道,稚内市,https://www.city.wakkanai.hokkaido.jp/,300,,23,14,0,61,https://www.city.wakkanai.hokkaido.jp,200:300 ConnectionError:2
 012157,北海道,美唄市,https://www.city.bibai.hokkaido.jp/,300,,134,51,0,167,https://www.city.bibai.hokkaido.jp,200:291 404:9 ConnectTimeout:1 ConnectionError:1
 012165,北海道,芦別市,https://www.city.ashibetsu.hokkaido.jp/,300,,98,27,0,93,https://www.city.ashibetsu.hokkaido.jp,200:303 404:1 ConnectionError:2
 012173,北海道,江別市,https://www.city.ebetsu.hokkaido.jp/,300,,285,271,1,280,https://www.city.ebetsu.hokkaido.jp,200:300 ConnectionError:2 robots:4
 012181,北海道,赤平市,https://www.city.akabira.hokkaido.jp/,274,,1,19,0,101,https://www.city.akabira.hokkaido.jp,200:282 ConnectionError:2
-012190,北海道,紋別市,https://mombetsu.jp/,300,,478,908,0,126,https://mombetsu.jp,200:296 404:4
-012203,北海道,士別市,https://www.city.shibetsu.lg.jp/,300,,121,131,0,25,https://www.city.shibetsu.lg.jp,200:299 404:1 ConnectionError:1
+012190,北海道,紋別市,https://mombetsu.jp/,300,,494,908,0,119,https://mombetsu.jp,200:296 404:4
+012203,北海道,士別市,https://www.city.shibetsu.lg.jp/,300,,123,130,0,25,https://www.city.shibetsu.lg.jp,200:299 404:1 ConnectionError:1
 012211,北海道,名寄市,http://www.city.nayoro.lg.jp/,300,,236,7,0,164,http://www.city.nayoro.lg.jp,200:310 403:1 404:1 ConnectionError:1 SSLError:1
 012220,北海道,三笠市,https://www.city.mikasa.hokkaido.jp/,300,,0,0,0,88,https://www.city.mikasa.hokkaido.jp,200:301 ConnectionError:2
 012238,北海道,根室市,https://www.city.nemuro.hokkaido.jp/,300,,30,485,0,38,https://www.city.nemuro.hokkaido.jp,200:300 ConnectionError:2
-012246,北海道,千歳市,https://www.city.chitose.lg.jp/,300,,33,1519,0,147,https://www.city.chitose.lg.jp,200:303 ConnectionError:1
+012246,北海道,千歳市,https://www.city.chitose.lg.jp/,300,,33,1524,0,145,https://www.city.chitose.lg.jp,200:303 ConnectionError:1
 012254,北海道,滝川市,https://www.city.takikawa.lg.jp/,300,,69,75,0,153,https://www.city.takikawa.lg.jp,200:301 403:1 404:1 ConnectTimeout:1
 012262,北海道,砂川市,https://www.city.sunagawa.hokkaido.jp/,300,,57,2535,0,193,https://www.city.sunagawa.hokkaido.jp,200:299 404:1 ConnectionError:1
-012271,北海道,歌志内市,https://www.city.utashinai.hokkaido.jp/,231,,2,5,20,61,https://www.city.utashinai.hokkaido.jp,200:231 404:1 ConnectTimeout:1 ConnectionError:1
-012289,北海道,深川市,https://www.city.fukagawa.lg.jp/,300,,96,75,0,193,https://www.city.fukagawa.lg.jp,200:307 ConnectTimeout:1
-012297,北海道,富良野市,https://www.city.furano.hokkaido.jp/,300,,159,42,0,274,https://www.city.furano.hokkaido.jp,200:300 ConnectionError:2
+012271,北海道,歌志内市,https://www.city.utashinai.hokkaido.jp/,231,,2,5,20,62,https://www.city.utashinai.hokkaido.jp,200:231 404:1 ConnectTimeout:1 ConnectionError:1
+012289,北海道,深川市,https://www.city.fukagawa.lg.jp/,300,,96,75,0,193,https://www.city.fukagawa.lg.jp,200:308 ConnectTimeout:1
+012297,北海道,富良野市,https://www.city.furano.hokkaido.jp/,300,,163,43,0,278,https://www.city.furano.hokkaido.jp,200:300 ConnectionError:2
 012301,北海道,登別市,https://www.city.noboribetsu.lg.jp/,300,,154,2006,0,268,https://www.city.noboribetsu.lg.jp,200:302 ConnectionError:1
 012319,北海道,恵庭市,https://www.city.eniwa.hokkaido.jp/,300,,326,1699,4,31,https://www.city.eniwa.hokkaido.jp,200:300 ConnectionError:2
-012335,北海道,伊達市,https://www.city.date.hokkaido.jp/,255,,90,4,0,196,https://www.city.date.hokkaido.jp,200:255 403:1 ConnectionError:2
+012335,北海道,伊達市,https://www.city.date.hokkaido.jp/,256,,90,4,0,197,https://www.city.date.hokkaido.jp,200:256 403:1 ConnectionError:2
 012343,北海道,北広島市,https://www.city.kitahiroshima.hokkaido.jp/,300,,529,478,0,460,https://www.city.kitahiroshima.hokkaido.jp,200:300 ConnectionError:2
-012351,北海道,石狩市,https://www.city.ishikari.hokkaido.jp/,300,,275,194,5,224,https://www.city.ishikari.hokkaido.jp,200:298 404:2 ConnectionError:2 robots:3
+012351,北海道,石狩市,https://www.city.ishikari.hokkaido.jp/,300,,275,194,5,225,https://www.city.ishikari.hokkaido.jp,200:298 404:2 ConnectionError:2 robots:3
 012360,北海道,北斗市,https://www.city.hokuto.hokkaido.jp/,300,,35,52,0,147,https://www.city.hokuto.hokkaido.jp,200:266 404:38 ConnectionError:1 SSLError:1
 013030,北海道,当別町,https://www.town.tobetsu.hokkaido.jp/,300,,220,1,0,117,https://www.town.tobetsu.hokkaido.jp,200:297 404:3 ConnectionError:2
 013048,北海道,新篠津村,https://www.vill.shinshinotsu.hokkaido.jp/,147,,6,1,1,45,https://www.vill.shinshinotsu.hokkaido.jp,200:148 ConnectTimeout:2 ConnectionError:2
@@ -45,32 +45,32 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 013439,北海道,鹿部町,https://www.town.shikabe.lg.jp/,300,,15,45,0,45,https://www.town.shikabe.lg.jp,200:301 ConnectionError:1
 013455,北海道,森町,https://www.town.hokkaido-mori.lg.jp/,300,,77,83,0,38,https://www.town.hokkaido-mori.lg.jp,200:300 ConnectionError:1
 013463,北海道,八雲町,https://www.town.yakumo.lg.jp/,300,,238,405,0,39,https://www.town.yakumo.lg.jp,200:299 403:1
-013471,北海道,長万部町,https://www.town.oshamambe.lg.jp/,300,,0,0,0,68,https://www.town.oshamambe.lg.jp,200:300
+013471,北海道,長万部町,https://www.town.oshamambe.lg.jp/,300,,0,0,0,69,https://www.town.oshamambe.lg.jp,200:300
 013617,北海道,江差町,https://www.hokkaido-esashi.jp/,208,,2,608,3,24,https://www.hokkaido-esashi.jp,200:208 ConnectionError:1
 013625,北海道,上ノ国町,https://www.town.kaminokuni.lg.jp/,180,,6,64,0,68,https://www.town.kaminokuni.lg.jp,200:181 ConnectionError:1
 013633,北海道,厚沢部町,https://www.town.assabu.lg.jp/,275,,388,2,0,19,https://www.town.assabu.lg.jp,200:274 403:1 404:3
-013641,北海道,乙部町,https://www.town.otobe.lg.jp/,132,,47,0,0,15,https://www.town.otobe.lg.jp,200:133 ConnectionError:1
+013641,北海道,乙部町,https://www.town.otobe.lg.jp/,134,,47,0,0,15,https://www.town.otobe.lg.jp,200:135 ConnectionError:1
 013676,北海道,奥尻町,https://www.town.okushiri.lg.jp/,197,,2,23,0,45,https://www.town.okushiri.lg.jp,200:197 404:1 ConnectionError:1
 013706,北海道,今金町,https://www.town.imakane.lg.jp/,300,,160,50,0,41,https://www.town.imakane.lg.jp,200:296 404:4 ConnectTimeout:1
-013714,北海道,せたな町,https://www.town.setana.lg.jp/,260,,66,130,0,41,https://www.town.setana.lg.jp,200:258 404:2 ConnectionError:1
+013714,北海道,せたな町,https://www.town.setana.lg.jp/,263,,66,130,0,41,https://www.town.setana.lg.jp,200:261 404:2 ConnectionError:1
 013919,北海道,島牧村,https://www.vill.shimamaki.lg.jp/,55,,6,0,0,6,https://www.vill.shimamaki.lg.jp,200:55 ConnectionError:1
 013927,北海道,寿都町,http://www.town.suttu.lg.jp/,57,,51,0,5,27,http://www.town.suttu.lg.jp,200:57 ConnectionError:1 SSLError:1
 013935,北海道,黒松内町,http://www.kuromatsunai.com/,27,,0,0,0,13,http://www.kuromatsunai.com,200:27 SSLError:1
 013943,北海道,蘭越町,https://www.town.rankoshi.hokkaido.jp/,148,,0,0,0,24,https://www.town.rankoshi.hokkaido.jp,200:148 ConnectionError:1
-013951,北海道,ニセコ町,https://www.town.niseko.lg.jp/,300,,786,31,0,85,https://www.town.niseko.lg.jp,200:299 503:1 ConnectionError:1
+013951,北海道,ニセコ町,https://www.town.niseko.lg.jp/,300,,788,31,0,85,https://www.town.niseko.lg.jp,200:299 503:1 ConnectionError:1
 013960,北海道,真狩村,https://www.vill.makkari.lg.jp/,300,,91,15,0,44,https://www.vill.makkari.lg.jp,200:300 ConnectionError:1
 013978,北海道,留寿都村,https://www.vill.rusutsu.lg.jp/,213,,16,0,0,15,https://www.vill.rusutsu.lg.jp,200:194 403:2 404:19 ConnectionError:1
-013986,北海道,喜茂別町,https://www.town.kimobetsu.hokkaido.jp/,178,,0,1,0,17,https://www.town.kimobetsu.hokkaido.jp,200:178 ConnectionError:1
+013986,北海道,喜茂別町,https://www.town.kimobetsu.hokkaido.jp/,178,,0,1,0,19,https://www.town.kimobetsu.hokkaido.jp,200:178 ConnectionError:1
 013994,北海道,京極町,https://www.town-kyogoku.jp/,218,,13,5,0,110,https://www.town-kyogoku.jp,200:220 403:2
-014001,北海道,倶知安町,https://www.town.kutchan.hokkaido.jp/,278,,196,32,0,93,https://www.town.kutchan.hokkaido.jp,200:278 403:1 ConnectionError:1 SSLError:1
+014001,北海道,倶知安町,https://www.town.kutchan.hokkaido.jp/,278,,196,32,0,100,https://www.town.kutchan.hokkaido.jp,200:278 403:1 ConnectionError:1 SSLError:1
 014010,北海道,共和町,https://www.town.kyowa.hokkaido.jp/,300,,36,16,0,241,https://www.town.kyowa.hokkaido.jp,200:299 404:1 ConnectionError:1 robots:8
 014028,北海道,岩内町,https://www.town.iwanai.hokkaido.jp/,261,,1,3,0,115,https://www.town.iwanai.hokkaido.jp,200:268 ConnectionError:1
 014036,北海道,泊村,https://www.vill.tomari.hokkaido.jp/,159,,6,6,5,63,https://www.vill.tomari.hokkaido.jp,200:165 ConnectionError:2
-014044,北海道,神恵内村,https://www.vill.kamoenai.hokkaido.jp/,113,,11,9,0,109,https://www.vill.kamoenai.hokkaido.jp,200:115 404:3 ConnectionError:2
-014052,北海道,積丹町,https://www.town.shakotan.lg.jp/,74,,0,0,0,12,https://www.town.shakotan.lg.jp,200:72 404:2 ConnectTimeout:1
+014044,北海道,神恵内村,https://www.vill.kamoenai.hokkaido.jp/,112,,12,11,0,109,https://www.vill.kamoenai.hokkaido.jp,200:114 404:3 ConnectionError:2
+014052,北海道,積丹町,https://www.town.shakotan.lg.jp/,77,,0,0,0,12,https://www.town.shakotan.lg.jp,200:75 404:2 ConnectTimeout:1
 014061,北海道,古平町,https://www.town.furubira.lg.jp/,68,,2,19,0,30,https://www.town.furubira.lg.jp,200:71 404:1 SSLError:1
 014079,北海道,仁木町,https://www.town.niki.hokkaido.jp/,220,,33,0,0,171,https://www.town.niki.hokkaido.jp,200:220 ConnectTimeout:1 ConnectionError:1
-014087,北海道,余市町,https://www.town.yoichi.hokkaido.jp/,300,,273,213,0,153,https://www.town.yoichi.hokkaido.jp,200:301 404:3 ConnectionError:1
+014087,北海道,余市町,https://www.town.yoichi.hokkaido.jp/,300,,279,213,0,229,https://www.town.yoichi.hokkaido.jp,200:301 404:3 ConnectionError:1
 014095,北海道,赤井川村,https://www.akaigawa.com/,300,,6,0,0,28,https://www.akaigawa.com,200:303 403:1 404:2
 014231,北海道,南幌町,https://www.town.nanporo.hokkaido.jp/,178,,20,0,0,97,https://www.town.nanporo.hokkaido.jp,200:182 404:2 ConnectionError:1
 014249,北海道,奈井江町,https://www.town.naie.hokkaido.jp/,300,,123,28,0,58,https://www.town.naie.hokkaido.jp,200:300 ConnectionError:2
@@ -82,26 +82,26 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 014311,北海道,浦臼町,https://www.town.urausu.hokkaido.jp/,300,,94,44,0,65,https://www.town.urausu.hokkaido.jp,200:300 ConnectionError:1
 014320,北海道,新十津川町,https://www.town.shintotsukawa.lg.jp/,132,,19,39,0,45,https://www.town.shintotsukawa.lg.jp,200:133 ConnectionError:1
 014338,北海道,妹背牛町,https://www.town.moseushi.hokkaido.jp/,300,,30,0,0,25,https://www.town.moseushi.hokkaido.jp,200:300 ConnectionError:1
-014346,北海道,秩父別町,https://www.town.chippubetsu.hokkaido.jp/,293,,16,4,0,135,https://www.town.chippubetsu.hokkaido.jp,200:307 ConnectionError:1
+014346,北海道,秩父別町,https://www.town.chippubetsu.hokkaido.jp/,290,,16,28,0,133,https://www.town.chippubetsu.hokkaido.jp,200:304 ConnectionError:1
 014362,北海道,雨竜町,https://www.town.uryu.hokkaido.jp/,215,,24,2,0,28,https://www.town.uryu.hokkaido.jp,200:217 404:3 ConnectionError:2
 014371,北海道,北竜町,http://www.town.hokuryu.hokkaido.jp/,300,,37,23,0,52,http://www.town.hokuryu.hokkaido.jp,200:296 404:4 ConnectionError:1
 014389,北海道,沼田町,https://www.town.numata.hokkaido.jp/,241,,2,0,0,83,https://www.town.numata.hokkaido.jp,200:245 ConnectionError:2
-014524,北海道,鷹栖町,https://www.town.takasu.hokkaido.jp/,265,,1,8,0,128,https://www.town.takasu.hokkaido.jp,200:271 403:2 404:2 ConnectionError:1
+014524,北海道,鷹栖町,https://www.town.takasu.hokkaido.jp/,267,,1,8,0,128,https://www.town.takasu.hokkaido.jp,200:264 403:2 404:2 429:9 ConnectionError:1
 014532,北海道,東神楽町,https://www.town.higashikagura.lg.jp/,140,,31,38,5,63,https://www.town.higashikagura.lg.jp,200:146 ConnectTimeout:1
 014541,北海道,当麻町,https://www.town.tohma.hokkaido.jp/,93,,6,0,0,78,https://www.town.tohma.hokkaido.jp,200:92 404:1 SSLError:1 robots:3
 014559,北海道,比布町,https://www.town.pippu.hokkaido.jp/,261,,14,4,0,78,https://www.town.pippu.hokkaido.jp,200:263 ConnectionError:1
-014567,北海道,愛別町,https://www.town.aibetsu.hokkaido.jp/,284,,69,1,0,55,https://www.town.aibetsu.hokkaido.jp,200:285 ConnectionError:1
+014567,北海道,愛別町,https://www.town.aibetsu.hokkaido.jp/,289,,69,1,0,55,https://www.town.aibetsu.hokkaido.jp,200:290 ConnectionError:1
 014575,北海道,上川町,https://www.town.hokkaido-kamikawa.lg.jp/,300,,160,62,0,304,https://www.town.hokkaido-kamikawa.lg.jp,200:300 ConnectionError:1
 014583,北海道,東川町,https://town.higashikawa.hokkaido.jp/,180,,17,0,0,59,https://higashikawa-town.jp,200:180 404:1 ConnectionError:1
-014591,北海道,美瑛町,https://town.biei.hokkaido.jp/,300,,396,757,0,154,https://town.biei.hokkaido.jp,200:291 403:6 404:4 ConnectTimeout:1 ConnectionError:1
-014605,北海道,上富良野町,https://www.town.kamifurano.hokkaido.jp/,150,時間上限,181,15,1,68,https://www.town.kamifurano.hokkaido.jp,200:556 404:6 ConnectionError:1
+014591,北海道,美瑛町,https://town.biei.hokkaido.jp/,300,,398,757,0,164,https://town.biei.hokkaido.jp,200:292 403:5 404:4 ConnectionError:1
+014605,北海道,上富良野町,https://www.town.kamifurano.hokkaido.jp/,150,時間上限,181,15,1,68,https://www.town.kamifurano.hokkaido.jp,200:532 404:6 ConnectionError:1
 014613,北海道,中富良野町,https://www.town.nakafurano.lg.jp/,150,,0,36,2,241,https://www.town.nakafurano.lg.jp,200:151 ConnectionError:1
 014621,北海道,南富良野町,https://www.town.minamifurano.hokkaido.jp/,300,,12,89,0,25,https://www.town.minamifurano.hokkaido.jp,200:299 404:6 ConnectionError:1 SSLError:1
 014630,北海道,占冠村,https://www.vill.shimukappu.lg.jp/,278,,66,0,40,140,https://www.vill.shimukappu.lg.jp,200:284 ConnectionError:1
 014648,北海道,和寒町,https://www.town.wassamu.hokkaido.jp/,253,,81,0,0,49,https://www.town.wassamu.hokkaido.jp,200:249 404:5 ConnectionError:1
 014656,北海道,剣淵町,https://www.town.kembuchi.hokkaido.jp/,226,,96,0,0,49,https://www.town.kembuchi.hokkaido.jp,200:236 ConnectionError:2
 014681,北海道,下川町,https://www.town.shimokawa.hokkaido.jp/,175,,14,8,0,43,https://www.town.shimokawa.hokkaido.jp,200:175 ConnectTimeout:1 ConnectionError:2
-014699,北海道,美深町,http://www.town.bifuka.hokkaido.jp/,210,,33,97,0,51,http://www.town.bifuka.hokkaido.jp,200:211 ConnectionError:2
+014699,北海道,美深町,http://www.town.bifuka.hokkaido.jp/,215,,33,97,0,51,http://www.town.bifuka.hokkaido.jp,200:216 ConnectionError:2
 014702,北海道,音威子府村,https://www.vill.otoineppu.hokkaido.jp/,300,,322,84,0,16,https://www.vill.otoineppu.hokkaido.jp,200:306 403:2 ConnectionError:1
 014711,北海道,中川町,https://www.town.nakagawa.hokkaido.jp/,300,,179,0,0,106,https://www.town.nakagawa.hokkaido.jp,200:313 ConnectionError:1
 014729,北海道,幌加内町,https://www.town.horokanai.hokkaido.jp/,202,,116,14,0,17,https://www.town.horokanai.hokkaido.jp,200:196 404:6 ConnectionError:1
@@ -122,8 +122,8 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 015199,北海道,利尻富士町,https://www.town.rishirifuji.hokkaido.jp/rishirifuji/,99,,0,9,0,7,https://www.town.rishirifuji.hokkaido.jp,200:99 ConnectionError:2
 015202,北海道,幌延町,https://www.town.horonobe.lg.jp/,151,,35,2,0,157,https://www.town.horonobe.lg.jp,200:155 ConnectionError:1
 015431,北海道,美幌町,http://www.town.bihoro.hokkaido.jp/,300,,60,6,0,174,http://www.town.bihoro.hokkaido.jp,200:298 404:2 ConnectionError:2
-015440,北海道,津別町,https://www.town.tsubetsu.hokkaido.jp/,300,,50,40,0,72,https://www.town.tsubetsu.hokkaido.jp,200:300 ConnectionError:1
-015458,北海道,斜里町,https://www.town.shari.hokkaido.jp/,256,,187,77,23,127,https://www.town.shari.hokkaido.jp,200:261 404:2 ConnectionError:1
+015440,北海道,津別町,https://www.town.tsubetsu.hokkaido.jp/,300,,50,41,0,72,https://www.town.tsubetsu.hokkaido.jp,200:300 ConnectionError:1
+015458,北海道,斜里町,https://www.town.shari.hokkaido.jp/,255,,194,73,23,127,https://www.town.shari.hokkaido.jp,200:260 404:2 ConnectionError:1
 015466,北海道,清里町,https://www.town.kiyosato.hokkaido.jp/,300,,42,248,0,112,https://www.town.kiyosato.hokkaido.jp,200:300 ConnectionError:1 robots:2
 015474,北海道,小清水町,https://www.town.koshimizu.hokkaido.jp/,207,,7,10,0,49,https://www.town.koshimizu.hokkaido.jp,200:204 404:1 500:2 ConnectionError:2
 015491,北海道,訓子府町,https://www.town.kunneppu.hokkaido.jp/,243,,1,0,0,79,https://www.town.kunneppu.hokkaido.jp,200:222 404:21 ConnectionError:1
@@ -134,38 +134,38 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 015601,北海道,滝上町,https://town.takinoue.hokkaido.jp/,300,,140,960,10,67,https://town.takinoue.hokkaido.jp,200:301 ConnectionError:1
 015610,北海道,興部町,https://www.town.okoppe.lg.jp/,206,,51,10,0,126,https://www.town.okoppe.lg.jp,200:208 ConnectionError:1
 015628,北海道,西興部村,https://www.vill.nishiokoppe.lg.jp/,298,,16,42,0,213,https://www.vill.nishiokoppe.lg.jp,200:310
-015636,北海道,雄武町,https://www.town.oumu.hokkaido.jp/,300,,38,75,0,88,https://www.town.oumu.hokkaido.jp,200:299 404:1 ConnectionError:2
+015636,北海道,雄武町,https://www.town.oumu.hokkaido.jp/,300,,38,76,0,88,https://www.town.oumu.hokkaido.jp,200:299 404:1 ConnectionError:2
 015644,北海道,大空町,https://www.town.ozora.hokkaido.jp/,300,,159,67,0,64,https://www.town.ozora.hokkaido.jp,200:307 404:1 ConnectionError:2
-015717,北海道,豊浦町,https://www.town.toyoura.hokkaido.jp/,211,,159,1,0,33,https://www.town.toyoura.hokkaido.jp,200:212 ConnectTimeout:1 ConnectionError:1
+015717,北海道,豊浦町,https://www.town.toyoura.hokkaido.jp/,284,,180,2,0,38,https://www.town.toyoura.hokkaido.jp,200:285 ConnectTimeout:1 ConnectionError:1
 015750,北海道,壮瞥町,https://www.town.sobetsu.lg.jp/,224,,104,5,0,85,https://www.town.sobetsu.lg.jp,200:217 404:7 ConnectionError:1
-015784,北海道,白老町,https://www.town.shiraoi.hokkaido.jp/,294,,70,7,0,124,https://www.town.shiraoi.hokkaido.jp,200:303 404:2 ConnectionError:2 robots:1
+015784,北海道,白老町,https://www.town.shiraoi.hokkaido.jp/,298,,70,7,0,125,https://www.town.shiraoi.hokkaido.jp,200:307 404:2 ConnectionError:2 robots:1
 015814,北海道,厚真町,https://www.town.atsuma.lg.jp/,300,,20,27,0,158,https://www.town.atsuma.lg.jp,200:299 404:2 ConnectTimeout:1
 015849,北海道,洞爺湖町,http://www.town.toyako.hokkaido.jp/,243,,15,3,0,13,http://www.town.toyako.hokkaido.jp,200:238 404:9 ConnectTimeout:1 ConnectionError:1 SSLError:2
 015857,北海道,安平町,https://www.town.abira.lg.jp/,300,,52,150,0,100,https://www.town.abira.lg.jp,200:300
-015865,北海道,むかわ町,http://www.town.mukawa.lg.jp/,199,,8,2,0,46,http://www.town.mukawa.lg.jp,200:207 404:3 ConnectionError:1
+015865,北海道,むかわ町,http://www.town.mukawa.lg.jp/,201,,8,2,0,46,http://www.town.mukawa.lg.jp,200:206 403:1 404:3 ConnectionError:1
 016012,北海道,日高町,https://www.town.hidaka.hokkaido.jp/,300,,3,50,0,76,https://www.town.hidaka.hokkaido.jp,200:300 ConnectionError:2
 016021,北海道,平取町,https://www.town.biratori.hokkaido.jp/,300,,5,64,0,40,https://www.town.biratori.hokkaido.jp,200:300 404:1 ConnectionError:1
 016047,北海道,新冠町,https://www.niikappu.jp/,300,,88,24,0,98,https://www.niikappu.jp,200:300
 016071,北海道,浦河町,https://www.town.urakawa.hokkaido.jp/,300,,177,48,0,277,https://www.town.urakawa.hokkaido.jp,200:300 ConnectionError:1
-016080,北海道,様似町,http://www.samani.jp/,113,,0,29,0,16,http://www.samani.jp,200:104 404:9 ConnectionError:1 SSLError:1
+016080,北海道,様似町,http://www.samani.jp/,109,,0,35,0,16,http://www.samani.jp,200:100 404:9 ConnectionError:1 SSLError:1
 016098,北海道,えりも町,https://www.town.erimo.lg.jp/,137,,14,28,0,18,https://www.town.erimo.lg.jp,200:139 ConnectionError:1
-016101,北海道,新ひだか町,https://www.shinhidaka-hokkaido.jp/,205,,12,186,0,99,https://www.shinhidaka-hokkaido.jp,200:196 404:10 ConnectionError:1
-016314,北海道,音更町,https://www.town.otofuke.hokkaido.jp/,300,,424,260,0,243,https://www.town.otofuke.hokkaido.jp,200:275 403:1 404:24 ConnectionError:2
-016322,北海道,士幌町,https://www.shihoro.jp/,274,,15,1,5,167,https://www.shihoro.jp,200:277 ConnectionError:1
+016101,北海道,新ひだか町,https://www.shinhidaka-hokkaido.jp/,210,,11,187,0,99,https://www.shinhidaka-hokkaido.jp,200:201 404:10 ConnectionError:1
+016314,北海道,音更町,https://www.town.otofuke.hokkaido.jp/,300,,424,261,0,243,https://www.town.otofuke.hokkaido.jp,200:275 403:1 404:24 ConnectionError:2
+016322,北海道,士幌町,https://www.shihoro.jp/,275,,15,1,5,168,https://www.shihoro.jp,200:278 ConnectionError:1
 016331,北海道,上士幌町,https://www.kamishihoro.jp/,246,,6,2,0,40,https://www.kamishihoro.jp,200:301 ConnectTimeout:1
-016349,北海道,鹿追町,https://www.town.shikaoi.lg.jp/,300,,85,134,0,104,https://www.town.shikaoi.lg.jp,200:299 404:1 ConnectionError:1
+016349,北海道,鹿追町,https://www.town.shikaoi.lg.jp/,300,,85,137,0,104,https://www.town.shikaoi.lg.jp,200:299 404:1 ConnectionError:1
 016357,北海道,新得町,https://www.shintoku-town.jp/,300,,158,74,0,223,https://www.shintoku-town.jp,200:300
 016365,北海道,清水町,https://www.town.shimizu.hokkaido.jp/,179,,179,18,1,125,https://www.town.shimizu.hokkaido.jp,200:180 ConnectionError:2
 016373,北海道,芽室町,https://www.memuro.net/,300,,2,623,0,146,https://www.memuro.net,200:295 403:2 404:3
 016381,北海道,中札内村,https://www.vill.nakasatsunai.hokkaido.jp/,300,,167,165,0,79,https://www.vill.nakasatsunai.hokkaido.jp,200:300 ConnectionError:2
-016390,北海道,更別村,https://www.sarabetsu.jp/,300,,90,67,0,78,https://www.sarabetsu.jp,200:300
+016390,北海道,更別村,https://www.sarabetsu.jp/,300,,90,67,0,90,https://www.sarabetsu.jp,200:300
 016411,北海道,大樹町,https://www.town.taiki.hokkaido.jp/,300,,9,33,0,29,https://www.town.taiki.hokkaido.jp,200:300 ConnectionError:2
 016420,北海道,広尾町,https://www.town.hiroo.lg.jp/,300,,52,121,0,105,https://www.town.hiroo.lg.jp,200:300 ConnectionError:1
 016438,北海道,幕別町,https://www.town.makubetsu.lg.jp/,300,,89,196,0,182,https://www.town.makubetsu.lg.jp,200:302 ConnectionError:1
 016446,北海道,池田町,https://www.town.hokkaido-ikeda.lg.jp/,300,,195,218,0,115,https://www.town.hokkaido-ikeda.lg.jp,200:300 ConnectionError:1
 016454,北海道,豊頃町,https://www.toyokoro.jp/,271,,1,103,0,72,https://www.toyokoro.jp,200:272 404:4 ConnectionError:1
-016462,北海道,本別町,https://www.town.honbetsu.hokkaido.jp/,300,,16,0,0,98,https://www.town.honbetsu.hokkaido.jp,200:302 ConnectionError:2
-016471,北海道,足寄町,https://www.town.ashoro.hokkaido.jp/,300,,25,62,0,151,https://www.town.ashoro.hokkaido.jp,200:301 404:2 ConnectTimeout:1 ConnectionError:1
+016462,北海道,本別町,https://www.town.honbetsu.hokkaido.jp/,300,,16,0,0,98,https://www.town.honbetsu.hokkaido.jp,200:299 403:1 ConnectionError:2
+016471,北海道,足寄町,https://www.town.ashoro.hokkaido.jp/,300,,25,61,0,152,https://www.town.ashoro.hokkaido.jp,200:301 404:2 ConnectTimeout:1 ConnectionError:1
 016489,北海道,陸別町,https://www.rikubetsu.jp/,300,,67,63,0,45,https://www.rikubetsu.jp,200:300
 016497,北海道,浦幌町,https://www.urahoro.jp/,300,,28,160,0,375,https://www.urahoro.jp,200:294 404:6 robots:12
 016616,北海道,釧路町,http://www.town.kushiro.lg.jp/,300,,11,1321,0,48,http://www.town.kushiro.lg.jp,200:277 404:29 ConnectionError:1 SSLError:1
@@ -177,5 +177,5 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 016683,北海道,白糠町,https://www.town.shiranuka.lg.jp/,225,,1,28,0,1260,https://www.town.shiranuka.lg.jp,200:227 ConnectionError:1
 016918,北海道,別海町,https://betsukai.jp/,300,,366,746,0,68,https://betsukai.jp,200:300
 016926,北海道,中標津町,https://www.nakashibetsu.jp/,300,,500,1803,0,33,https://www.nakashibetsu.jp,200:300
-016934,北海道,標津町,https://www.shibetsutown.jp/,300,,18,266,0,139,https://www.shibetsutown.jp,200:300
+016934,北海道,標津町,https://www.shibetsutown.jp/,300,,18,268,0,139,https://www.shibetsutown.jp,200:300
 016942,北海道,羅臼町,https://www.rausu-town.jp/,76,,1,59,0,76,https://www.rausu-town.jp,200:76 ConnectionError:1

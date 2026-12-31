@@ -4,7 +4,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 162027,富山県,高岡市,https://www.city.takaoka.toyama.jp/,300,,112,105,0,237,https://www.city.takaoka.toyama.jp,200:299 404:1 ConnectionError:2
 162043,富山県,魚津市,https://www.city.uozu.toyama.jp/,300,,122,45,0,414,https://www.city.uozu.toyama.jp,200:299 404:1 ConnectionError:2
 162051,富山県,氷見市,https://www.city.himi.toyama.jp/,300,,325,2,0,292,https://www.city.himi.toyama.jp,200:300 404:1 ConnectionError:2
-162060,富山県,滑川市,https://www.city.namerikawa.toyama.jp/,300,,341,6,0,160,https://www.city.namerikawa.toyama.jp,200:300 404:1 ConnectionError:2
+162060,富山県,滑川市,https://www.city.namerikawa.toyama.jp/,300,,341,6,0,163,https://www.city.namerikawa.toyama.jp,200:301 ConnectionError:2
 162078,富山県,黒部市,https://www.city.kurobe.toyama.jp/,153,,234,703,0,185,https://www.city.kurobe.toyama.jp,200:155 ConnectionError:2
 162086,富山県,砺波市,https://www.city.tonami.toyama.jp/,276,,82,28,0,91,https://www.city.tonami.toyama.jp,200:272 404:4 ConnectTimeout:1 ConnectionError:1
 162094,富山県,小矢部市,https://www.city.oyabe.toyama.jp/,300,,233,269,0,258,https://www.city.oyabe.toyama.jp,200:313 ConnectionError:2 robots:2

@@ -1,12 +1,12 @@
 code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,final_url,codes
-460001,鹿児島県,鹿児島県,https://www.pref.kagoshima.jp,300,,544,280,77,27,https://www.pref.kagoshima.jp,200:299 404:1 ConnectionError:2
+460001,鹿児島県,鹿児島県,https://www.pref.kagoshima.jp,300,,543,281,77,27,https://www.pref.kagoshima.jp,200:299 404:1 ConnectionError:2
 462012,鹿児島県,鹿児島市,https://www.city.kagoshima.lg.jp/,300,,204,397,0,250,https://www.city.kagoshima.lg.jp,200:300 404:1 ConnectionError:1
 462039,鹿児島県,鹿屋市,https://www.city.kanoya.lg.jp/,300,,252,913,0,237,https://www.city.kanoya.lg.jp,200:294 404:6 ConnectionError:1
 462047,鹿児島県,枕崎市,https://www.city.makurazaki.lg.jp/,300,,41,139,0,135,https://www.city.makurazaki.lg.jp,200:300 ConnectionError:1
 462063,鹿児島県,阿久根市,https://www.city.akune.lg.jp/,300,,72,411,1,122,https://www.city.akune.lg.jp,200:300 ConnectionError:1
 462080,鹿児島県,出水市,https://www.city.kagoshima-izumi.lg.jp/,300,,27,640,0,138,https://www.city.kagoshima-izumi.lg.jp,200:299 404:1 ConnectionError:1
 462101,鹿児島県,指宿市,https://www.city.ibusuki.lg.jp/,296,,112,77,0,74,https://www.city.ibusuki.lg.jp,200:288 404:8 ConnectionError:1
-462136,鹿児島県,西之表市,https://www.city.nishinoomote.lg.jp/,300,,277,45,0,42,https://www.city.nishinoomote.lg.jp,200:302 ConnectionError:1
+462136,鹿児島県,西之表市,https://www.city.nishinoomote.lg.jp/,300,,277,52,0,42,https://www.city.nishinoomote.lg.jp,200:302 ConnectionError:1
 462144,鹿児島県,垂水市,https://www.city.tarumizu.lg.jp/,300,,40,945,0,183,https://www.city.tarumizu.lg.jp,200:293 404:7 ConnectionError:1
 462152,鹿児島県,薩摩川内市,https://www.city.satsumasendai.lg.jp/,300,,10,218,0,520,https://www.city.satsumasendai.lg.jp,200:299 404:1 ConnectionError:1
 462161,鹿児島県,日置市,https://www.city.hioki.kagoshima.jp/,300,,666,1212,0,208,https://www.city.hioki.kagoshima.jp,200:301 404:2 ConnectionError:1 SSLError:1
@@ -17,14 +17,14 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 462217,鹿児島県,志布志市,https://www.city.shibushi.lg.jp/,300,,126,95,0,328,https://www.city.shibushi.lg.jp,200:301 ConnectionError:1
 462225,鹿児島県,奄美市,https://www.city.amami.lg.jp/,300,,252,217,0,364,https://www.city.amami.lg.jp,200:312 ConnectTimeout:1 ConnectionError:1
 462233,鹿児島県,南九州市,https://www.city.minamikyushu.lg.jp/,300,,212,80,0,151,https://www.city.minamikyushu.lg.jp,200:300 ConnectionError:1
-462241,鹿児島県,伊佐市,https://www.city.isa.kagoshima.jp/,178,,287,150,0,98,https://www.city.isa.kagoshima.jp,200:165 404:14 ConnectionError:1 SSLError:1
+462241,鹿児島県,伊佐市,https://www.city.isa.kagoshima.jp/,169,,287,153,0,97,https://www.city.isa.kagoshima.jp,200:156 404:14 ConnectionError:1 SSLError:1
 462250,鹿児島県,姶良市,https://www.city.aira.lg.jp/,300,,249,27,0,170,https://www.city.aira.lg.jp,200:239 404:63 ConnectionError:1
 463035,鹿児島県,三島村,http://mishimamura.com/,152,,22,23,0,52,http://mishimamura.com,200:152
 463043,鹿児島県,十島村,http://www.tokara.jp/,300,,60,20,1,27,http://www.tokara.jp,200:299 404:1
 463922,鹿児島県,さつま町,https://www.satsuma-net.jp/,300,,179,79,0,177,https://www.satsuma-net.jp,200:313 ConnectTimeout:1
 464040,鹿児島県,長島町,https://www.town.nagashima.lg.jp/,90,,1,20,0,64,https://www.town.nagashima.lg.jp,200:102 404:1 ConnectionError:1
 464520,鹿児島県,湧水町,https://www.town.yusui.kagoshima.jp/,300,,9,2,0,84,https://www.town.yusui.kagoshima.jp,200:300 ConnectionError:2
-464686,鹿児島県,大崎町,https://www.town.kagoshima-osaki.lg.jp/,300,,153,139,10,200,https://www.town.kagoshima-osaki.lg.jp,200:316 404:5 ConnectionError:1
+464686,鹿児島県,大崎町,https://www.town.kagoshima-osaki.lg.jp/,300,,153,154,10,201,https://www.town.kagoshima-osaki.lg.jp,200:307 404:5 ConnectionError:1
 464821,鹿児島県,東串良町,https://www.higashikushira.com/,239,,11,14,0,79,https://www.higashikushira.com,200:249 404:2 SSLError:1
 464902,鹿児島県,錦江町,https://www.town.kinko.lg.jp/,300,,82,298,0,111,https://www.town.kinko.lg.jp,200:298 404:2 ConnectionError:1
 464911,鹿児島県,南大隅町,https://www.town.minamiosumi.lg.jp/,187,,84,9,0,34,https://www.town.minamiosumi.lg.jp,200:189 404:2 ConnectionError:1

@@ -17,7 +17,7 @@ code,name,policy_url,reuse,link,evidence
 212156,山県市,https://www.city.yamagata.gifu.jp/site/userguide/1911.html,consult,free,これらの情報は、「私的使用のための複製」や「引用」などの著作権法上認められた場合を除き、無断で転用・引用することができません。
 212164,瑞穂市,https://www.city.mizuho.lg.jp/3586.htm,consult,unknown,「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。
 212172,飛騨市,https://www.city.hida.gifu.jp/site/userguide/934.html,unknown,free,
-212181,本巣市,https://www.city.motosu.lg.jp/0000003291.html,unknown,unknown,
+212181,本巣市,https://www.city.motosu.lg.jp/site_policy/0000000002.html,unknown,unknown,
 212199,郡上市,https://www.city.gujo.gifu.jp/pages/policy.html,consult,free,「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、郡上市の許可なく郡上市ホームページに掲載されている情報を複製・転載等することを禁止します。
 212202,下呂市,https://www.city.gero.lg.jp/soshiki/9/740.html,consult,free,ホームページの内容について、「私的使用のための複製」や「引用」など著作権法上認められた場合を除き、無断で複製・転用することはできません。
 212211,海津市,https://www.city.kaizu.lg.jp/shisei/0000000369.html#link-application,unknown,unknown,
@@ -36,9 +36,9 @@ code,name,policy_url,reuse,link,evidence
 215015,坂祝町,,unknown,unknown,error: SSLError
 215023,富加町,,unknown,unknown,
 215031,川辺町,,unknown,unknown,
-215040,七宗町,https://www.hichiso.jp/top/download/,unknown,unknown,
+215040,七宗町,https://www.hichiso.jp/top/terms/,consult,unknown,著作権法上認められた場合を除き、これらの著作物を無断で複製、転用、再利用することはできません。
 215058,八百津町,https://www.town.yaotsu.lg.jp/1036.htm,consult,free,「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。
 215066,白川町,https://www.town.shirakawa.lg.jp/about/index.html,unknown,unknown,
-215074,東白川村,,unknown,unknown,
+215074,東白川村,,unknown,unknown,error: ConnectionError
 215210,御嵩町,https://www.town.mitake.lg.jp/link-copyright-disclaimer/,unknown,free,
 216046,白川村,,unknown,unknown,

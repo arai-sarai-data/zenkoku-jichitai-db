@@ -4,7 +4,7 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 342025,広島県,呉市,https://www.city.kure.lg.jp/,300,,153,3,0,257,https://www.city.kure.lg.jp,200:231 404:69 ConnectionError:1
 342033,広島県,竹原市,https://www.city.takehara.lg.jp/,300,,90,2609,0,38,https://www.city.takehara.lg.jp,200:300 ConnectionError:1
 342041,広島県,三原市,https://www.city.mihara.hiroshima.jp/,300,,579,861,0,662,https://www.city.mihara.hiroshima.jp,200:300 404:1 ConnectionError:2
-342050,広島県,尾道市,https://www.city.onomichi.hiroshima.jp/,300,,80,1052,0,2,https://www.city.onomichi.hiroshima.jp,200:300 ConnectionError:2
+342050,広島県,尾道市,https://www.city.onomichi.hiroshima.jp/,300,,80,1055,0,2,https://www.city.onomichi.hiroshima.jp,200:300 ConnectionError:2
 342076,広島県,福山市,https://www.city.fukuyama.hiroshima.jp/,300,,408,7067,0,132,https://www.city.fukuyama.hiroshima.jp,200:300 404:1 ConnectionError:2
 342084,広島県,府中市,https://www.city.fuchu.hiroshima.jp/,300,,120,483,0,178,https://www.city.fuchu.hiroshima.jp,200:301 ConnectionError:2
 342092,広島県,三次市,https://www.city.miyoshi.hiroshima.jp/,300,,452,362,0,295,https://www.city.miyoshi.hiroshima.jp,200:300 404:1 ConnectionError:2
@@ -20,6 +20,6 @@ code,pref,name,official_url,pages,error,budget,bids,pref_muni_budget,grants,fina
 343099,広島県,坂町,https://www.town.saka.lg.jp/,300,,8,61,0,72,https://www.town.saka.lg.jp,200:300 ConnectionError:1
 343684,広島県,安芸太田町,https://www.akiota.jp/,300,,1,100,0,81,https://www.akiota.jp,200:300 404:1 ConnectionError:1
 343692,広島県,北広島町,https://www.town.kitahiroshima.lg.jp/,300,,106,828,0,221,https://www.town.kitahiroshima.lg.jp,200:298 404:2 ConnectionError:1
-344311,広島県,大崎上島町,https://www.town.osakikamijima.hiroshima.jp/,300,,40,688,0,111,https://www.town.osakikamijima.hiroshima.jp,200:301 401:1 404:3 ConnectionError:2
+344311,広島県,大崎上島町,https://www.town.osakikamijima.hiroshima.jp/,300,,40,690,0,111,https://www.town.osakikamijima.hiroshima.jp,200:301 401:1 404:3 ConnectionError:2
 344621,広島県,世羅町,https://www.town.sera.hiroshima.jp/,300,,9,65,0,118,https://www.town.sera.hiroshima.jp,200:296 404:4 ConnectionError:2
 345458,広島県,神石高原町,https://www.jinsekigun.jp/,300,,48,23,4,243,https://www.jinsekigun.jp,200:299 404:1 ConnectionError:1

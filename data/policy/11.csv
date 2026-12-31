@@ -32,7 +32,7 @@ code,name,policy_url,reuse,link,evidence
 112348,八潮市,https://www.city.yashio.lg.jp/aboutweb/chosakuken.html,consult,free,著作権法上認められる場合を除き、八潮市の許可なく当サイト上に掲載されている文書や画像などを無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
 112356,富士見市,https://www.city.fujimi.saitama.jp/00fujimi/2010-0530-1822-146.html,consult,free,（QRコードは（株）デンソーウェーブの登録商標です）著作権法上認められる場合を除き、富士見市の許可なく富士見市ホームページ上に掲載されている文書や画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
 112372,三郷市,https://www.city.misato.lg.jp/shiseijoho/koho_kocho/homepage/6360.html,consult,free,本サイト内の記事・写真の無断転載を禁じます。
-112381,蓮田市,,unknown,unknown,error: ConnectionError
+112381,蓮田市,https://www.city.hasuda.saitama.jp/bunkakaikan/shise/link/e-yoyaku-henko.html,unknown,unknown,
 112399,坂戸市,https://www.city.sakado.lg.jp/site/userguide/4791.html,consult,free,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、坂戸市の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
 112402,幸手市,https://www.city.satte.lg.jp/soshiki/hisyo/7228.html,unknown,unknown,
 112411,鶴ケ島市,,unknown,unknown,
@@ -46,7 +46,7 @@ code,name,policy_url,reuse,link,evidence
 113271,越生町,,unknown,unknown,
 113417,滑川町,https://www.town.namegawa.saitama.jp/1357.html,consult,free,「私的使用のための複製」や「引用」など著作権法上認められる場合を除き、滑川町の許可なく当サイトに掲載されている文書・画像等を無断使用・複製・転載・販売・改変・印刷配布することを禁止します。
 113425,嵐山町,https://www.town.ranzan.saitama.jp/site_policy/0000000003.html,unknown,free,
-113433,小川町,https://www.town.ogawa.saitama.jp/gyosei/jyuuyou/7472.html,unknown,unknown,
+113433,小川町,,unknown,unknown,
 113468,川島町,https://www.town.kawajima.saitama.jp/1272.htm,consult,free,「私的利用」または「引用」など著作権法上認められた行為として適切な方法で利用する場合を除き、無断で転載、複製、改変などをすることはできません。
 113476,吉見町,https://www.town.yoshimi.saitama.jp/gyosei/1241.html,unknown,unknown,
 113484,鳩山町,https://www.town.hatoyama.saitama.jp/hp_guide/,unknown,unknown,
